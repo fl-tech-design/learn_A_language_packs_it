@@ -58,7 +58,25 @@
         "audio/it/verbs/it_audio_to_eat/audio_voi_avete_mangiato_f.mp3",
         "audio/it/verbs/it_audio_to_eat/audio_loro_hanno_mangiato_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_eat/ex_ho_fatto_colazione_m.mp3",
+        "audio/it/verbs/it_audio_to_eat/ex_hai_pranzato_m.mp3",
+        "audio/it/verbs/it_audio_to_eat/ex_ha_cenato_m.mp3",
+        "audio/it/verbs/it_audio_to_eat/ex_abbiamo_mangiato_insieme_m.mp3",
+        "audio/it/verbs/it_audio_to_eat/ex_avete_mangiato_la_pizza_m.mp3",
+        "audio/it/verbs/it_audio_to_eat/ex_hanno_mangiato_sushi_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_eat/ex_ho_fatto_colazione_f.mp3",
+        "audio/it/verbs/it_audio_to_eat/ex_hai_pranzato_f.mp3",
+        "audio/it/verbs/it_audio_to_eat/ex_ha_cenato_f.mp3",
+        "audio/it/verbs/it_audio_to_eat/ex_abbiamo_mangiato_insieme_f.mp3",
+        "audio/it/verbs/it_audio_to_eat/ex_avete_mangiato_la_pizza_f.mp3",
+        "audio/it/verbs/it_audio_to_eat/ex_hanno_mangiato_sushi_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/it/verbs/it_audio_to_eat/audio_voi_mangiate_f.mp3",
         "audio/it/verbs/it_audio_to_eat/audio_loro_mangiano_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_eat/ex_faccio_colazione_m.mp3",
+        "audio/it/verbs/it_audio_to_eat/ex_pranzi_m.mp3",
+        "audio/it/verbs/it_audio_to_eat/ex_cena_m.mp3",
+        "audio/it/verbs/it_audio_to_eat/ex_mangiamo_insieme_m.mp3",
+        "audio/it/verbs/it_audio_to_eat/ex_mangiate_la_pizza_m.mp3",
+        "audio/it/verbs/it_audio_to_eat/ex_mangiano_sushi_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_eat/ex_faccio_colazione_f.mp3",
+        "audio/it/verbs/it_audio_to_eat/ex_pranzi_f.mp3",
+        "audio/it/verbs/it_audio_to_eat/ex_cena_f.mp3",
+        "audio/it/verbs/it_audio_to_eat/ex_mangiamo_insieme_f.mp3",
+        "audio/it/verbs/it_audio_to_eat/ex_mangiate_la_pizza_f.mp3",
+        "audio/it/verbs/it_audio_to_eat/ex_mangiano_sushi_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/it/verbs/it_audio_to_eat/audio_voi_mangerete_f.mp3",
         "audio/it/verbs/it_audio_to_eat/audio_loro_mangeranno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_eat/ex_faro_colazione_m.mp3",
+        "audio/it/verbs/it_audio_to_eat/ex_pranzerai_m.mp3",
+        "audio/it/verbs/it_audio_to_eat/ex_cenera_m.mp3",
+        "audio/it/verbs/it_audio_to_eat/ex_mangeremo_insieme_m.mp3",
+        "audio/it/verbs/it_audio_to_eat/ex_mangerete_la_pizza_m.mp3",
+        "audio/it/verbs/it_audio_to_eat/ex_mangeranno_sushi_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_eat/ex_faro_colazione_f.mp3",
+        "audio/it/verbs/it_audio_to_eat/ex_pranzerai_f.mp3",
+        "audio/it/verbs/it_audio_to_eat/ex_cenera_f.mp3",
+        "audio/it/verbs/it_audio_to_eat/ex_mangeremo_insieme_f.mp3",
+        "audio/it/verbs/it_audio_to_eat/ex_mangerete_la_pizza_f.mp3",
+        "audio/it/verbs/it_audio_to_eat/ex_mangeranno_sushi_f.mp3"
+      ]
+    }
   }
 }

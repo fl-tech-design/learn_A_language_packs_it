@@ -58,7 +58,25 @@
         "audio/it/verbs/it_audio_to_begin/audio_voi_avete_cominciato_f.mp3",
         "audio/it/verbs/it_audio_to_begin/audio_loro_hanno_cominciato_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_begin/ex_ho_cominciato_il_progetto_m.mp3",
+        "audio/it/verbs/it_audio_to_begin/ex_hai_cominciato_la_riunione_m.mp3",
+        "audio/it/verbs/it_audio_to_begin/ex_ha_cominciato_la_gara_m.mp3",
+        "audio/it/verbs/it_audio_to_begin/ex_abbiamo_cominciato_la_festa_m.mp3",
+        "audio/it/verbs/it_audio_to_begin/ex_avete_cominciato_la_partita_m.mp3",
+        "audio/it/verbs/it_audio_to_begin/ex_hanno_cominciato_il_concerto_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_begin/ex_ho_cominciato_il_progetto_f.mp3",
+        "audio/it/verbs/it_audio_to_begin/ex_hai_cominciato_la_riunione_f.mp3",
+        "audio/it/verbs/it_audio_to_begin/ex_ha_cominciato_la_gara_f.mp3",
+        "audio/it/verbs/it_audio_to_begin/ex_abbiamo_cominciato_la_festa_f.mp3",
+        "audio/it/verbs/it_audio_to_begin/ex_avete_cominciato_la_partita_f.mp3",
+        "audio/it/verbs/it_audio_to_begin/ex_hanno_cominciato_il_concerto_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/it/verbs/it_audio_to_begin/audio_voi_cominciate_f.mp3",
         "audio/it/verbs/it_audio_to_begin/audio_loro_cominciano_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_begin/ex_comincio_il_progetto_m.mp3",
+        "audio/it/verbs/it_audio_to_begin/ex_cominci_la_riunione_m.mp3",
+        "audio/it/verbs/it_audio_to_begin/ex_comincia_la_gara_m.mp3",
+        "audio/it/verbs/it_audio_to_begin/ex_cominciamo_la_festa_m.mp3",
+        "audio/it/verbs/it_audio_to_begin/ex_cominciate_la_partita_m.mp3",
+        "audio/it/verbs/it_audio_to_begin/ex_cominciano_il_concerto_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_begin/ex_comincio_il_progetto_f.mp3",
+        "audio/it/verbs/it_audio_to_begin/ex_cominci_la_riunione_f.mp3",
+        "audio/it/verbs/it_audio_to_begin/ex_comincia_la_gara_f.mp3",
+        "audio/it/verbs/it_audio_to_begin/ex_cominciamo_la_festa_f.mp3",
+        "audio/it/verbs/it_audio_to_begin/ex_cominciate_la_partita_f.mp3",
+        "audio/it/verbs/it_audio_to_begin/ex_cominciano_il_concerto_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/it/verbs/it_audio_to_begin/audio_voi_comincerete_f.mp3",
         "audio/it/verbs/it_audio_to_begin/audio_loro_cominceranno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_begin/ex_comincero_il_progetto_m.mp3",
+        "audio/it/verbs/it_audio_to_begin/ex_comincerai_la_riunione_m.mp3",
+        "audio/it/verbs/it_audio_to_begin/ex_comincera_la_gara_m.mp3",
+        "audio/it/verbs/it_audio_to_begin/ex_cominceremo_la_festa_m.mp3",
+        "audio/it/verbs/it_audio_to_begin/ex_comincerete_la_partita_m.mp3",
+        "audio/it/verbs/it_audio_to_begin/ex_cominceranno_il_concerto_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_begin/ex_comincero_il_progetto_f.mp3",
+        "audio/it/verbs/it_audio_to_begin/ex_comincerai_la_riunione_f.mp3",
+        "audio/it/verbs/it_audio_to_begin/ex_comincera_la_gara_f.mp3",
+        "audio/it/verbs/it_audio_to_begin/ex_cominceremo_la_festa_f.mp3",
+        "audio/it/verbs/it_audio_to_begin/ex_comincerete_la_partita_f.mp3",
+        "audio/it/verbs/it_audio_to_begin/ex_cominceranno_il_concerto_f.mp3"
+      ]
+    }
   }
 }

@@ -58,7 +58,25 @@
         "audio/it/verbs/it_audio_to_end/audio_voi_avete_finito_f.mp3",
         "audio/it/verbs/it_audio_to_end/audio_loro_hanno_finito_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_end/ex_ho_terminato_la_riunione_m.mp3",
+        "audio/it/verbs/it_audio_to_end/ex_hai_concluso_la_conversazione_m.mp3",
+        "audio/it/verbs/it_audio_to_end/ex_ha_terminato_lo_spettacolo_m.mp3",
+        "audio/it/verbs/it_audio_to_end/ex_abbiamo_finito_la_festa_m.mp3",
+        "audio/it/verbs/it_audio_to_end/ex_avete_concluso_la_partita_m.mp3",
+        "audio/it/verbs/it_audio_to_end/ex_hanno_terminato_l_evento_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_end/ex_ho_terminato_la_riunione_f.mp3",
+        "audio/it/verbs/it_audio_to_end/ex_hai_concluso_la_conversazione_f.mp3",
+        "audio/it/verbs/it_audio_to_end/ex_ha_terminato_lo_spettacolo_f.mp3",
+        "audio/it/verbs/it_audio_to_end/ex_abbiamo_finito_la_festa_f.mp3",
+        "audio/it/verbs/it_audio_to_end/ex_avete_concluso_la_partita_f.mp3",
+        "audio/it/verbs/it_audio_to_end/ex_hanno_terminato_l_evento_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/it/verbs/it_audio_to_end/audio_voi_finite_f.mp3",
         ""
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_end/ex_finisco_la_riunione_m.mp3",
+        "audio/it/verbs/it_audio_to_end/ex_finisci_la_conversazione_m.mp3",
+        "audio/it/verbs/it_audio_to_end/ex_finisce_lo_spettacolo_m.mp3",
+        "audio/it/verbs/it_audio_to_end/ex_finiamo_la_festa_m.mp3",
+        "audio/it/verbs/it_audio_to_end/ex_finite_la_partita_m.mp3",
+        "audio/it/verbs/it_audio_to_end/ex_finiscono_l_evento_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_end/ex_finisco_la_riunione_f.mp3",
+        "audio/it/verbs/it_audio_to_end/ex_finisci_la_conversazione_f.mp3",
+        "audio/it/verbs/it_audio_to_end/ex_finisce_lo_spettacolo_f.mp3",
+        "audio/it/verbs/it_audio_to_end/ex_finiamo_la_festa_f.mp3",
+        "audio/it/verbs/it_audio_to_end/ex_finite_la_partita_f.mp3",
+        "audio/it/verbs/it_audio_to_end/ex_finiscono_l_evento_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/it/verbs/it_audio_to_end/audio_voi_finirete_f.mp3",
         "audio/it/verbs/it_audio_to_end/audio_loro_finiranno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_end/ex_finiro_la_riunione_m.mp3",
+        "audio/it/verbs/it_audio_to_end/ex_finirai_la_conversazione_m.mp3",
+        "audio/it/verbs/it_audio_to_end/ex_finira_lo_spettacolo_m.mp3",
+        "audio/it/verbs/it_audio_to_end/ex_finiremo_la_festa_m.mp3",
+        "audio/it/verbs/it_audio_to_end/ex_finirete_la_partita_m.mp3",
+        "audio/it/verbs/it_audio_to_end/ex_finiranno_l_evento_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_end/ex_finiro_la_riunione_f.mp3",
+        "audio/it/verbs/it_audio_to_end/ex_finirai_la_conversazione_f.mp3",
+        "audio/it/verbs/it_audio_to_end/ex_finira_lo_spettacolo_f.mp3",
+        "audio/it/verbs/it_audio_to_end/ex_finiremo_la_festa_f.mp3",
+        "audio/it/verbs/it_audio_to_end/ex_finirete_la_partita_f.mp3",
+        "audio/it/verbs/it_audio_to_end/ex_finiranno_l_evento_f.mp3"
+      ]
+    }
   }
 }

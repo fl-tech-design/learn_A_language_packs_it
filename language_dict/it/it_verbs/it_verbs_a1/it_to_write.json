@@ -58,7 +58,25 @@
         "audio/it/verbs/it_audio_to_write/audio_voi_avete_scritto_f.mp3",
         "audio/it/verbs/it_audio_to_write/audio_loro_hanno_scritto_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_write/ex_ho_scritto_una_lettera_m.mp3",
+        "audio/it/verbs/it_audio_to_write/ex_hai_scritto_una_storia_m.mp3",
+        "audio/it/verbs/it_audio_to_write/ex_ha_scritto_una_poesia_m.mp3",
+        "audio/it/verbs/it_audio_to_write/ex_abbiamo_scritto_un_libro_m.mp3",
+        "audio/it/verbs/it_audio_to_write/ex_avete_scritto_una_nota_m.mp3",
+        "audio/it/verbs/it_audio_to_write/ex_hanno_scritto_un_rapporto_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_write/ex_ho_scritto_una_lettera_f.mp3",
+        "audio/it/verbs/it_audio_to_write/ex_hai_scritto_una_storia_f.mp3",
+        "audio/it/verbs/it_audio_to_write/ex_ha_scritto_una_poesia_f.mp3",
+        "audio/it/verbs/it_audio_to_write/ex_abbiamo_scritto_un_libro_f.mp3",
+        "audio/it/verbs/it_audio_to_write/ex_avete_scritto_una_nota_f.mp3",
+        "audio/it/verbs/it_audio_to_write/ex_hanno_scritto_un_rapporto_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/it/verbs/it_audio_to_write/audio_voi_scrivete_f.mp3",
         "audio/it/verbs/it_audio_to_write/audio_loro_scrivono_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_write/ex_scrivo_una_lettera_m.mp3",
+        "audio/it/verbs/it_audio_to_write/ex_scrivi_una_storia_m.mp3",
+        "audio/it/verbs/it_audio_to_write/ex_scrive_una_poesia_m.mp3",
+        "audio/it/verbs/it_audio_to_write/ex_scriviamo_un_libro_m.mp3",
+        "audio/it/verbs/it_audio_to_write/ex_scrivete_una_nota_m.mp3",
+        "audio/it/verbs/it_audio_to_write/ex_scrivono_un_rapporto_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_write/ex_scrivo_una_lettera_f.mp3",
+        "audio/it/verbs/it_audio_to_write/ex_scrivi_una_storia_f.mp3",
+        "audio/it/verbs/it_audio_to_write/ex_scrive_una_poesia_f.mp3",
+        "audio/it/verbs/it_audio_to_write/ex_scriviamo_un_libro_f.mp3",
+        "audio/it/verbs/it_audio_to_write/ex_scrivete_una_nota_f.mp3",
+        "audio/it/verbs/it_audio_to_write/ex_scrivono_un_rapporto_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/it/verbs/it_audio_to_write/audio_voi_scriverete_f.mp3",
         "audio/it/verbs/it_audio_to_write/audio_loro_scriveranno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_write/ex_scrivero_una_lettera_m.mp3",
+        "audio/it/verbs/it_audio_to_write/ex_scriverai_una_storia_m.mp3",
+        "audio/it/verbs/it_audio_to_write/ex_scrivera_una_poesia_m.mp3",
+        "audio/it/verbs/it_audio_to_write/ex_scriveremo_un_libro_m.mp3",
+        "audio/it/verbs/it_audio_to_write/ex_scriverete_una_nota_m.mp3",
+        "audio/it/verbs/it_audio_to_write/ex_scriveranno_un_rapporto_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_write/ex_scrivero_una_lettera_f.mp3",
+        "audio/it/verbs/it_audio_to_write/ex_scriverai_una_storia_f.mp3",
+        "audio/it/verbs/it_audio_to_write/ex_scrivera_una_poesia_f.mp3",
+        "audio/it/verbs/it_audio_to_write/ex_scriveremo_un_libro_f.mp3",
+        "audio/it/verbs/it_audio_to_write/ex_scriverete_una_nota_f.mp3",
+        "audio/it/verbs/it_audio_to_write/ex_scriveranno_un_rapporto_f.mp3"
+      ]
+    }
   }
 }

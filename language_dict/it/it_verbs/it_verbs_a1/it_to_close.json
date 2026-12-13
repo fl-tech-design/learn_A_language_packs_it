@@ -58,7 +58,25 @@
         "audio/it/verbs/it_audio_to_close/audio_voi_avete_chiuso_f.mp3",
         "audio/it/verbs/it_audio_to_close/audio_loro_hanno_chiuso_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_close/ex_ho_chiuso_la_porta_m.mp3",
+        "audio/it/verbs/it_audio_to_close/ex_hai_chiuso_la_finestra_m.mp3",
+        "audio/it/verbs/it_audio_to_close/ex_ha_chiuso_la_scatola_m.mp3",
+        "audio/it/verbs/it_audio_to_close/ex_abbiamo_chiuso_il_pacco_m.mp3",
+        "audio/it/verbs/it_audio_to_close/ex_avete_chiuso_le_porte_m.mp3",
+        "audio/it/verbs/it_audio_to_close/ex_hanno_chiuso_le_finestre_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_close/ex_ho_chiuso_la_porta_f.mp3",
+        "audio/it/verbs/it_audio_to_close/ex_hai_chiuso_la_finestra_f.mp3",
+        "audio/it/verbs/it_audio_to_close/ex_ha_chiuso_la_scatola_f.mp3",
+        "audio/it/verbs/it_audio_to_close/ex_abbiamo_chiuso_il_pacco_f.mp3",
+        "audio/it/verbs/it_audio_to_close/ex_avete_chiuso_le_porte_f.mp3",
+        "audio/it/verbs/it_audio_to_close/ex_hanno_chiuso_le_finestre_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/it/verbs/it_audio_to_close/audio_voi_chiudete_f.mp3",
         "audio/it/verbs/it_audio_to_close/audio_loro_chiudono_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_close/ex_chiudo_la_porta_m.mp3",
+        "audio/it/verbs/it_audio_to_close/ex_chiudi_la_finestra_m.mp3",
+        "audio/it/verbs/it_audio_to_close/ex_chiude_la_scatola_m.mp3",
+        "audio/it/verbs/it_audio_to_close/ex_chiudiamo_il_pacco_m.mp3",
+        "audio/it/verbs/it_audio_to_close/ex_chiudete_le_porte_m.mp3",
+        "audio/it/verbs/it_audio_to_close/ex_chiudono_le_finestre_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_close/ex_chiudo_la_porta_f.mp3",
+        "audio/it/verbs/it_audio_to_close/ex_chiudi_la_finestra_f.mp3",
+        "audio/it/verbs/it_audio_to_close/ex_chiude_la_scatola_f.mp3",
+        "audio/it/verbs/it_audio_to_close/ex_chiudiamo_il_pacco_f.mp3",
+        "audio/it/verbs/it_audio_to_close/ex_chiudete_le_porte_f.mp3",
+        "audio/it/verbs/it_audio_to_close/ex_chiudono_le_finestre_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/it/verbs/it_audio_to_close/audio_voi_chiuderete_f.mp3",
         "audio/it/verbs/it_audio_to_close/audio_loro_chiuderanno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_close/ex_chiudero_la_porta_m.mp3",
+        "audio/it/verbs/it_audio_to_close/ex_chiuderai_la_finestra_m.mp3",
+        "audio/it/verbs/it_audio_to_close/ex_chiudera_la_scatola_m.mp3",
+        "audio/it/verbs/it_audio_to_close/ex_chiuderemo_il_pacco_m.mp3",
+        "audio/it/verbs/it_audio_to_close/ex_chiuderete_le_porte_m.mp3",
+        "audio/it/verbs/it_audio_to_close/ex_chiuderanno_le_finestre_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_close/ex_chiudero_la_porta_f.mp3",
+        "audio/it/verbs/it_audio_to_close/ex_chiuderai_la_finestra_f.mp3",
+        "audio/it/verbs/it_audio_to_close/ex_chiudera_la_scatola_f.mp3",
+        "audio/it/verbs/it_audio_to_close/ex_chiuderemo_il_pacco_f.mp3",
+        "audio/it/verbs/it_audio_to_close/ex_chiuderete_le_porte_f.mp3",
+        "audio/it/verbs/it_audio_to_close/ex_chiuderanno_le_finestre_f.mp3"
+      ]
+    }
   }
 }

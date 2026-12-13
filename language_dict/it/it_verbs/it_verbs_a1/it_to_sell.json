@@ -58,7 +58,25 @@
         "audio/it/verbs/it_audio_to_sell/audio_voi_avete_venduto_f.mp3",
         "audio/it/verbs/it_audio_to_sell/audio_loro_hanno_venduto_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_sell/ex_ho_venduto_la_mia_macchina_m.mp3",
+        "audio/it/verbs/it_audio_to_sell/ex_hai_venduto_il_tuo_cellulare_m.mp3",
+        "audio/it/verbs/it_audio_to_sell/ex_ha_venduto_la_sua_bicicletta_m.mp3",
+        "audio/it/verbs/it_audio_to_sell/ex_abbiamo_venduto_la_nostra_casa_m.mp3",
+        "audio/it/verbs/it_audio_to_sell/ex_avete_venduto_i_vostri_mobili_m.mp3",
+        "audio/it/verbs/it_audio_to_sell/ex_hanno_venduto_la_loro_macchina_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_sell/ex_ho_venduto_la_mia_macchina_f.mp3",
+        "audio/it/verbs/it_audio_to_sell/ex_hai_venduto_il_tuo_cellulare_f.mp3",
+        "audio/it/verbs/it_audio_to_sell/ex_ha_venduto_la_sua_bicicletta_f.mp3",
+        "audio/it/verbs/it_audio_to_sell/ex_abbiamo_venduto_la_nostra_casa_f.mp3",
+        "audio/it/verbs/it_audio_to_sell/ex_avete_venduto_i_vostri_mobili_f.mp3",
+        "audio/it/verbs/it_audio_to_sell/ex_hanno_venduto_la_loro_macchina_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/it/verbs/it_audio_to_sell/audio_voi_vendete_f.mp3",
         "audio/it/verbs/it_audio_to_sell/audio_loro_vendono_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_sell/ex_vendo_la_mia_macchina_m.mp3",
+        "audio/it/verbs/it_audio_to_sell/ex_vendi_il_tuo_cellulare_m.mp3",
+        "audio/it/verbs/it_audio_to_sell/ex_vende_la_sua_bicicletta_m.mp3",
+        "audio/it/verbs/it_audio_to_sell/ex_vendiamo_la_nostra_casa_m.mp3",
+        "audio/it/verbs/it_audio_to_sell/ex_vendete_i_vostri_mobili_m.mp3",
+        "audio/it/verbs/it_audio_to_sell/ex_vendono_la_loro_macchina_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_sell/ex_vendo_la_mia_macchina_f.mp3",
+        "audio/it/verbs/it_audio_to_sell/ex_vendi_il_tuo_cellulare_f.mp3",
+        "audio/it/verbs/it_audio_to_sell/ex_vende_la_sua_bicicletta_f.mp3",
+        "audio/it/verbs/it_audio_to_sell/ex_vendiamo_la_nostra_casa_f.mp3",
+        "audio/it/verbs/it_audio_to_sell/ex_vendete_i_vostri_mobili_f.mp3",
+        "audio/it/verbs/it_audio_to_sell/ex_vendono_la_loro_macchina_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/it/verbs/it_audio_to_sell/audio_voi_venderete_f.mp3",
         "audio/it/verbs/it_audio_to_sell/audio_loro_venderanno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_sell/ex_vendero_la_mia_macchina_m.mp3",
+        "audio/it/verbs/it_audio_to_sell/ex_venderai_il_tuo_cellulare_m.mp3",
+        "audio/it/verbs/it_audio_to_sell/ex_vendera_la_sua_bicicletta_m.mp3",
+        "audio/it/verbs/it_audio_to_sell/ex_venderemo_la_nostra_casa_m.mp3",
+        "audio/it/verbs/it_audio_to_sell/ex_venderete_i_vostri_mobili_m.mp3",
+        "audio/it/verbs/it_audio_to_sell/ex_venderanno_la_loro_macchina_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_sell/ex_vendero_la_mia_macchina_f.mp3",
+        "audio/it/verbs/it_audio_to_sell/ex_venderai_il_tuo_cellulare_f.mp3",
+        "audio/it/verbs/it_audio_to_sell/ex_vendera_la_sua_bicicletta_f.mp3",
+        "audio/it/verbs/it_audio_to_sell/ex_venderemo_la_nostra_casa_f.mp3",
+        "audio/it/verbs/it_audio_to_sell/ex_venderete_i_vostri_mobili_f.mp3",
+        "audio/it/verbs/it_audio_to_sell/ex_venderanno_la_loro_macchina_f.mp3"
+      ]
+    }
   }
 }

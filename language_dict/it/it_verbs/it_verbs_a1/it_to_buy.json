@@ -58,7 +58,25 @@
         "audio/it/verbs/it_audio_to_buy/audio_voi_avete_comprato_f.mp3",
         "audio/it/verbs/it_audio_to_buy/audio_loro_hanno_comprato_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_buy/ex_ho_comprato_del_pane_m.mp3",
+        "audio/it/verbs/it_audio_to_buy/ex_hai_comprato_un_libro_m.mp3",
+        "audio/it/verbs/it_audio_to_buy/ex_ha_comprato_un_auto_m.mp3",
+        "audio/it/verbs/it_audio_to_buy/ex_abbiamo_comprato_da_mangiare_m.mp3",
+        "audio/it/verbs/it_audio_to_buy/ex_avete_comprato_dei_vestiti_m.mp3",
+        "audio/it/verbs/it_audio_to_buy/ex_hanno_comprato_una_casa_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_buy/ex_ho_comprato_del_pane_f.mp3",
+        "audio/it/verbs/it_audio_to_buy/ex_hai_comprato_un_libro_f.mp3",
+        "audio/it/verbs/it_audio_to_buy/ex_ha_comprato_un_auto_f.mp3",
+        "audio/it/verbs/it_audio_to_buy/ex_abbiamo_comprato_da_mangiare_f.mp3",
+        "audio/it/verbs/it_audio_to_buy/ex_avete_comprato_dei_vestiti_f.mp3",
+        "audio/it/verbs/it_audio_to_buy/ex_hanno_comprato_una_casa_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/it/verbs/it_audio_to_buy/audio_voi_comprate_f.mp3",
         "audio/it/verbs/it_audio_to_buy/audio_loro_comprano_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_buy/ex_compro_del_pane_m.mp3",
+        "audio/it/verbs/it_audio_to_buy/ex_compri_un_libro_m.mp3",
+        "audio/it/verbs/it_audio_to_buy/ex_compra_un_auto_m.mp3",
+        "audio/it/verbs/it_audio_to_buy/ex_compriamo_da_mangiare_m.mp3",
+        "audio/it/verbs/it_audio_to_buy/ex_comprate_dei_vestiti_m.mp3",
+        "audio/it/verbs/it_audio_to_buy/ex_comprano_una_casa_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_buy/ex_compro_del_pane_f.mp3",
+        "audio/it/verbs/it_audio_to_buy/ex_compri_un_libro_f.mp3",
+        "audio/it/verbs/it_audio_to_buy/ex_compra_un_auto_f.mp3",
+        "audio/it/verbs/it_audio_to_buy/ex_compriamo_da_mangiare_f.mp3",
+        "audio/it/verbs/it_audio_to_buy/ex_comprate_dei_vestiti_f.mp3",
+        "audio/it/verbs/it_audio_to_buy/ex_comprano_una_casa_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/it/verbs/it_audio_to_buy/audio_voi_comprerete_f.mp3",
         "audio/it/verbs/it_audio_to_buy/audio_loro_compreranno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_buy/ex_comprero_del_pane_m.mp3",
+        "audio/it/verbs/it_audio_to_buy/ex_comprerai_un_libro_m.mp3",
+        "audio/it/verbs/it_audio_to_buy/ex_comprera_un_auto_m.mp3",
+        "audio/it/verbs/it_audio_to_buy/ex_compreremo_da_mangiare_m.mp3",
+        "audio/it/verbs/it_audio_to_buy/ex_comprerete_dei_vestiti_m.mp3",
+        "audio/it/verbs/it_audio_to_buy/ex_compreranno_una_casa_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_buy/ex_comprero_del_pane_f.mp3",
+        "audio/it/verbs/it_audio_to_buy/ex_comprerai_un_libro_f.mp3",
+        "audio/it/verbs/it_audio_to_buy/ex_comprera_un_auto_f.mp3",
+        "audio/it/verbs/it_audio_to_buy/ex_compreremo_da_mangiare_f.mp3",
+        "audio/it/verbs/it_audio_to_buy/ex_comprerete_dei_vestiti_f.mp3",
+        "audio/it/verbs/it_audio_to_buy/ex_compreranno_una_casa_f.mp3"
+      ]
+    }
   }
 }

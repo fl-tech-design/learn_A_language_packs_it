@@ -58,7 +58,25 @@
         "audio/it/verbs/it_audio_to_go/audio_voi_siete_andati_f.mp3",
         "audio/it/verbs/it_audio_to_go/audio_loro_sono_andati_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_go/ex_sono_andato_al_parco_m.mp3",
+        "audio/it/verbs/it_audio_to_go/ex_sei_andato_a_casa_m.mp3",
+        "audio/it/verbs/it_audio_to_go/ex_e_andato_a_scuola_m.mp3",
+        "audio/it/verbs/it_audio_to_go/ex_siamo_andati_a_fare_la_spesa_m.mp3",
+        "audio/it/verbs/it_audio_to_go/ex_siete_andati_al_cinema_m.mp3",
+        "audio/it/verbs/it_audio_to_go/ex_sono_andati_alla_festa_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_go/ex_sono_andato_al_parco_f.mp3",
+        "audio/it/verbs/it_audio_to_go/ex_sei_andato_a_casa_f.mp3",
+        "audio/it/verbs/it_audio_to_go/ex_e_andato_a_scuola_f.mp3",
+        "audio/it/verbs/it_audio_to_go/ex_siamo_andati_a_fare_la_spesa_f.mp3",
+        "audio/it/verbs/it_audio_to_go/ex_siete_andati_al_cinema_f.mp3",
+        "audio/it/verbs/it_audio_to_go/ex_sono_andati_alla_festa_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/it/verbs/it_audio_to_go/audio_voi_andate_f.mp3",
         "audio/it/verbs/it_audio_to_go/audio_loro_vanno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_go/ex_vado_a_scuola_m.mp3",
+        "audio/it/verbs/it_audio_to_go/ex_vai_a_casa_m.mp3",
+        "audio/it/verbs/it_audio_to_go/ex_va_al_lavoro_m.mp3",
+        "audio/it/verbs/it_audio_to_go/ex_andiamo_a_fare_la_spesa_m.mp3",
+        "audio/it/verbs/it_audio_to_go/ex_andate_al_cinema_m.mp3",
+        "audio/it/verbs/it_audio_to_go/ex_vanno_alla_festa_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_go/ex_vado_a_scuola_f.mp3",
+        "audio/it/verbs/it_audio_to_go/ex_vai_a_casa_f.mp3",
+        "audio/it/verbs/it_audio_to_go/ex_va_al_lavoro_f.mp3",
+        "audio/it/verbs/it_audio_to_go/ex_andiamo_a_fare_la_spesa_f.mp3",
+        "audio/it/verbs/it_audio_to_go/ex_andate_al_cinema_f.mp3",
+        "audio/it/verbs/it_audio_to_go/ex_vanno_alla_festa_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/it/verbs/it_audio_to_go/audio_voi_andrete_f.mp3",
         "audio/it/verbs/it_audio_to_go/audio_loro_andranno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_go/ex_andro_a_scuola_m.mp3",
+        "audio/it/verbs/it_audio_to_go/ex_andrai_a_casa_m.mp3",
+        "audio/it/verbs/it_audio_to_go/ex_andra_al_lavoro_m.mp3",
+        "audio/it/verbs/it_audio_to_go/ex_andremo_a_fare_la_spesa_m.mp3",
+        "audio/it/verbs/it_audio_to_go/ex_andrete_al_cinema_m.mp3",
+        "audio/it/verbs/it_audio_to_go/ex_andranno_alla_festa_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_go/ex_andro_a_scuola_f.mp3",
+        "audio/it/verbs/it_audio_to_go/ex_andrai_a_casa_f.mp3",
+        "audio/it/verbs/it_audio_to_go/ex_andra_al_lavoro_f.mp3",
+        "audio/it/verbs/it_audio_to_go/ex_andremo_a_fare_la_spesa_f.mp3",
+        "audio/it/verbs/it_audio_to_go/ex_andrete_al_cinema_f.mp3",
+        "audio/it/verbs/it_audio_to_go/ex_andranno_alla_festa_f.mp3"
+      ]
+    }
   }
 }

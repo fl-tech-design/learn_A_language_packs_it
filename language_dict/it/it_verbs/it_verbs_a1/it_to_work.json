@@ -58,7 +58,25 @@
         "audio/it/verbs/it_audio_to_work/audio_voi_lavoravate_f.mp3",
         "audio/it/verbs/it_audio_to_work/audio_loro_lavoravano_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_work/ex_lavoravo_in_un_ufficio_m.mp3",
+        "audio/it/verbs/it_audio_to_work/ex_lavoravi_duramente_m.mp3",
+        "audio/it/verbs/it_audio_to_work/ex_lavorava_in_una_fabbrica_m.mp3",
+        "audio/it/verbs/it_audio_to_work/ex_lavoravamo_insieme_m.mp3",
+        "audio/it/verbs/it_audio_to_work/ex_lavoravate_fino_a_tardi_m.mp3",
+        "audio/it/verbs/it_audio_to_work/ex_lavoravano_a_un_progetto_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_work/ex_lavoravo_in_un_ufficio_f.mp3",
+        "audio/it/verbs/it_audio_to_work/ex_lavoravi_duramente_f.mp3",
+        "audio/it/verbs/it_audio_to_work/ex_lavorava_in_una_fabbrica_f.mp3",
+        "audio/it/verbs/it_audio_to_work/ex_lavoravamo_insieme_f.mp3",
+        "audio/it/verbs/it_audio_to_work/ex_lavoravate_fino_a_tardi_f.mp3",
+        "audio/it/verbs/it_audio_to_work/ex_lavoravano_a_un_progetto_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/it/verbs/it_audio_to_work/audio_voi_lavorate_f.mp3",
         "audio/it/verbs/it_audio_to_work/audio_loro_lavorano_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_work/ex_lavoro_in_un_ufficio_m.mp3",
+        "audio/it/verbs/it_audio_to_work/ex_lavori_duramente_m.mp3",
+        "audio/it/verbs/it_audio_to_work/ex_lavora_in_una_fabbrica_m.mp3",
+        "audio/it/verbs/it_audio_to_work/ex_lavoriamo_insieme_m.mp3",
+        "audio/it/verbs/it_audio_to_work/ex_lavorate_fino_a_tardi_m.mp3",
+        "audio/it/verbs/it_audio_to_work/ex_lavorano_a_un_progetto_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_work/ex_lavoro_in_un_ufficio_f.mp3",
+        "audio/it/verbs/it_audio_to_work/ex_lavori_duramente_f.mp3",
+        "audio/it/verbs/it_audio_to_work/ex_lavora_in_una_fabbrica_f.mp3",
+        "audio/it/verbs/it_audio_to_work/ex_lavoriamo_insieme_f.mp3",
+        "audio/it/verbs/it_audio_to_work/ex_lavorate_fino_a_tardi_f.mp3",
+        "audio/it/verbs/it_audio_to_work/ex_lavorano_a_un_progetto_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/it/verbs/it_audio_to_work/audio_voi_lavorerete_f.mp3",
         "audio/it/verbs/it_audio_to_work/audio_loro_lavoreranno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_work/ex_lavorero_in_un_ufficio_m.mp3",
+        "audio/it/verbs/it_audio_to_work/ex_lavorerai_duramente_m.mp3",
+        "audio/it/verbs/it_audio_to_work/ex_lavorera_in_una_fabbrica_m.mp3",
+        "audio/it/verbs/it_audio_to_work/ex_lavoreremo_insieme_m.mp3",
+        "audio/it/verbs/it_audio_to_work/ex_lavorerete_fino_a_tardi_m.mp3",
+        "audio/it/verbs/it_audio_to_work/ex_lavoreranno_a_un_progetto_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_work/ex_lavorero_in_un_ufficio_f.mp3",
+        "audio/it/verbs/it_audio_to_work/ex_lavorerai_duramente_f.mp3",
+        "audio/it/verbs/it_audio_to_work/ex_lavorera_in_una_fabbrica_f.mp3",
+        "audio/it/verbs/it_audio_to_work/ex_lavoreremo_insieme_f.mp3",
+        "audio/it/verbs/it_audio_to_work/ex_lavorerete_fino_a_tardi_f.mp3",
+        "audio/it/verbs/it_audio_to_work/ex_lavoreranno_a_un_progetto_f.mp3"
+      ]
+    }
   }
 }

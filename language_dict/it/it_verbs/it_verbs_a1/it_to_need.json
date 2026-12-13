@@ -58,7 +58,25 @@
         "audio/it/verbs/it_audio_to_need/audio_voi_avevate_bisogno_f.mp3",
         "audio/it/verbs/it_audio_to_need/audio_loro_avevano_bisogno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_need/ex_avevo_bisogno_di_aiuto_m.mp3",
+        "audio/it/verbs/it_audio_to_need/ex_avevi_bisogno_di_tempo_m.mp3",
+        "audio/it/verbs/it_audio_to_need/ex_aveva_bisogno_di_soldi_m.mp3",
+        "audio/it/verbs/it_audio_to_need/ex_avevamo_bisogno_di_sostegno_m.mp3",
+        "audio/it/verbs/it_audio_to_need/ex_avevate_bisogno_di_consigli_m.mp3",
+        "audio/it/verbs/it_audio_to_need/ex_avevano_bisogno_di_tranquillita_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_need/ex_avevo_bisogno_di_aiuto_f.mp3",
+        "audio/it/verbs/it_audio_to_need/ex_avevi_bisogno_di_tempo_f.mp3",
+        "audio/it/verbs/it_audio_to_need/ex_aveva_bisogno_di_soldi_f.mp3",
+        "audio/it/verbs/it_audio_to_need/ex_avevamo_bisogno_di_sostegno_f.mp3",
+        "audio/it/verbs/it_audio_to_need/ex_avevate_bisogno_di_consigli_f.mp3",
+        "audio/it/verbs/it_audio_to_need/ex_avevano_bisogno_di_tranquillita_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/it/verbs/it_audio_to_need/audio_voi_avete_bisogno_f.mp3",
         "audio/it/verbs/it_audio_to_need/audio_loro_hanno_bisogno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_need/ex_ho_bisogno_di_aiuto_m.mp3",
+        "audio/it/verbs/it_audio_to_need/ex_hai_bisogno_di_tempo_m.mp3",
+        "audio/it/verbs/it_audio_to_need/ex_ha_bisogno_di_soldi_m.mp3",
+        "audio/it/verbs/it_audio_to_need/ex_abbiamo_bisogno_di_sostegno_m.mp3",
+        "audio/it/verbs/it_audio_to_need/ex_avete_bisogno_di_consigli_m.mp3",
+        "audio/it/verbs/it_audio_to_need/ex_hanno_bisogno_di_tranquillita_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_need/ex_ho_bisogno_di_aiuto_f.mp3",
+        "audio/it/verbs/it_audio_to_need/ex_hai_bisogno_di_tempo_f.mp3",
+        "audio/it/verbs/it_audio_to_need/ex_ha_bisogno_di_soldi_f.mp3",
+        "audio/it/verbs/it_audio_to_need/ex_abbiamo_bisogno_di_sostegno_f.mp3",
+        "audio/it/verbs/it_audio_to_need/ex_avete_bisogno_di_consigli_f.mp3",
+        "audio/it/verbs/it_audio_to_need/ex_hanno_bisogno_di_tranquillita_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/it/verbs/it_audio_to_need/audio_voi_avrete_bisogno_f.mp3",
         "audio/it/verbs/it_audio_to_need/audio_loro_avranno_bisogno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_need/ex_avro_bisogno_di_aiuto_m.mp3",
+        "audio/it/verbs/it_audio_to_need/ex_avrai_bisogno_di_tempo_m.mp3",
+        "audio/it/verbs/it_audio_to_need/ex_avra_bisogno_di_soldi_m.mp3",
+        "audio/it/verbs/it_audio_to_need/ex_avremo_bisogno_di_sostegno_m.mp3",
+        "audio/it/verbs/it_audio_to_need/ex_avrete_bisogno_di_consigli_m.mp3",
+        "audio/it/verbs/it_audio_to_need/ex_avranno_bisogno_di_tranquillita_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_need/ex_avro_bisogno_di_aiuto_f.mp3",
+        "audio/it/verbs/it_audio_to_need/ex_avrai_bisogno_di_tempo_f.mp3",
+        "audio/it/verbs/it_audio_to_need/ex_avra_bisogno_di_soldi_f.mp3",
+        "audio/it/verbs/it_audio_to_need/ex_avremo_bisogno_di_sostegno_f.mp3",
+        "audio/it/verbs/it_audio_to_need/ex_avrete_bisogno_di_consigli_f.mp3",
+        "audio/it/verbs/it_audio_to_need/ex_avranno_bisogno_di_tranquillita_f.mp3"
+      ]
+    }
   }
 }

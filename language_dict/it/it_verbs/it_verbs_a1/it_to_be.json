@@ -58,7 +58,25 @@
         "audio/it/verbs/it_audio_to_be/audio_voi_eravate_f.mp3",
         "audio/it/verbs/it_audio_to_be/audio_loro_erano_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_be/ex_ero_al_parco_m.mp3",
+        "audio/it/verbs/it_audio_to_be/ex_eri_stanco_m.mp3",
+        "audio/it/verbs/it_audio_to_be/ex_era_felice_m.mp3",
+        "audio/it/verbs/it_audio_to_be/ex_eravamo_a_casa_m.mp3",
+        "audio/it/verbs/it_audio_to_be/ex_eravate_in_ritardo_m.mp3",
+        "audio/it/verbs/it_audio_to_be/ex_erano_gentili_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_be/ex_ero_al_parco_f.mp3",
+        "audio/it/verbs/it_audio_to_be/ex_eri_stanco_f.mp3",
+        "audio/it/verbs/it_audio_to_be/ex_era_felice_f.mp3",
+        "audio/it/verbs/it_audio_to_be/ex_eravamo_a_casa_f.mp3",
+        "audio/it/verbs/it_audio_to_be/ex_eravate_in_ritardo_f.mp3",
+        "audio/it/verbs/it_audio_to_be/ex_erano_gentili_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/it/verbs/it_audio_to_be/audio_voi_siete_f.mp3",
         "audio/it/verbs/it_audio_to_be/audio_loro_sono_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_be/ex_sono_stanco_m.mp3",
+        "audio/it/verbs/it_audio_to_be/ex_sei_gentile_m.mp3",
+        "audio/it/verbs/it_audio_to_be/ex_e_felice_m.mp3",
+        "audio/it/verbs/it_audio_to_be/ex_siamo_a_casa_m.mp3",
+        "audio/it/verbs/it_audio_to_be/ex_siete_in_ritardo_m.mp3",
+        "audio/it/verbs/it_audio_to_be/ex_sono_gentili_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_be/ex_sono_stanco_f.mp3",
+        "audio/it/verbs/it_audio_to_be/ex_sei_gentile_f.mp3",
+        "audio/it/verbs/it_audio_to_be/ex_e_felice_f.mp3",
+        "audio/it/verbs/it_audio_to_be/ex_siamo_a_casa_f.mp3",
+        "audio/it/verbs/it_audio_to_be/ex_siete_in_ritardo_f.mp3",
+        "audio/it/verbs/it_audio_to_be/ex_sono_gentili_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/it/verbs/it_audio_to_be/audio_voi_sarete_f.mp3",
         "audio/it/verbs/it_audio_to_be/audio_loro_saranno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_be/ex_ci_saro_m.mp3",
+        "audio/it/verbs/it_audio_to_be/ex_sarai_felice_m.mp3",
+        "audio/it/verbs/it_audio_to_be/ex_sara_qui_m.mp3",
+        "audio/it/verbs/it_audio_to_be/ex_ci_saremo_m.mp3",
+        "audio/it/verbs/it_audio_to_be/ex_sarete_in_ritardo_m.mp3",
+        "audio/it/verbs/it_audio_to_be/ex_saranno_pronti_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_be/ex_ci_saro_f.mp3",
+        "audio/it/verbs/it_audio_to_be/ex_sarai_felice_f.mp3",
+        "audio/it/verbs/it_audio_to_be/ex_sara_qui_f.mp3",
+        "audio/it/verbs/it_audio_to_be/ex_ci_saremo_f.mp3",
+        "audio/it/verbs/it_audio_to_be/ex_sarete_in_ritardo_f.mp3",
+        "audio/it/verbs/it_audio_to_be/ex_saranno_pronti_f.mp3"
+      ]
+    }
   }
 }

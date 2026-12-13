@@ -58,7 +58,25 @@
         "audio/it/verbs/it_audio_to_should/audio_voi_dovevate_f.mp3",
         "audio/it/verbs/it_audio_to_should/audio_loro_dovevano_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_should/ex_dovevo_studiare_m.mp3",
+        "audio/it/verbs/it_audio_to_should/ex_dovevi_aiutare_m.mp3",
+        "audio/it/verbs/it_audio_to_should/ex_doveva_ascoltare_m.mp3",
+        "audio/it/verbs/it_audio_to_should/ex_dovevamo_aspettare_m.mp3",
+        "audio/it/verbs/it_audio_to_should/ex_dovevate_chiedere_m.mp3",
+        "audio/it/verbs/it_audio_to_should/ex_dovevano_rimanere_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_should/ex_dovevo_studiare_f.mp3",
+        "audio/it/verbs/it_audio_to_should/ex_dovevi_aiutare_f.mp3",
+        "audio/it/verbs/it_audio_to_should/ex_doveva_ascoltare_f.mp3",
+        "audio/it/verbs/it_audio_to_should/ex_dovevamo_aspettare_f.mp3",
+        "audio/it/verbs/it_audio_to_should/ex_dovevate_chiedere_f.mp3",
+        "audio/it/verbs/it_audio_to_should/ex_dovevano_rimanere_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/it/verbs/it_audio_to_should/audio_voi_dovete_f.mp3",
         "audio/it/verbs/it_audio_to_should/audio_loro_devono_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_should/ex_devo_studiare_m.mp3",
+        "audio/it/verbs/it_audio_to_should/ex_devi_aiutare_m.mp3",
+        "audio/it/verbs/it_audio_to_should/ex_deve_ascoltare_m.mp3",
+        "audio/it/verbs/it_audio_to_should/ex_dobbiamo_aspettare_m.mp3",
+        "audio/it/verbs/it_audio_to_should/ex_dovete_chiedere_m.mp3",
+        "audio/it/verbs/it_audio_to_should/ex_devono_rimanere_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_should/ex_devo_studiare_f.mp3",
+        "audio/it/verbs/it_audio_to_should/ex_devi_aiutare_f.mp3",
+        "audio/it/verbs/it_audio_to_should/ex_deve_ascoltare_f.mp3",
+        "audio/it/verbs/it_audio_to_should/ex_dobbiamo_aspettare_f.mp3",
+        "audio/it/verbs/it_audio_to_should/ex_dovete_chiedere_f.mp3",
+        "audio/it/verbs/it_audio_to_should/ex_devono_rimanere_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/it/verbs/it_audio_to_should/audio_voi_dovrete_f.mp3",
         "audio/it/verbs/it_audio_to_should/audio_loro_dovranno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_should/ex_dovro_studiare_m.mp3",
+        "audio/it/verbs/it_audio_to_should/ex_dovrai_aiutare_m.mp3",
+        "audio/it/verbs/it_audio_to_should/ex_dovra_ascoltare_m.mp3",
+        "audio/it/verbs/it_audio_to_should/ex_dovremo_aspettare_m.mp3",
+        "audio/it/verbs/it_audio_to_should/ex_dovrete_chiedere_m.mp3",
+        "audio/it/verbs/it_audio_to_should/ex_dovranno_rimanere_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_should/ex_dovro_studiare_f.mp3",
+        "audio/it/verbs/it_audio_to_should/ex_dovrai_aiutare_f.mp3",
+        "audio/it/verbs/it_audio_to_should/ex_dovra_ascoltare_f.mp3",
+        "audio/it/verbs/it_audio_to_should/ex_dovremo_aspettare_f.mp3",
+        "audio/it/verbs/it_audio_to_should/ex_dovrete_chiedere_f.mp3",
+        "audio/it/verbs/it_audio_to_should/ex_dovranno_rimanere_f.mp3"
+      ]
+    }
   }
 }

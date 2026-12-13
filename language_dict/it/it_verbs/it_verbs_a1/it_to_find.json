@@ -58,7 +58,25 @@
         "audio/it/verbs/it_audio_to_find/audio_voi_avete_trovato_f.mp3",
         "audio/it/verbs/it_audio_to_find/audio_loro_hanno_trovato_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_find/ex_ho_trovato_la_mia_chiave_m.mp3",
+        "audio/it/verbs/it_audio_to_find/ex_hai_trovato_il_tuo_cellulare_m.mp3",
+        "audio/it/verbs/it_audio_to_find/ex_ha_trovato_il_suo_portafoglio_m.mp3",
+        "audio/it/verbs/it_audio_to_find/ex_abbiamo_trovato_la_soluzione_m.mp3",
+        "audio/it/verbs/it_audio_to_find/ex_avete_trovato_le_chiavi_m.mp3",
+        "audio/it/verbs/it_audio_to_find/ex_hanno_trovato_il_gatto_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_find/ex_ho_trovato_la_mia_chiave_f.mp3",
+        "audio/it/verbs/it_audio_to_find/ex_hai_trovato_il_tuo_cellulare_f.mp3",
+        "audio/it/verbs/it_audio_to_find/ex_ha_trovato_il_suo_portafoglio_f.mp3",
+        "audio/it/verbs/it_audio_to_find/ex_abbiamo_trovato_la_soluzione_f.mp3",
+        "audio/it/verbs/it_audio_to_find/ex_avete_trovato_le_chiavi_f.mp3",
+        "audio/it/verbs/it_audio_to_find/ex_hanno_trovato_il_gatto_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/it/verbs/it_audio_to_find/audio_voi_trovate_f.mp3",
         "audio/it/verbs/it_audio_to_find/audio_loro_trovano_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_find/ex_non_trovo_la_mia_chiave_m.mp3",
+        "audio/it/verbs/it_audio_to_find/ex_trovi_il_tuo_cellulare_m.mp3",
+        "audio/it/verbs/it_audio_to_find/ex_trova_il_suo_portafoglio_m.mp3",
+        "audio/it/verbs/it_audio_to_find/ex_troviamo_la_soluzione_m.mp3",
+        "audio/it/verbs/it_audio_to_find/ex_trovate_le_chiavi_m.mp3",
+        "audio/it/verbs/it_audio_to_find/ex_trovano_il_gatto_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_find/ex_non_trovo_la_mia_chiave_f.mp3",
+        "audio/it/verbs/it_audio_to_find/ex_trovi_il_tuo_cellulare_f.mp3",
+        "audio/it/verbs/it_audio_to_find/ex_trova_il_suo_portafoglio_f.mp3",
+        "audio/it/verbs/it_audio_to_find/ex_troviamo_la_soluzione_f.mp3",
+        "audio/it/verbs/it_audio_to_find/ex_trovate_le_chiavi_f.mp3",
+        "audio/it/verbs/it_audio_to_find/ex_trovano_il_gatto_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/it/verbs/it_audio_to_find/audio_voi_troverete_f.mp3",
         "audio/it/verbs/it_audio_to_find/audio_loro_troveranno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_find/ex_trovero_la_mia_chiave_m.mp3",
+        "audio/it/verbs/it_audio_to_find/ex_troverai_il_tuo_cellulare_m.mp3",
+        "audio/it/verbs/it_audio_to_find/ex_trovera_il_suo_portafoglio_m.mp3",
+        "audio/it/verbs/it_audio_to_find/ex_troveremo_la_soluzione_m.mp3",
+        "audio/it/verbs/it_audio_to_find/ex_troverete_le_chiavi_m.mp3",
+        "audio/it/verbs/it_audio_to_find/ex_troveranno_il_gatto_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_find/ex_trovero_la_mia_chiave_f.mp3",
+        "audio/it/verbs/it_audio_to_find/ex_troverai_il_tuo_cellulare_f.mp3",
+        "audio/it/verbs/it_audio_to_find/ex_trovera_il_suo_portafoglio_f.mp3",
+        "audio/it/verbs/it_audio_to_find/ex_troveremo_la_soluzione_f.mp3",
+        "audio/it/verbs/it_audio_to_find/ex_troverete_le_chiavi_f.mp3",
+        "audio/it/verbs/it_audio_to_find/ex_troveranno_il_gatto_f.mp3"
+      ]
+    }
   }
 }

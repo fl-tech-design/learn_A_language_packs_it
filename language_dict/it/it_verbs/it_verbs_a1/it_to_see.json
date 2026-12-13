@@ -58,7 +58,25 @@
         "audio/it/verbs/it_audio_to_see/audio_voi_avete_visto_f.mp3",
         "audio/it/verbs/it_audio_to_see/audio_loro_hanno_visto_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_see/ex_ho_visto_un_film_m.mp3",
+        "audio/it/verbs/it_audio_to_see/ex_hai_visto_una_macchina_m.mp3",
+        "audio/it/verbs/it_audio_to_see/ex_ha_visto_un_cane_m.mp3",
+        "audio/it/verbs/it_audio_to_see/ex_abbiamo_visto_una_casa_m.mp3",
+        "audio/it/verbs/it_audio_to_see/ex_avete_visto_un_albero_m.mp3",
+        "audio/it/verbs/it_audio_to_see/ex_hanno_visto_un_uccello_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_see/ex_ho_visto_un_film_f.mp3",
+        "audio/it/verbs/it_audio_to_see/ex_hai_visto_una_macchina_f.mp3",
+        "audio/it/verbs/it_audio_to_see/ex_ha_visto_un_cane_f.mp3",
+        "audio/it/verbs/it_audio_to_see/ex_abbiamo_visto_una_casa_f.mp3",
+        "audio/it/verbs/it_audio_to_see/ex_avete_visto_un_albero_f.mp3",
+        "audio/it/verbs/it_audio_to_see/ex_hanno_visto_un_uccello_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/it/verbs/it_audio_to_see/audio_voi_vedete_f.mp3",
         "audio/it/verbs/it_audio_to_see/audio_loro_vedono_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_see/ex_vedo_un_film_m.mp3",
+        "audio/it/verbs/it_audio_to_see/ex_vedi_una_macchina_m.mp3",
+        "audio/it/verbs/it_audio_to_see/ex_vede_un_cane_m.mp3",
+        "audio/it/verbs/it_audio_to_see/ex_vediamo_una_casa_m.mp3",
+        "audio/it/verbs/it_audio_to_see/ex_vedete_un_albero_m.mp3",
+        "audio/it/verbs/it_audio_to_see/ex_vedono_un_uccello_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_see/ex_vedo_un_film_f.mp3",
+        "audio/it/verbs/it_audio_to_see/ex_vedi_una_macchina_f.mp3",
+        "audio/it/verbs/it_audio_to_see/ex_vede_un_cane_f.mp3",
+        "audio/it/verbs/it_audio_to_see/ex_vediamo_una_casa_f.mp3",
+        "audio/it/verbs/it_audio_to_see/ex_vedete_un_albero_f.mp3",
+        "audio/it/verbs/it_audio_to_see/ex_vedono_un_uccello_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/it/verbs/it_audio_to_see/audio_voi_vedrete_f.mp3",
         "audio/it/verbs/it_audio_to_see/audio_loro_vedranno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_see/ex_vedro_un_film_m.mp3",
+        "audio/it/verbs/it_audio_to_see/ex_vedrai_una_macchina_m.mp3",
+        "audio/it/verbs/it_audio_to_see/ex_vedra_un_cane_m.mp3",
+        "audio/it/verbs/it_audio_to_see/ex_vedremo_una_casa_m.mp3",
+        "audio/it/verbs/it_audio_to_see/ex_vedrete_un_albero_m.mp3",
+        "audio/it/verbs/it_audio_to_see/ex_vedranno_un_uccello_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_see/ex_vedro_un_film_f.mp3",
+        "audio/it/verbs/it_audio_to_see/ex_vedrai_una_macchina_f.mp3",
+        "audio/it/verbs/it_audio_to_see/ex_vedra_un_cane_f.mp3",
+        "audio/it/verbs/it_audio_to_see/ex_vedremo_una_casa_f.mp3",
+        "audio/it/verbs/it_audio_to_see/ex_vedrete_un_albero_f.mp3",
+        "audio/it/verbs/it_audio_to_see/ex_vedranno_un_uccello_f.mp3"
+      ]
+    }
   }
 }

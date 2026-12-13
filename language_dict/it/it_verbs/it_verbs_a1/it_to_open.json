@@ -58,7 +58,25 @@
         "audio/it/verbs/it_audio_to_open/audio_voi_avete_aperto_f.mp3",
         "audio/it/verbs/it_audio_to_open/audio_loro_hanno_aperto_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_open/ex_ho_aperto_la_porta_m.mp3",
+        "audio/it/verbs/it_audio_to_open/ex_hai_aperto_la_finestra_m.mp3",
+        "audio/it/verbs/it_audio_to_open/ex_ha_aperto_la_scatola_m.mp3",
+        "audio/it/verbs/it_audio_to_open/ex_abbiamo_aperto_il_pacco_m.mp3",
+        "audio/it/verbs/it_audio_to_open/ex_avete_aperto_le_porte_m.mp3",
+        "audio/it/verbs/it_audio_to_open/ex_hanno_aperto_le_finestre_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_open/ex_ho_aperto_la_porta_f.mp3",
+        "audio/it/verbs/it_audio_to_open/ex_hai_aperto_la_finestra_f.mp3",
+        "audio/it/verbs/it_audio_to_open/ex_ha_aperto_la_scatola_f.mp3",
+        "audio/it/verbs/it_audio_to_open/ex_abbiamo_aperto_il_pacco_f.mp3",
+        "audio/it/verbs/it_audio_to_open/ex_avete_aperto_le_porte_f.mp3",
+        "audio/it/verbs/it_audio_to_open/ex_hanno_aperto_le_finestre_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/it/verbs/it_audio_to_open/audio_voi_aprite_f.mp3",
         "audio/it/verbs/it_audio_to_open/audio_loro_aprono_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_open/ex_apro_la_porta_m.mp3",
+        "audio/it/verbs/it_audio_to_open/ex_apri_la_finestra_m.mp3",
+        "audio/it/verbs/it_audio_to_open/ex_apre_la_scatola_m.mp3",
+        "audio/it/verbs/it_audio_to_open/ex_apriamo_il_pacco_m.mp3",
+        "audio/it/verbs/it_audio_to_open/ex_aprite_le_porte_m.mp3",
+        "audio/it/verbs/it_audio_to_open/ex_aprono_le_finestre_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_open/ex_apro_la_porta_f.mp3",
+        "audio/it/verbs/it_audio_to_open/ex_apri_la_finestra_f.mp3",
+        "audio/it/verbs/it_audio_to_open/ex_apre_la_scatola_f.mp3",
+        "audio/it/verbs/it_audio_to_open/ex_apriamo_il_pacco_f.mp3",
+        "audio/it/verbs/it_audio_to_open/ex_aprite_le_porte_f.mp3",
+        "audio/it/verbs/it_audio_to_open/ex_aprono_le_finestre_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/it/verbs/it_audio_to_open/audio_voi_aprirete_f.mp3",
         "audio/it/verbs/it_audio_to_open/audio_loro_apriranno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_open/ex_apriro_la_porta_m.mp3",
+        "audio/it/verbs/it_audio_to_open/ex_aprirai_la_finestra_m.mp3",
+        "audio/it/verbs/it_audio_to_open/ex_aprira_la_scatola_m.mp3",
+        "audio/it/verbs/it_audio_to_open/ex_apriremo_il_pacco_m.mp3",
+        "audio/it/verbs/it_audio_to_open/ex_aprirete_le_porte_m.mp3",
+        "audio/it/verbs/it_audio_to_open/ex_apriranno_le_finestre_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_open/ex_apriro_la_porta_f.mp3",
+        "audio/it/verbs/it_audio_to_open/ex_aprirai_la_finestra_f.mp3",
+        "audio/it/verbs/it_audio_to_open/ex_aprira_la_scatola_f.mp3",
+        "audio/it/verbs/it_audio_to_open/ex_apriremo_il_pacco_f.mp3",
+        "audio/it/verbs/it_audio_to_open/ex_aprirete_le_porte_f.mp3",
+        "audio/it/verbs/it_audio_to_open/ex_apriranno_le_finestre_f.mp3"
+      ]
+    }
   }
 }

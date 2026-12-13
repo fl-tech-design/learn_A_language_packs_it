@@ -58,7 +58,25 @@
         "audio/it/verbs/it_audio_to_have/audio_voi_avevate_f.mp3",
         "audio/it/verbs/it_audio_to_have/audio_loro_avevano_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_have/ex_avevo_un_cane_m.mp3",
+        "audio/it/verbs/it_audio_to_have/ex_avevi_una_macchina_m.mp3",
+        "audio/it/verbs/it_audio_to_have/ex_aveva_un_libro_m.mp3",
+        "audio/it/verbs/it_audio_to_have/ex_avevamo_tempo_m.mp3",
+        "audio/it/verbs/it_audio_to_have/ex_vi_siete_divertiti_m.mp3",
+        "audio/it/verbs/it_audio_to_have/ex_avevano_una_casa_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_have/ex_avevo_un_cane_f.mp3",
+        "audio/it/verbs/it_audio_to_have/ex_avevi_una_macchina_f.mp3",
+        "audio/it/verbs/it_audio_to_have/ex_aveva_un_libro_f.mp3",
+        "audio/it/verbs/it_audio_to_have/ex_avevamo_tempo_f.mp3",
+        "audio/it/verbs/it_audio_to_have/ex_vi_siete_divertiti_f.mp3",
+        "audio/it/verbs/it_audio_to_have/ex_avevano_una_casa_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/it/verbs/it_audio_to_have/audio_voi_avete_f.mp3",
         "audio/it/verbs/it_audio_to_have/audio_loro_hanno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_have/ex_ho_un_gatto_m.mp3",
+        "audio/it/verbs/it_audio_to_have/ex_hai_una_penna_m.mp3",
+        "audio/it/verbs/it_audio_to_have/ex_ha_una_bicicletta_m.mp3",
+        "audio/it/verbs/it_audio_to_have/ex_abbiamo_tempo_m.mp3",
+        "audio/it/verbs/it_audio_to_have/ex_vi_divertite_m.mp3",
+        "audio/it/verbs/it_audio_to_have/ex_hanno_una_casa_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_have/ex_ho_un_gatto_f.mp3",
+        "audio/it/verbs/it_audio_to_have/ex_hai_una_penna_f.mp3",
+        "audio/it/verbs/it_audio_to_have/ex_ha_una_bicicletta_f.mp3",
+        "audio/it/verbs/it_audio_to_have/ex_abbiamo_tempo_f.mp3",
+        "audio/it/verbs/it_audio_to_have/ex_vi_divertite_f.mp3",
+        "audio/it/verbs/it_audio_to_have/ex_hanno_una_casa_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/it/verbs/it_audio_to_have/audio_voi_avrete_f.mp3",
         "audio/it/verbs/it_audio_to_have/audio_loro_avranno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_have/ex_avro_una_macchina_m.mp3",
+        "audio/it/verbs/it_audio_to_have/ex_avrai_tempo_m.mp3",
+        "audio/it/verbs/it_audio_to_have/ex_avra_una_bicicletta_m.mp3",
+        "audio/it/verbs/it_audio_to_have/ex_avremo_momenti_divertenti_m.mp3",
+        "audio/it/verbs/it_audio_to_have/ex_avrete_una_casa_m.mp3",
+        "audio/it/verbs/it_audio_to_have/ex_avranno_tempo_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_have/ex_avro_una_macchina_f.mp3",
+        "audio/it/verbs/it_audio_to_have/ex_avrai_tempo_f.mp3",
+        "audio/it/verbs/it_audio_to_have/ex_avra_una_bicicletta_f.mp3",
+        "audio/it/verbs/it_audio_to_have/ex_avremo_momenti_divertenti_f.mp3",
+        "audio/it/verbs/it_audio_to_have/ex_avrete_una_casa_f.mp3",
+        "audio/it/verbs/it_audio_to_have/ex_avranno_tempo_f.mp3"
+      ]
+    }
   }
 }

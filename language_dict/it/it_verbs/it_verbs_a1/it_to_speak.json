@@ -58,7 +58,25 @@
         "audio/it/verbs/it_audio_to_speak/audio_voi_avete_parlato_f.mp3",
         "audio/it/verbs/it_audio_to_speak/audio_loro_hanno_parlato_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_speak/ex_ho_parlato_tedesco_m.mp3",
+        "audio/it/verbs/it_audio_to_speak/ex_hai_parlato_inglese_m.mp3",
+        "audio/it/verbs/it_audio_to_speak/ex_ha_parlato_francese_m.mp3",
+        "audio/it/verbs/it_audio_to_speak/ex_abbiamo_parlato_insieme_m.mp3",
+        "audio/it/verbs/it_audio_to_speak/ex_avete_parlato_spagnolo_m.mp3",
+        "audio/it/verbs/it_audio_to_speak/ex_hanno_parlato_italiano_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_speak/ex_ho_parlato_tedesco_f.mp3",
+        "audio/it/verbs/it_audio_to_speak/ex_hai_parlato_inglese_f.mp3",
+        "audio/it/verbs/it_audio_to_speak/ex_ha_parlato_francese_f.mp3",
+        "audio/it/verbs/it_audio_to_speak/ex_abbiamo_parlato_insieme_f.mp3",
+        "audio/it/verbs/it_audio_to_speak/ex_avete_parlato_spagnolo_f.mp3",
+        "audio/it/verbs/it_audio_to_speak/ex_hanno_parlato_italiano_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/it/verbs/it_audio_to_speak/audio_voi_parlate_f.mp3",
         "audio/it/verbs/it_audio_to_speak/audio_loro_parlano_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_speak/ex_parlo_tedesco_m.mp3",
+        "audio/it/verbs/it_audio_to_speak/ex_parli_inglese_m.mp3",
+        "audio/it/verbs/it_audio_to_speak/ex_parla_francese_m.mp3",
+        "audio/it/verbs/it_audio_to_speak/ex_parliamo_insieme_m.mp3",
+        "audio/it/verbs/it_audio_to_speak/ex_parlate_spagnolo_m.mp3",
+        "audio/it/verbs/it_audio_to_speak/ex_parlano_italiano_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_speak/ex_parlo_tedesco_f.mp3",
+        "audio/it/verbs/it_audio_to_speak/ex_parli_inglese_f.mp3",
+        "audio/it/verbs/it_audio_to_speak/ex_parla_francese_f.mp3",
+        "audio/it/verbs/it_audio_to_speak/ex_parliamo_insieme_f.mp3",
+        "audio/it/verbs/it_audio_to_speak/ex_parlate_spagnolo_f.mp3",
+        "audio/it/verbs/it_audio_to_speak/ex_parlano_italiano_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/it/verbs/it_audio_to_speak/audio_voi_parlerete_f.mp3",
         "audio/it/verbs/it_audio_to_speak/audio_loro_parleranno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_speak/ex_parlero_tedesco_m.mp3",
+        "audio/it/verbs/it_audio_to_speak/ex_parlerai_inglese_m.mp3",
+        "audio/it/verbs/it_audio_to_speak/ex_parlera_francese_m.mp3",
+        "audio/it/verbs/it_audio_to_speak/ex_parleremo_insieme_m.mp3",
+        "audio/it/verbs/it_audio_to_speak/ex_parlerete_spagnolo_m.mp3",
+        "audio/it/verbs/it_audio_to_speak/ex_parleranno_italiano_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_speak/ex_parlero_tedesco_f.mp3",
+        "audio/it/verbs/it_audio_to_speak/ex_parlerai_inglese_f.mp3",
+        "audio/it/verbs/it_audio_to_speak/ex_parlera_francese_f.mp3",
+        "audio/it/verbs/it_audio_to_speak/ex_parleremo_insieme_f.mp3",
+        "audio/it/verbs/it_audio_to_speak/ex_parlerete_spagnolo_f.mp3",
+        "audio/it/verbs/it_audio_to_speak/ex_parleranno_italiano_f.mp3"
+      ]
+    }
   }
 }

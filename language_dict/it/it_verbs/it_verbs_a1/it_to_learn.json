@@ -58,7 +58,25 @@
         "audio/it/verbs/it_audio_to_learn/audio_voi_avete_imparato_f.mp3",
         "audio/it/verbs/it_audio_to_learn/audio_loro_hanno_imparato_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_learn/ex_ho_imparato_il_tedesco_m.mp3",
+        "audio/it/verbs/it_audio_to_learn/ex_hai_imparato_in_fretta_m.mp3",
+        "audio/it/verbs/it_audio_to_learn/ex_ha_imparato_l_inglese_m.mp3",
+        "audio/it/verbs/it_audio_to_learn/ex_abbiamo_imparato_insieme_m.mp3",
+        "audio/it/verbs/it_audio_to_learn/ex_avete_imparato_molto_m.mp3",
+        "audio/it/verbs/it_audio_to_learn/ex_hanno_imparato_lo_spagnolo_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_learn/ex_ho_imparato_il_tedesco_f.mp3",
+        "audio/it/verbs/it_audio_to_learn/ex_hai_imparato_in_fretta_f.mp3",
+        "audio/it/verbs/it_audio_to_learn/ex_ha_imparato_l_inglese_f.mp3",
+        "audio/it/verbs/it_audio_to_learn/ex_abbiamo_imparato_insieme_f.mp3",
+        "audio/it/verbs/it_audio_to_learn/ex_avete_imparato_molto_f.mp3",
+        "audio/it/verbs/it_audio_to_learn/ex_hanno_imparato_lo_spagnolo_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/it/verbs/it_audio_to_learn/audio_voi_imparate_f.mp3",
         "audio/it/verbs/it_audio_to_learn/audio_loro_imparano_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_learn/ex_imparo_il_tedesco_m.mp3",
+        "audio/it/verbs/it_audio_to_learn/ex_impari_in_fretta_m.mp3",
+        "audio/it/verbs/it_audio_to_learn/ex_impara_l_inglese_m.mp3",
+        "audio/it/verbs/it_audio_to_learn/ex_impariamo_insieme_m.mp3",
+        "audio/it/verbs/it_audio_to_learn/ex_imparate_molto_m.mp3",
+        "audio/it/verbs/it_audio_to_learn/ex_imparano_lo_spagnolo_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_learn/ex_imparo_il_tedesco_f.mp3",
+        "audio/it/verbs/it_audio_to_learn/ex_impari_in_fretta_f.mp3",
+        "audio/it/verbs/it_audio_to_learn/ex_impara_l_inglese_f.mp3",
+        "audio/it/verbs/it_audio_to_learn/ex_impariamo_insieme_f.mp3",
+        "audio/it/verbs/it_audio_to_learn/ex_imparate_molto_f.mp3",
+        "audio/it/verbs/it_audio_to_learn/ex_imparano_lo_spagnolo_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/it/verbs/it_audio_to_learn/audio_voi_imparerete_f.mp3",
         "audio/it/verbs/it_audio_to_learn/audio_loro_impareranno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_learn/ex_imparero_il_tedesco_m.mp3",
+        "audio/it/verbs/it_audio_to_learn/ex_imparerai_in_fretta_m.mp3",
+        "audio/it/verbs/it_audio_to_learn/ex_imparera_l_inglese_m.mp3",
+        "audio/it/verbs/it_audio_to_learn/ex_impareremo_insieme_m.mp3",
+        "audio/it/verbs/it_audio_to_learn/ex_imparerete_molto_m.mp3",
+        "audio/it/verbs/it_audio_to_learn/ex_impareranno_lo_spagnolo_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_learn/ex_imparero_il_tedesco_f.mp3",
+        "audio/it/verbs/it_audio_to_learn/ex_imparerai_in_fretta_f.mp3",
+        "audio/it/verbs/it_audio_to_learn/ex_imparera_l_inglese_f.mp3",
+        "audio/it/verbs/it_audio_to_learn/ex_impareremo_insieme_f.mp3",
+        "audio/it/verbs/it_audio_to_learn/ex_imparerete_molto_f.mp3",
+        "audio/it/verbs/it_audio_to_learn/ex_impareranno_lo_spagnolo_f.mp3"
+      ]
+    }
   }
 }

@@ -58,7 +58,25 @@
         "audio/it/verbs/it_audio_to_read/audio_voi_avete_letto_f.mp3",
         "audio/it/verbs/it_audio_to_read/audio_loro_hanno_letto_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_read/ex_ho_letto_un_libro_m.mp3",
+        "audio/it/verbs/it_audio_to_read/ex_hai_letto_una_rivista_m.mp3",
+        "audio/it/verbs/it_audio_to_read/ex_ha_letto_un_giornale_m.mp3",
+        "audio/it/verbs/it_audio_to_read/ex_abbiamo_letto_una_storia_m.mp3",
+        "audio/it/verbs/it_audio_to_read/ex_avete_letto_una_poesia_m.mp3",
+        "audio/it/verbs/it_audio_to_read/ex_hanno_letto_una_lettera_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_read/ex_ho_letto_un_libro_f.mp3",
+        "audio/it/verbs/it_audio_to_read/ex_hai_letto_una_rivista_f.mp3",
+        "audio/it/verbs/it_audio_to_read/ex_ha_letto_un_giornale_f.mp3",
+        "audio/it/verbs/it_audio_to_read/ex_abbiamo_letto_una_storia_f.mp3",
+        "audio/it/verbs/it_audio_to_read/ex_avete_letto_una_poesia_f.mp3",
+        "audio/it/verbs/it_audio_to_read/ex_hanno_letto_una_lettera_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/it/verbs/it_audio_to_read/audio_voi_leggete_f.mp3",
         "audio/it/verbs/it_audio_to_read/audio_loro_leggono_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_read/ex_leggo_un_libro_m.mp3",
+        "audio/it/verbs/it_audio_to_read/ex_leggi_una_rivista_m.mp3",
+        "audio/it/verbs/it_audio_to_read/ex_legge_un_giornale_m.mp3",
+        "audio/it/verbs/it_audio_to_read/ex_leggiamo_una_storia_m.mp3",
+        "audio/it/verbs/it_audio_to_read/ex_leggete_una_poesia_m.mp3",
+        "audio/it/verbs/it_audio_to_read/ex_leggono_una_lettera_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_read/ex_leggo_un_libro_f.mp3",
+        "audio/it/verbs/it_audio_to_read/ex_leggi_una_rivista_f.mp3",
+        "audio/it/verbs/it_audio_to_read/ex_legge_un_giornale_f.mp3",
+        "audio/it/verbs/it_audio_to_read/ex_leggiamo_una_storia_f.mp3",
+        "audio/it/verbs/it_audio_to_read/ex_leggete_una_poesia_f.mp3",
+        "audio/it/verbs/it_audio_to_read/ex_leggono_una_lettera_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/it/verbs/it_audio_to_read/audio_voi_leggerete_f.mp3",
         "audio/it/verbs/it_audio_to_read/audio_loro_leggeranno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_read/ex_leggero_un_libro_m.mp3",
+        "audio/it/verbs/it_audio_to_read/ex_leggerai_una_rivista_m.mp3",
+        "audio/it/verbs/it_audio_to_read/ex_leggera_un_giornale_m.mp3",
+        "audio/it/verbs/it_audio_to_read/ex_leggeremo_una_storia_m.mp3",
+        "audio/it/verbs/it_audio_to_read/ex_leggerete_una_poesia_m.mp3",
+        "audio/it/verbs/it_audio_to_read/ex_leggeranno_una_lettera_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_read/ex_leggero_un_libro_f.mp3",
+        "audio/it/verbs/it_audio_to_read/ex_leggerai_una_rivista_f.mp3",
+        "audio/it/verbs/it_audio_to_read/ex_leggera_un_giornale_f.mp3",
+        "audio/it/verbs/it_audio_to_read/ex_leggeremo_una_storia_f.mp3",
+        "audio/it/verbs/it_audio_to_read/ex_leggerete_una_poesia_f.mp3",
+        "audio/it/verbs/it_audio_to_read/ex_leggeranno_una_lettera_f.mp3"
+      ]
+    }
   }
 }

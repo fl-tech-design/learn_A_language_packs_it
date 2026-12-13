@@ -58,7 +58,25 @@
         "audio/it/verbs/it_audio_to_be_allowed_to/audio_voi_avete_potuto_f.mp3",
         "audio/it/verbs/it_audio_to_be_allowed_to/audio_loro_hanno_potuto_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_ho_potuto_andare_m.mp3",
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_hai_potuto_restare_m.mp3",
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_ha_potuto_giocare_m.mp3",
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_abbiamo_potuto_andare_m.mp3",
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_avete_potuto_parlare_m.mp3",
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_hanno_potuto_ridere_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_ho_potuto_andare_f.mp3",
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_hai_potuto_restare_f.mp3",
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_ha_potuto_giocare_f.mp3",
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_abbiamo_potuto_andare_f.mp3",
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_avete_potuto_parlare_f.mp3",
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_hanno_potuto_ridere_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/it/verbs/it_audio_to_be_allowed_to/audio_voi_potete_f.mp3",
         "audio/it/verbs/it_audio_to_be_allowed_to/audio_loro_possono_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_posso_andare_m.mp3",
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_puoi_restare_m.mp3",
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_puo_giocare_m.mp3",
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_possiamo_andare_m.mp3",
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_potete_parlare_m.mp3",
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_possono_ridere_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_posso_andare_f.mp3",
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_puoi_restare_f.mp3",
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_puo_giocare_f.mp3",
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_possiamo_andare_f.mp3",
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_potete_parlare_f.mp3",
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_possono_ridere_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/it/verbs/it_audio_to_be_allowed_to/audio_voi_potrete_f.mp3",
         "audio/it/verbs/it_audio_to_be_allowed_to/audio_loro_potranno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_potro_andare_m.mp3",
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_potrai_restare_m.mp3",
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_potra_giocare_m.mp3",
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_potremo_andare_m.mp3",
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_potrete_parlare_m.mp3",
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_potranno_ridere_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_potro_andare_f.mp3",
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_potrai_restare_f.mp3",
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_potra_giocare_f.mp3",
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_potremo_andare_f.mp3",
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_potrete_parlare_f.mp3",
+        "audio/it/verbs/it_audio_to_be_allowed_to/ex_potranno_ridere_f.mp3"
+      ]
+    }
   }
 }

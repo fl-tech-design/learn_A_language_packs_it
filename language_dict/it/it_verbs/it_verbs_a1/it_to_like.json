@@ -58,7 +58,25 @@
         "audio/it/verbs/it_audio_to_like/audio_voi_gradivate_f.mp3",
         "audio/it/verbs/it_audio_to_like/audio_loro_gradivano_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_like/ex_mi_piaceva_il_cioccolato_m.mp3",
+        "audio/it/verbs/it_audio_to_like/ex_ti_piaceva_il_gelato_m.mp3",
+        "audio/it/verbs/it_audio_to_like/ex_gli_piaceva_la_pizza_m.mp3",
+        "audio/it/verbs/it_audio_to_like/ex_ci_piaceva_il_film_m.mp3",
+        "audio/it/verbs/it_audio_to_like/ex_vi_piaceva_il_libro_m.mp3",
+        "audio/it/verbs/it_audio_to_like/ex_gli_piaceva_la_musica_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_like/ex_mi_piaceva_il_cioccolato_f.mp3",
+        "audio/it/verbs/it_audio_to_like/ex_ti_piaceva_il_gelato_f.mp3",
+        "audio/it/verbs/it_audio_to_like/ex_gli_piaceva_la_pizza_f.mp3",
+        "audio/it/verbs/it_audio_to_like/ex_ci_piaceva_il_film_f.mp3",
+        "audio/it/verbs/it_audio_to_like/ex_vi_piaceva_il_libro_f.mp3",
+        "audio/it/verbs/it_audio_to_like/ex_gli_piaceva_la_musica_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/it/verbs/it_audio_to_like/audio_voi_piacete_f.mp3",
         "audio/it/verbs/it_audio_to_like/audio_loro_piacciono_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_like/ex_mi_piace_il_cioccolato_m.mp3",
+        "audio/it/verbs/it_audio_to_like/ex_ti_piace_il_gelato_m.mp3",
+        "audio/it/verbs/it_audio_to_like/ex_gli_piace_la_pizza_m.mp3",
+        "audio/it/verbs/it_audio_to_like/ex_ci_piace_il_film_m.mp3",
+        "audio/it/verbs/it_audio_to_like/ex_vi_piace_il_libro_m.mp3",
+        "audio/it/verbs/it_audio_to_like/ex_gli_piace_la_musica_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_like/ex_mi_piace_il_cioccolato_f.mp3",
+        "audio/it/verbs/it_audio_to_like/ex_ti_piace_il_gelato_f.mp3",
+        "audio/it/verbs/it_audio_to_like/ex_gli_piace_la_pizza_f.mp3",
+        "audio/it/verbs/it_audio_to_like/ex_ci_piace_il_film_f.mp3",
+        "audio/it/verbs/it_audio_to_like/ex_vi_piace_il_libro_f.mp3",
+        "audio/it/verbs/it_audio_to_like/ex_gli_piace_la_musica_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/it/verbs/it_audio_to_like/audio_voi_piacerete_f.mp3",
         "audio/it/verbs/it_audio_to_like/audio_loro_piaceranno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_like/ex_mi_piacera_il_cioccolato_m.mp3",
+        "audio/it/verbs/it_audio_to_like/ex_ti_piacera_il_gelato_m.mp3",
+        "audio/it/verbs/it_audio_to_like/ex_gli_piacera_la_pizza_m.mp3",
+        "audio/it/verbs/it_audio_to_like/ex_ci_piacera_il_film_m.mp3",
+        "audio/it/verbs/it_audio_to_like/ex_vi_piacera_il_libro_m.mp3",
+        "audio/it/verbs/it_audio_to_like/ex_gli_piacera_la_musica_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_like/ex_mi_piacera_il_cioccolato_f.mp3",
+        "audio/it/verbs/it_audio_to_like/ex_ti_piacera_il_gelato_f.mp3",
+        "audio/it/verbs/it_audio_to_like/ex_gli_piacera_la_pizza_f.mp3",
+        "audio/it/verbs/it_audio_to_like/ex_ci_piacera_il_film_f.mp3",
+        "audio/it/verbs/it_audio_to_like/ex_vi_piacera_il_libro_f.mp3",
+        "audio/it/verbs/it_audio_to_like/ex_gli_piacera_la_musica_f.mp3"
+      ]
+    }
   }
 }

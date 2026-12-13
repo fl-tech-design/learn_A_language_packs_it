@@ -58,7 +58,25 @@
         "audio/it/verbs/it_audio_to_come/audio_voi_siete_venuti_f.mp3",
         "audio/it/verbs/it_audio_to_come/audio_loro_sono_venuti_e_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_come/ex_sono_venuto_a_casa_m.mp3",
+        "audio/it/verbs/it_audio_to_come/ex_sei_arrivato_tardi_m.mp3",
+        "audio/it/verbs/it_audio_to_come/ex_e_venuto_alla_festa_m.mp3",
+        "audio/it/verbs/it_audio_to_come/ex_siamo_venuti_insieme_m.mp3",
+        "audio/it/verbs/it_audio_to_come/ex_siete_arrivati_presto_m.mp3",
+        "audio/it/verbs/it_audio_to_come/ex_sono_venuti_alla_riunione_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_come/ex_sono_venuto_a_casa_f.mp3",
+        "audio/it/verbs/it_audio_to_come/ex_sei_arrivato_tardi_f.mp3",
+        "audio/it/verbs/it_audio_to_come/ex_e_venuto_alla_festa_f.mp3",
+        "audio/it/verbs/it_audio_to_come/ex_siamo_venuti_insieme_f.mp3",
+        "audio/it/verbs/it_audio_to_come/ex_siete_arrivati_presto_f.mp3",
+        "audio/it/verbs/it_audio_to_come/ex_sono_venuti_alla_riunione_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/it/verbs/it_audio_to_come/audio_voi_venite_f.mp3",
         "audio/it/verbs/it_audio_to_come/audio_loro_vengono_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_come/ex_vengo_a_casa_m.mp3",
+        "audio/it/verbs/it_audio_to_come/ex_vieni_tardi_m.mp3",
+        "audio/it/verbs/it_audio_to_come/ex_viene_alla_festa_m.mp3",
+        "audio/it/verbs/it_audio_to_come/ex_veniamo_insieme_m.mp3",
+        "audio/it/verbs/it_audio_to_come/ex_venite_presto_m.mp3",
+        "audio/it/verbs/it_audio_to_come/ex_vengono_alla_riunione_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_come/ex_vengo_a_casa_f.mp3",
+        "audio/it/verbs/it_audio_to_come/ex_vieni_tardi_f.mp3",
+        "audio/it/verbs/it_audio_to_come/ex_viene_alla_festa_f.mp3",
+        "audio/it/verbs/it_audio_to_come/ex_veniamo_insieme_f.mp3",
+        "audio/it/verbs/it_audio_to_come/ex_venite_presto_f.mp3",
+        "audio/it/verbs/it_audio_to_come/ex_vengono_alla_riunione_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/it/verbs/it_audio_to_come/audio_voi_verrete_f.mp3",
         "audio/it/verbs/it_audio_to_come/audio_loro_verranno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_come/ex_verro_a_casa_m.mp3",
+        "audio/it/verbs/it_audio_to_come/ex_verrai_tardi_m.mp3",
+        "audio/it/verbs/it_audio_to_come/ex_verra_alla_festa_m.mp3",
+        "audio/it/verbs/it_audio_to_come/ex_verremo_insieme_m.mp3",
+        "audio/it/verbs/it_audio_to_come/ex_verrete_presto_m.mp3",
+        "audio/it/verbs/it_audio_to_come/ex_verranno_alla_riunione_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_come/ex_verro_a_casa_f.mp3",
+        "audio/it/verbs/it_audio_to_come/ex_verrai_tardi_f.mp3",
+        "audio/it/verbs/it_audio_to_come/ex_verra_alla_festa_f.mp3",
+        "audio/it/verbs/it_audio_to_come/ex_verremo_insieme_f.mp3",
+        "audio/it/verbs/it_audio_to_come/ex_verrete_presto_f.mp3",
+        "audio/it/verbs/it_audio_to_come/ex_verranno_alla_riunione_f.mp3"
+      ]
+    }
   }
 }

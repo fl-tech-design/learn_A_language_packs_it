@@ -58,7 +58,25 @@
         "audio/it/verbs/it_audio_to_make/audio_voi_avete_fatto_f.mp3",
         "audio/it/verbs/it_audio_to_make/audio_loro_hanno_fatto_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_make/ex_ho_preparato_una_torta_m.mp3",
+        "audio/it/verbs/it_audio_to_make/ex_hai_preparato_il_caffe_m.mp3",
+        "audio/it/verbs/it_audio_to_make/ex_ha_preparato_la_cena_m.mp3",
+        "audio/it/verbs/it_audio_to_make/ex_abbiamo_fatto_un_piano_m.mp3",
+        "audio/it/verbs/it_audio_to_make/ex_avete_commesso_un_errore_m.mp3",
+        "audio/it/verbs/it_audio_to_make/ex_hanno_girato_un_film_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_make/ex_ho_preparato_una_torta_f.mp3",
+        "audio/it/verbs/it_audio_to_make/ex_hai_preparato_il_caffe_f.mp3",
+        "audio/it/verbs/it_audio_to_make/ex_ha_preparato_la_cena_f.mp3",
+        "audio/it/verbs/it_audio_to_make/ex_abbiamo_fatto_un_piano_f.mp3",
+        "audio/it/verbs/it_audio_to_make/ex_avete_commesso_un_errore_f.mp3",
+        "audio/it/verbs/it_audio_to_make/ex_hanno_girato_un_film_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/it/verbs/it_audio_to_make/audio_voi_fate_f.mp3",
         "audio/it/verbs/it_audio_to_make/audio_loro_fanno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_make/ex_preparo_il_caffe_m.mp3",
+        "audio/it/verbs/it_audio_to_make/ex_prepari_la_cena_m.mp3",
+        "audio/it/verbs/it_audio_to_make/ex_fa_un_piano_m.mp3",
+        "audio/it/verbs/it_audio_to_make/ex_giriamo_un_film_m.mp3",
+        "audio/it/verbs/it_audio_to_make/ex_commettete_un_errore_m.mp3",
+        "audio/it/verbs/it_audio_to_make/ex_preparano_il_caffe_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_make/ex_preparo_il_caffe_f.mp3",
+        "audio/it/verbs/it_audio_to_make/ex_prepari_la_cena_f.mp3",
+        "audio/it/verbs/it_audio_to_make/ex_fa_un_piano_f.mp3",
+        "audio/it/verbs/it_audio_to_make/ex_giriamo_un_film_f.mp3",
+        "audio/it/verbs/it_audio_to_make/ex_commettete_un_errore_f.mp3",
+        "audio/it/verbs/it_audio_to_make/ex_preparano_il_caffe_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/it/verbs/it_audio_to_make/audio_voi_farete_f.mp3",
         "audio/it/verbs/it_audio_to_make/audio_loro_faranno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_make/ex_preparero_una_torta_m.mp3",
+        "audio/it/verbs/it_audio_to_make/ex_preparerai_il_caffe_m.mp3",
+        "audio/it/verbs/it_audio_to_make/ex_preparera_la_cena_m.mp3",
+        "audio/it/verbs/it_audio_to_make/ex_faremo_un_piano_m.mp3",
+        "audio/it/verbs/it_audio_to_make/ex_commetterete_un_errore_m.mp3",
+        "audio/it/verbs/it_audio_to_make/ex_gireranno_un_film_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_make/ex_preparero_una_torta_f.mp3",
+        "audio/it/verbs/it_audio_to_make/ex_preparerai_il_caffe_f.mp3",
+        "audio/it/verbs/it_audio_to_make/ex_preparera_la_cena_f.mp3",
+        "audio/it/verbs/it_audio_to_make/ex_faremo_un_piano_f.mp3",
+        "audio/it/verbs/it_audio_to_make/ex_commetterete_un_errore_f.mp3",
+        "audio/it/verbs/it_audio_to_make/ex_gireranno_un_film_f.mp3"
+      ]
+    }
   }
 }

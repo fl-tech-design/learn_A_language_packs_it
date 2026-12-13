@@ -58,7 +58,25 @@
         "audio/it/verbs/it_audio_to_live/audio_voi_abitavate_f.mp3",
         "audio/it/verbs/it_audio_to_live/audio_loro_abitavano_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_live/ex_abitavo_a_berlino_m.mp3",
+        "audio/it/verbs/it_audio_to_live/ex_abitavi_in_una_casa_m.mp3",
+        "audio/it/verbs/it_audio_to_live/ex_abitava_in_un_appartamento_m.mp3",
+        "audio/it/verbs/it_audio_to_live/ex_abitavamo_insieme_m.mp3",
+        "audio/it/verbs/it_audio_to_live/ex_abitavate_in_citta_m.mp3",
+        "audio/it/verbs/it_audio_to_live/ex_abitavano_in_un_villaggio_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_live/ex_abitavo_a_berlino_f.mp3",
+        "audio/it/verbs/it_audio_to_live/ex_abitavi_in_una_casa_f.mp3",
+        "audio/it/verbs/it_audio_to_live/ex_abitava_in_un_appartamento_f.mp3",
+        "audio/it/verbs/it_audio_to_live/ex_abitavamo_insieme_f.mp3",
+        "audio/it/verbs/it_audio_to_live/ex_abitavate_in_citta_f.mp3",
+        "audio/it/verbs/it_audio_to_live/ex_abitavano_in_un_villaggio_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/it/verbs/it_audio_to_live/audio_voi_abitate_f.mp3",
         "audio/it/verbs/it_audio_to_live/audio_loro_abitano_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_live/ex_abito_a_berlino_m.mp3",
+        "audio/it/verbs/it_audio_to_live/ex_abiti_in_una_casa_m.mp3",
+        "audio/it/verbs/it_audio_to_live/ex_abita_in_un_appartamento_m.mp3",
+        "audio/it/verbs/it_audio_to_live/ex_abitiamo_insieme_m.mp3",
+        "audio/it/verbs/it_audio_to_live/ex_abitate_in_citta_m.mp3",
+        "audio/it/verbs/it_audio_to_live/ex_abitano_in_un_villaggio_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_live/ex_abito_a_berlino_f.mp3",
+        "audio/it/verbs/it_audio_to_live/ex_abiti_in_una_casa_f.mp3",
+        "audio/it/verbs/it_audio_to_live/ex_abita_in_un_appartamento_f.mp3",
+        "audio/it/verbs/it_audio_to_live/ex_abitiamo_insieme_f.mp3",
+        "audio/it/verbs/it_audio_to_live/ex_abitate_in_citta_f.mp3",
+        "audio/it/verbs/it_audio_to_live/ex_abitano_in_un_villaggio_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/it/verbs/it_audio_to_live/audio_voi_abiterete_f.mp3",
         "audio/it/verbs/it_audio_to_live/audio_loro_abiteranno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_live/ex_abitero_a_berlino_m.mp3",
+        "audio/it/verbs/it_audio_to_live/ex_abiterai_in_una_casa_m.mp3",
+        "audio/it/verbs/it_audio_to_live/ex_abitera_in_un_appartamento_m.mp3",
+        "audio/it/verbs/it_audio_to_live/ex_abiteremo_insieme_m.mp3",
+        "audio/it/verbs/it_audio_to_live/ex_abiterete_in_citta_m.mp3",
+        "audio/it/verbs/it_audio_to_live/ex_abiteranno_in_un_villaggio_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_live/ex_abitero_a_berlino_f.mp3",
+        "audio/it/verbs/it_audio_to_live/ex_abiterai_in_una_casa_f.mp3",
+        "audio/it/verbs/it_audio_to_live/ex_abitera_in_un_appartamento_f.mp3",
+        "audio/it/verbs/it_audio_to_live/ex_abiteremo_insieme_f.mp3",
+        "audio/it/verbs/it_audio_to_live/ex_abiterete_in_citta_f.mp3",
+        "audio/it/verbs/it_audio_to_live/ex_abiteranno_in_un_villaggio_f.mp3"
+      ]
+    }
   }
 }

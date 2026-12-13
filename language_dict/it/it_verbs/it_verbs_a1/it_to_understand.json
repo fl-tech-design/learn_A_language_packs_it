@@ -58,7 +58,25 @@
         "audio/it/verbs/it_audio_to_understand/audio_voi_avete_capito_f.mp3",
         "audio/it/verbs/it_audio_to_understand/audio_loro_hanno_capito_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_understand/ex_ho_capito_la_domanda_m.mp3",
+        "audio/it/verbs/it_audio_to_understand/ex_hai_capito_il_problema_m.mp3",
+        "audio/it/verbs/it_audio_to_understand/ex_ha_capito_la_situazione_m.mp3",
+        "audio/it/verbs/it_audio_to_understand/ex_abbiamo_capito_il_piano_m.mp3",
+        "audio/it/verbs/it_audio_to_understand/ex_avete_capito_il_compito_m.mp3",
+        "audio/it/verbs/it_audio_to_understand/ex_hanno_capito_le_regole_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_understand/ex_ho_capito_la_domanda_f.mp3",
+        "audio/it/verbs/it_audio_to_understand/ex_hai_capito_il_problema_f.mp3",
+        "audio/it/verbs/it_audio_to_understand/ex_ha_capito_la_situazione_f.mp3",
+        "audio/it/verbs/it_audio_to_understand/ex_abbiamo_capito_il_piano_f.mp3",
+        "audio/it/verbs/it_audio_to_understand/ex_avete_capito_il_compito_f.mp3",
+        "audio/it/verbs/it_audio_to_understand/ex_hanno_capito_le_regole_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/it/verbs/it_audio_to_understand/audio_voi_capite_f.mp3",
         "audio/it/verbs/it_audio_to_understand/audio_loro_capiscono_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_understand/ex_capisco_la_domanda_m.mp3",
+        "audio/it/verbs/it_audio_to_understand/ex_capisci_il_problema_m.mp3",
+        "audio/it/verbs/it_audio_to_understand/ex_capisce_la_situazione_m.mp3",
+        "audio/it/verbs/it_audio_to_understand/ex_capiamo_il_piano_m.mp3",
+        "audio/it/verbs/it_audio_to_understand/ex_capite_il_compito_m.mp3",
+        "audio/it/verbs/it_audio_to_understand/ex_capiscono_le_regole_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_understand/ex_capisco_la_domanda_f.mp3",
+        "audio/it/verbs/it_audio_to_understand/ex_capisci_il_problema_f.mp3",
+        "audio/it/verbs/it_audio_to_understand/ex_capisce_la_situazione_f.mp3",
+        "audio/it/verbs/it_audio_to_understand/ex_capiamo_il_piano_f.mp3",
+        "audio/it/verbs/it_audio_to_understand/ex_capite_il_compito_f.mp3",
+        "audio/it/verbs/it_audio_to_understand/ex_capiscono_le_regole_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/it/verbs/it_audio_to_understand/audio_voi_capirete_f.mp3",
         "audio/it/verbs/it_audio_to_understand/audio_loro_capiranno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_understand/ex_capiro_la_domanda_m.mp3",
+        "audio/it/verbs/it_audio_to_understand/ex_capirai_il_problema_m.mp3",
+        "audio/it/verbs/it_audio_to_understand/ex_capira_la_situazione_m.mp3",
+        "audio/it/verbs/it_audio_to_understand/ex_capiremo_il_piano_m.mp3",
+        "audio/it/verbs/it_audio_to_understand/ex_capirete_il_compito_m.mp3",
+        "audio/it/verbs/it_audio_to_understand/ex_capiranno_le_regole_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_understand/ex_capiro_la_domanda_f.mp3",
+        "audio/it/verbs/it_audio_to_understand/ex_capirai_il_problema_f.mp3",
+        "audio/it/verbs/it_audio_to_understand/ex_capira_la_situazione_f.mp3",
+        "audio/it/verbs/it_audio_to_understand/ex_capiremo_il_piano_f.mp3",
+        "audio/it/verbs/it_audio_to_understand/ex_capirete_il_compito_f.mp3",
+        "audio/it/verbs/it_audio_to_understand/ex_capiranno_le_regole_f.mp3"
+      ]
+    }
   }
 }

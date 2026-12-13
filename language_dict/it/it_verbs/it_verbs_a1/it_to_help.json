@@ -58,7 +58,25 @@
         "audio/it/verbs/it_audio_to_help/audio_voi_avete_aiutato_f.mp3",
         "audio/it/verbs/it_audio_to_help/audio_loro_hanno_aiutato_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_help/ex_ho_aiutato_il_mio_amico_m.mp3",
+        "audio/it/verbs/it_audio_to_help/ex_hai_aiutato_tua_sorella_m.mp3",
+        "audio/it/verbs/it_audio_to_help/ex_ha_aiutato_il_suo_vicino_m.mp3",
+        "audio/it/verbs/it_audio_to_help/ex_abbiamo_aiutato_l_insegnante_m.mp3",
+        "audio/it/verbs/it_audio_to_help/ex_avete_aiutato_la_squadra_m.mp3",
+        "audio/it/verbs/it_audio_to_help/ex_hanno_aiutato_lo_studente_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_help/ex_ho_aiutato_il_mio_amico_f.mp3",
+        "audio/it/verbs/it_audio_to_help/ex_hai_aiutato_tua_sorella_f.mp3",
+        "audio/it/verbs/it_audio_to_help/ex_ha_aiutato_il_suo_vicino_f.mp3",
+        "audio/it/verbs/it_audio_to_help/ex_abbiamo_aiutato_l_insegnante_f.mp3",
+        "audio/it/verbs/it_audio_to_help/ex_avete_aiutato_la_squadra_f.mp3",
+        "audio/it/verbs/it_audio_to_help/ex_hanno_aiutato_lo_studente_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/it/verbs/it_audio_to_help/audio_voi_aiutate_f.mp3",
         "audio/it/verbs/it_audio_to_help/audio_loro_aiutano_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_help/ex_aiuto_il_mio_amico_m.mp3",
+        "audio/it/verbs/it_audio_to_help/ex_aiuti_tua_sorella_m.mp3",
+        "audio/it/verbs/it_audio_to_help/ex_aiuta_il_suo_vicino_m.mp3",
+        "audio/it/verbs/it_audio_to_help/ex_aiutiamo_l_insegnante_m.mp3",
+        "audio/it/verbs/it_audio_to_help/ex_aiutate_la_squadra_m.mp3",
+        "audio/it/verbs/it_audio_to_help/ex_aiutano_lo_studente_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_help/ex_aiuto_il_mio_amico_f.mp3",
+        "audio/it/verbs/it_audio_to_help/ex_aiuti_tua_sorella_f.mp3",
+        "audio/it/verbs/it_audio_to_help/ex_aiuta_il_suo_vicino_f.mp3",
+        "audio/it/verbs/it_audio_to_help/ex_aiutiamo_l_insegnante_f.mp3",
+        "audio/it/verbs/it_audio_to_help/ex_aiutate_la_squadra_f.mp3",
+        "audio/it/verbs/it_audio_to_help/ex_aiutano_lo_studente_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/it/verbs/it_audio_to_help/audio_voi_aiuterete_f.mp3",
         "audio/it/verbs/it_audio_to_help/audio_loro_aiuteranno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_help/ex_aiutero_il_mio_amico_m.mp3",
+        "audio/it/verbs/it_audio_to_help/ex_aiuterai_tua_sorella_m.mp3",
+        "audio/it/verbs/it_audio_to_help/ex_aiutera_il_suo_vicino_m.mp3",
+        "audio/it/verbs/it_audio_to_help/ex_aiuteremo_l_insegnante_m.mp3",
+        "audio/it/verbs/it_audio_to_help/ex_aiuterete_la_squadra_m.mp3",
+        "audio/it/verbs/it_audio_to_help/ex_aiuteranno_lo_studente_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_help/ex_aiutero_il_mio_amico_f.mp3",
+        "audio/it/verbs/it_audio_to_help/ex_aiuterai_tua_sorella_f.mp3",
+        "audio/it/verbs/it_audio_to_help/ex_aiutera_il_suo_vicino_f.mp3",
+        "audio/it/verbs/it_audio_to_help/ex_aiuteremo_l_insegnante_f.mp3",
+        "audio/it/verbs/it_audio_to_help/ex_aiuterete_la_squadra_f.mp3",
+        "audio/it/verbs/it_audio_to_help/ex_aiuteranno_lo_studente_f.mp3"
+      ]
+    }
   }
 }

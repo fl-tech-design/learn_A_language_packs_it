@@ -58,7 +58,25 @@
         "audio/it/verbs/it_audio_to_drink/audio_voi_avete_bevuto_f.mp3",
         "audio/it/verbs/it_audio_to_drink/audio_loro_hanno_bevuto_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_drink/ex_ho_bevuto_acqua_m.mp3",
+        "audio/it/verbs/it_audio_to_drink/ex_hai_bevuto_caffe_m.mp3",
+        "audio/it/verbs/it_audio_to_drink/ex_ha_bevuto_te_m.mp3",
+        "audio/it/verbs/it_audio_to_drink/ex_abbiamo_bevuto_birra_m.mp3",
+        "audio/it/verbs/it_audio_to_drink/ex_avete_bevuto_vino_m.mp3",
+        "audio/it/verbs/it_audio_to_drink/ex_hanno_bevuto_succo_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_drink/ex_ho_bevuto_acqua_f.mp3",
+        "audio/it/verbs/it_audio_to_drink/ex_hai_bevuto_caffe_f.mp3",
+        "audio/it/verbs/it_audio_to_drink/ex_ha_bevuto_te_f.mp3",
+        "audio/it/verbs/it_audio_to_drink/ex_abbiamo_bevuto_birra_f.mp3",
+        "audio/it/verbs/it_audio_to_drink/ex_avete_bevuto_vino_f.mp3",
+        "audio/it/verbs/it_audio_to_drink/ex_hanno_bevuto_succo_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/it/verbs/it_audio_to_drink/audio_voi_bevete_f.mp3",
         "audio/it/verbs/it_audio_to_drink/audio_loro_bevono_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_drink/ex_bevo_acqua_m.mp3",
+        "audio/it/verbs/it_audio_to_drink/ex_bevi_caffe_m.mp3",
+        "audio/it/verbs/it_audio_to_drink/ex_beve_te_m.mp3",
+        "audio/it/verbs/it_audio_to_drink/ex_beviamo_birra_m.mp3",
+        "audio/it/verbs/it_audio_to_drink/ex_bevete_vino_m.mp3",
+        "audio/it/verbs/it_audio_to_drink/ex_bevono_succo_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_drink/ex_bevo_acqua_f.mp3",
+        "audio/it/verbs/it_audio_to_drink/ex_bevi_caffe_f.mp3",
+        "audio/it/verbs/it_audio_to_drink/ex_beve_te_f.mp3",
+        "audio/it/verbs/it_audio_to_drink/ex_beviamo_birra_f.mp3",
+        "audio/it/verbs/it_audio_to_drink/ex_bevete_vino_f.mp3",
+        "audio/it/verbs/it_audio_to_drink/ex_bevono_succo_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/it/verbs/it_audio_to_drink/audio_voi_berrete_f.mp3",
         "audio/it/verbs/it_audio_to_drink/audio_loro_berranno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_drink/ex_berro_acqua_m.mp3",
+        "audio/it/verbs/it_audio_to_drink/ex_berrai_caffe_m.mp3",
+        "audio/it/verbs/it_audio_to_drink/ex_berra_te_m.mp3",
+        "audio/it/verbs/it_audio_to_drink/ex_berremo_birra_m.mp3",
+        "audio/it/verbs/it_audio_to_drink/ex_berrete_vino_m.mp3",
+        "audio/it/verbs/it_audio_to_drink/ex_berranno_succo_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_drink/ex_berro_acqua_f.mp3",
+        "audio/it/verbs/it_audio_to_drink/ex_berrai_caffe_f.mp3",
+        "audio/it/verbs/it_audio_to_drink/ex_berra_te_f.mp3",
+        "audio/it/verbs/it_audio_to_drink/ex_berremo_birra_f.mp3",
+        "audio/it/verbs/it_audio_to_drink/ex_berrete_vino_f.mp3",
+        "audio/it/verbs/it_audio_to_drink/ex_berranno_succo_f.mp3"
+      ]
+    }
   }
 }

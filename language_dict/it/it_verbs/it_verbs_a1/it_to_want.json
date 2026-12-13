@@ -58,7 +58,25 @@
         "audio/it/verbs/it_audio_to_want/audio_voi_volevate_f.mp3",
         "audio/it/verbs/it_audio_to_want/audio_loro_volevano_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_want/ex_volevo_un_gelato_m.mp3",
+        "audio/it/verbs/it_audio_to_want/ex_volevi_un_libro_m.mp3",
+        "audio/it/verbs/it_audio_to_want/ex_voleva_un_auto_m.mp3",
+        "audio/it/verbs/it_audio_to_want/ex_volevamo_una_pausa_m.mp3",
+        "audio/it/verbs/it_audio_to_want/ex_volevate_uno_spuntino_m.mp3",
+        "audio/it/verbs/it_audio_to_want/ex_volevano_una_bevanda_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_want/ex_volevo_un_gelato_f.mp3",
+        "audio/it/verbs/it_audio_to_want/ex_volevi_un_libro_f.mp3",
+        "audio/it/verbs/it_audio_to_want/ex_voleva_un_auto_f.mp3",
+        "audio/it/verbs/it_audio_to_want/ex_volevamo_una_pausa_f.mp3",
+        "audio/it/verbs/it_audio_to_want/ex_volevate_uno_spuntino_f.mp3",
+        "audio/it/verbs/it_audio_to_want/ex_volevano_una_bevanda_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/it/verbs/it_audio_to_want/audio_voi_volete_f.mp3",
         "audio/it/verbs/it_audio_to_want/audio_loro_vogliono_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_want/ex_voglio_un_gelato_m.mp3",
+        "audio/it/verbs/it_audio_to_want/ex_vuoi_un_libro_m.mp3",
+        "audio/it/verbs/it_audio_to_want/ex_vuole_un_auto_m.mp3",
+        "audio/it/verbs/it_audio_to_want/ex_vogliamo_una_pausa_m.mp3",
+        "audio/it/verbs/it_audio_to_want/ex_volete_uno_spuntino_m.mp3",
+        "audio/it/verbs/it_audio_to_want/ex_vogliono_una_bevanda_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_want/ex_voglio_un_gelato_f.mp3",
+        "audio/it/verbs/it_audio_to_want/ex_vuoi_un_libro_f.mp3",
+        "audio/it/verbs/it_audio_to_want/ex_vuole_un_auto_f.mp3",
+        "audio/it/verbs/it_audio_to_want/ex_vogliamo_una_pausa_f.mp3",
+        "audio/it/verbs/it_audio_to_want/ex_volete_uno_spuntino_f.mp3",
+        "audio/it/verbs/it_audio_to_want/ex_vogliono_una_bevanda_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/it/verbs/it_audio_to_want/audio_voi_vorrete_f.mp3",
         "audio/it/verbs/it_audio_to_want/audio_loro_vorranno_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/it/verbs/it_audio_to_want/ex_vorro_un_gelato_m.mp3",
+        "audio/it/verbs/it_audio_to_want/ex_vorrai_un_libro_m.mp3",
+        "audio/it/verbs/it_audio_to_want/ex_vorra_un_auto_m.mp3",
+        "audio/it/verbs/it_audio_to_want/ex_vorremo_una_pausa_m.mp3",
+        "audio/it/verbs/it_audio_to_want/ex_vorrete_uno_spuntino_m.mp3",
+        "audio/it/verbs/it_audio_to_want/ex_vorranno_una_bevanda_m.mp3"
+      ],
+      "female": [
+        "audio/it/verbs/it_audio_to_want/ex_vorro_un_gelato_f.mp3",
+        "audio/it/verbs/it_audio_to_want/ex_vorrai_un_libro_f.mp3",
+        "audio/it/verbs/it_audio_to_want/ex_vorra_un_auto_f.mp3",
+        "audio/it/verbs/it_audio_to_want/ex_vorremo_una_pausa_f.mp3",
+        "audio/it/verbs/it_audio_to_want/ex_vorrete_uno_spuntino_f.mp3",
+        "audio/it/verbs/it_audio_to_want/ex_vorranno_una_bevanda_f.mp3"
+      ]
+    }
   }
 }
