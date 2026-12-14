@@ -13,6 +13,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_grande_m.mp3",
             "female": "audio/it/adjectives/it_audio_grande_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_grande_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_grande_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_grande_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_grande_ex2_f.mp3"
+            ]
         }
     },
     "piccolo": {
@@ -29,6 +39,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_piccolo_m.mp3",
             "female": "audio/it/adjectives/it_audio_piccolo_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_piccolo_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_piccolo_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_piccolo_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_piccolo_ex2_f.mp3"
+            ]
         }
     },
     "lungo": {
@@ -45,6 +65,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_lungo_m.mp3",
             "female": "audio/it/adjectives/it_audio_lungo_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_lungo_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_lungo_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_lungo_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_lungo_ex2_f.mp3"
+            ]
         }
     },
     "corto": {
@@ -61,6 +91,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_corto_m.mp3",
             "female": "audio/it/adjectives/it_audio_corto_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_corto_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_corto_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_corto_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_corto_ex2_f.mp3"
+            ]
         }
     },
     "alto": {
@@ -77,6 +117,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_alto_m.mp3",
             "female": "audio/it/adjectives/it_audio_alto_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_alto_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_alto_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_alto_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_alto_ex2_f.mp3"
+            ]
         }
     },
     "basso": {
@@ -93,6 +143,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_basso_m.mp3",
             "female": "audio/it/adjectives/it_audio_basso_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_basso_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_basso_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_basso_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_basso_ex2_f.mp3"
+            ]
         }
     },
     "profondo": {
@@ -109,6 +169,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_profondo_m.mp3",
             "female": "audio/it/adjectives/it_audio_profondo_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_profondo_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_profondo_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_profondo_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_profondo_ex2_f.mp3"
+            ]
         }
     },
     "largo": {
@@ -125,6 +195,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_largo_m.mp3",
             "female": "audio/it/adjectives/it_audio_largo_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_largo_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_largo_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_largo_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_largo_ex2_f.mp3"
+            ]
         }
     },
     "angusto": {
@@ -142,6 +222,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_angusto_m.mp3",
             "female": "audio/it/adjectives/it_audio_angusto_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_angusto_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_angusto_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_angusto_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_angusto_ex2_f.mp3"
+            ]
         }
     },
     "grosso": {
@@ -158,6 +248,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_grosso_m.mp3",
             "female": "audio/it/adjectives/it_audio_grosso_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_grosso_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_grosso_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_grosso_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_grosso_ex2_f.mp3"
+            ]
         }
     },
     "sottile": {
@@ -174,6 +274,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_sottile_m.mp3",
             "female": "audio/it/adjectives/it_audio_sottile_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_sottile_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_sottile_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_sottile_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_sottile_ex2_f.mp3"
+            ]
         }
     },
     "lontano": {
@@ -190,6 +300,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_lontano_m.mp3",
             "female": "audio/it/adjectives/it_audio_lontano_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_lontano_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_lontano_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_lontano_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_lontano_ex2_f.mp3"
+            ]
         }
     },
     "stretto": {
@@ -206,6 +326,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_stretto_m.mp3",
             "female": "audio/it/adjectives/it_audio_stretto_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_stretto_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_stretto_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_stretto_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_stretto_ex2_f.mp3"
+            ]
         }
     },
     "leggero": {
@@ -222,6 +352,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_leggero_m.mp3",
             "female": "audio/it/adjectives/it_audio_leggero_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_leggero_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_leggero_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_leggero_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_leggero_ex2_f.mp3"
+            ]
         }
     },
     "pesante": {
@@ -238,6 +378,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_pesante_m.mp3",
             "female": "audio/it/adjectives/it_audio_pesante_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_pesante_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_pesante_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_pesante_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_pesante_ex2_f.mp3"
+            ]
         }
     },
     "buono": {
@@ -254,6 +404,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_buono_m.mp3",
             "female": "audio/it/adjectives/it_audio_buono_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_buono_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_buono_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_buono_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_buono_ex2_f.mp3"
+            ]
         }
     },
     "cattivo": {
@@ -270,6 +430,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_cattivo_m.mp3",
             "female": "audio/it/adjectives/it_audio_cattivo_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_cattivo_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_cattivo_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_cattivo_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_cattivo_ex2_f.mp3"
+            ]
         }
     },
     "economico": {
@@ -286,6 +456,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_economico_m.mp3",
             "female": "audio/it/adjectives/it_audio_economico_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_economico_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_economico_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_economico_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_economico_ex2_f.mp3"
+            ]
         }
     },
     "caro": {
@@ -302,6 +482,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_caro_m.mp3",
             "female": "audio/it/adjectives/it_audio_caro_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_caro_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_caro_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_caro_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_caro_ex2_f.mp3"
+            ]
         }
     },
     "facile": {
@@ -318,6 +508,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_facile_m.mp3",
             "female": "audio/it/adjectives/it_audio_facile_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_facile_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_facile_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_facile_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_facile_ex2_f.mp3"
+            ]
         }
     },
     "difficile": {
@@ -334,6 +534,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_difficile_m.mp3",
             "female": "audio/it/adjectives/it_audio_difficile_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_difficile_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_difficile_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_difficile_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_difficile_ex2_f.mp3"
+            ]
         }
     },
     "importante": {
@@ -350,6 +560,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_importante_m.mp3",
             "female": "audio/it/adjectives/it_audio_importante_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_importante_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_importante_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_importante_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_importante_ex2_f.mp3"
+            ]
         }
     },
     "giusto": {
@@ -364,6 +584,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_giusto_m.mp3",
             "female": "audio/it/adjectives/it_audio_giusto_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_giusto_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_giusto_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_giusto_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_giusto_ex2_f.mp3"
+            ]
         }
     },
     "sbagliato": {
@@ -378,6 +608,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_sbagliato_m.mp3",
             "female": "audio/it/adjectives/it_audio_sbagliato_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_sbagliato_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_sbagliato_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_sbagliato_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_sbagliato_ex2_f.mp3"
+            ]
         }
     },
     "bello": {
@@ -394,6 +634,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_bello_m.mp3",
             "female": "audio/it/adjectives/it_audio_bello_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_bello_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_bello_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_bello_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_bello_ex2_f.mp3"
+            ]
         }
     },
     "brutto": {
@@ -410,6 +660,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_brutto_m.mp3",
             "female": "audio/it/adjectives/it_audio_brutto_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_brutto_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_brutto_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_brutto_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_brutto_ex2_f.mp3"
+            ]
         }
     },
     "interessante": {
@@ -426,6 +686,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_interessante_m.mp3",
             "female": "audio/it/adjectives/it_audio_interessante_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_interessante_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_interessante_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_interessante_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_interessante_ex2_f.mp3"
+            ]
         }
     },
     "noioso": {
@@ -442,6 +712,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_noioso_m.mp3",
             "female": "audio/it/adjectives/it_audio_noioso_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_noioso_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_noioso_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_noioso_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_noioso_ex2_f.mp3"
+            ]
         }
     },
     "comodo": {
@@ -458,6 +738,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_comodo_m.mp3",
             "female": "audio/it/adjectives/it_audio_comodo_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_comodo_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_comodo_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_comodo_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_comodo_ex2_f.mp3"
+            ]
         }
     },
     "pratico": {
@@ -474,6 +764,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_pratico_m.mp3",
             "female": "audio/it/adjectives/it_audio_pratico_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_pratico_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_pratico_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_pratico_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_pratico_ex2_f.mp3"
+            ]
         }
     },
     "vecchio": {
@@ -490,6 +790,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_vecchio_m.mp3",
             "female": "audio/it/adjectives/it_audio_vecchio_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_vecchio_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_vecchio_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_vecchio_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_vecchio_ex2_f.mp3"
+            ]
         }
     },
     "giovane": {
@@ -506,6 +816,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_giovane_m.mp3",
             "female": "audio/it/adjectives/it_audio_giovane_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_giovane_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_giovane_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_giovane_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_giovane_ex2_f.mp3"
+            ]
         }
     },
     "nuovo": {
@@ -522,6 +842,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_nuovo_m.mp3",
             "female": "audio/it/adjectives/it_audio_nuovo_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_nuovo_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_nuovo_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_nuovo_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_nuovo_ex2_f.mp3"
+            ]
         }
     },
     "finito": {
@@ -536,6 +866,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_finito_m.mp3",
             "female": "audio/it/adjectives/it_audio_finito_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_finito_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_finito_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_finito_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_finito_ex2_f.mp3"
+            ]
         }
     },
     "rotto": {
@@ -550,6 +890,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_rotto_m.mp3",
             "female": "audio/it/adjectives/it_audio_rotto_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_rotto_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_rotto_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_rotto_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_rotto_ex2_f.mp3"
+            ]
         }
     },
     "aperto": {
@@ -564,6 +914,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_aperto_m.mp3",
             "female": "audio/it/adjectives/it_audio_aperto_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_aperto_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_aperto_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_aperto_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_aperto_ex2_f.mp3"
+            ]
         }
     },
     "chiuso": {
@@ -578,6 +938,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_chiuso_m.mp3",
             "female": "audio/it/adjectives/it_audio_chiuso_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_chiuso_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_chiuso_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_chiuso_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_chiuso_ex2_f.mp3"
+            ]
         }
     },
     "libero": {
@@ -594,6 +964,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_libero_m.mp3",
             "female": "audio/it/adjectives/it_audio_libero_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_libero_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_libero_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_libero_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_libero_ex2_f.mp3"
+            ]
         }
     },
     "occupato": {
@@ -608,6 +988,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_occupato_m.mp3",
             "female": "audio/it/adjectives/it_audio_occupato_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_occupato_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_occupato_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_occupato_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_occupato_ex2_f.mp3"
+            ]
         }
     },
     "pieno": {
@@ -624,6 +1014,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_pieno_m.mp3",
             "female": "audio/it/adjectives/it_audio_pieno_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_pieno_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_pieno_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_pieno_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_pieno_ex2_f.mp3"
+            ]
         }
     },
     "vuoto": {
@@ -640,6 +1040,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_vuoto_m.mp3",
             "female": "audio/it/adjectives/it_audio_vuoto_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_vuoto_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_vuoto_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_vuoto_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_vuoto_ex2_f.mp3"
+            ]
         }
     },
     "pulito": {
@@ -656,6 +1066,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_pulito_m.mp3",
             "female": "audio/it/adjectives/it_audio_pulito_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_pulito_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_pulito_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_pulito_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_pulito_ex2_f.mp3"
+            ]
         }
     },
     "sporco": {
@@ -672,6 +1092,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_sporco_m.mp3",
             "female": "audio/it/adjectives/it_audio_sporco_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_sporco_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_sporco_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_sporco_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_sporco_ex2_f.mp3"
+            ]
         }
     },
     "sposato": {
@@ -686,6 +1116,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_sposato_m.mp3",
             "female": "audio/it/adjectives/it_audio_sposato_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_sposato_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_sposato_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_sposato_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_sposato_ex2_f.mp3"
+            ]
         }
     },
     "single": {
@@ -701,6 +1141,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_single_m.mp3",
             "female": "audio/it/adjectives/it_audio_single_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_single_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_single_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_single_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_single_ex2_f.mp3"
+            ]
         }
     },
     "caldo": {
@@ -717,6 +1167,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_caldo_m.mp3",
             "female": "audio/it/adjectives/it_audio_caldo_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_caldo_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_caldo_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_caldo_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_caldo_ex2_f.mp3"
+            ]
         }
     },
     "freddo": {
@@ -733,6 +1193,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_freddo_m.mp3",
             "female": "audio/it/adjectives/it_audio_freddo_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_freddo_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_freddo_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_freddo_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_freddo_ex2_f.mp3"
+            ]
         }
     },
     "bollente": {
@@ -750,6 +1220,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_bollente_m.mp3",
             "female": "audio/it/adjectives/it_audio_bollente_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_bollente_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_bollente_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_bollente_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_bollente_ex2_f.mp3"
+            ]
         }
     },
     "fresco": {
@@ -766,6 +1246,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_fresco_m.mp3",
             "female": "audio/it/adjectives/it_audio_fresco_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_fresco_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_fresco_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_fresco_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_fresco_ex2_f.mp3"
+            ]
         }
     },
     "bagnato": {
@@ -782,6 +1272,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_bagnato_m.mp3",
             "female": "audio/it/adjectives/it_audio_bagnato_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_bagnato_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_bagnato_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_bagnato_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_bagnato_ex2_f.mp3"
+            ]
         }
     },
     "asciutto": {
@@ -798,6 +1298,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_asciutto_m.mp3",
             "female": "audio/it/adjectives/it_audio_asciutto_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_asciutto_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_asciutto_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_asciutto_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_asciutto_ex2_f.mp3"
+            ]
         }
     },
     "luminoso": {
@@ -814,6 +1324,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_luminoso_m.mp3",
             "female": "audio/it/adjectives/it_audio_luminoso_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_luminoso_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_luminoso_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_luminoso_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_luminoso_ex2_f.mp3"
+            ]
         }
     },
     "scuro": {
@@ -830,6 +1350,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_scuro_m.mp3",
             "female": "audio/it/adjectives/it_audio_scuro_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_scuro_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_scuro_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_scuro_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_scuro_ex2_f.mp3"
+            ]
         }
     },
     "rumoroso": {
@@ -846,6 +1376,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_rumoroso_m.mp3",
             "female": "audio/it/adjectives/it_audio_rumoroso_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_rumoroso_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_rumoroso_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_rumoroso_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_rumoroso_ex2_f.mp3"
+            ]
         }
     },
     "silenzioso": {
@@ -862,6 +1402,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_silenzioso_m.mp3",
             "female": "audio/it/adjectives/it_audio_silenzioso_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_silenzioso_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_silenzioso_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_silenzioso_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_silenzioso_ex2_f.mp3"
+            ]
         }
     },
     "sano": {
@@ -878,6 +1428,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_sano_m.mp3",
             "female": "audio/it/adjectives/it_audio_sano_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_sano_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_sano_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_sano_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_sano_ex2_f.mp3"
+            ]
         }
     },
     "malato": {
@@ -894,6 +1454,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_malato_m.mp3",
             "female": "audio/it/adjectives/it_audio_malato_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_malato_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_malato_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_malato_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_malato_ex2_f.mp3"
+            ]
         }
     },
     "affamato": {
@@ -911,6 +1481,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_affamato_m.mp3",
             "female": "audio/it/adjectives/it_audio_affamato_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_affamato_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_affamato_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_affamato_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_affamato_ex2_f.mp3"
+            ]
         }
     },
     "assetato": {
@@ -927,6 +1507,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_assetato_m.mp3",
             "female": "audio/it/adjectives/it_audio_assetato_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_assetato_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_assetato_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_assetato_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_assetato_ex2_f.mp3"
+            ]
         }
     },
     "stanco": {
@@ -943,6 +1533,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_stanco_m.mp3",
             "female": "audio/it/adjectives/it_audio_stanco_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_stanco_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_stanco_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_stanco_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_stanco_ex2_f.mp3"
+            ]
         }
     },
     "tardivo": {
@@ -960,6 +1560,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_tardivo_m.mp3",
             "female": "audio/it/adjectives/it_audio_tardivo_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_tardivo_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_tardivo_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_tardivo_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_tardivo_ex2_f.mp3"
+            ]
         }
     },
     "precoce": {
@@ -977,6 +1587,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_precoce_m.mp3",
             "female": "audio/it/adjectives/it_audio_precoce_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_precoce_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_precoce_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_precoce_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_precoce_ex2_f.mp3"
+            ]
         }
     },
     "veloce": {
@@ -993,6 +1613,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_veloce_m.mp3",
             "female": "audio/it/adjectives/it_audio_veloce_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_veloce_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_veloce_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_veloce_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_veloce_ex2_f.mp3"
+            ]
         }
     },
     "lento": {
@@ -1009,6 +1639,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_lento_m.mp3",
             "female": "audio/it/adjectives/it_audio_lento_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_lento_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_lento_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_lento_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_lento_ex2_f.mp3"
+            ]
         }
     },
     "gentile": {
@@ -1025,6 +1665,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_gentile_m.mp3",
             "female": "audio/it/adjectives/it_audio_gentile_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_gentile_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_gentile_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_gentile_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_gentile_ex2_f.mp3"
+            ]
         }
     },
     "simpatico": {
@@ -1041,6 +1691,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_simpatico_m.mp3",
             "female": "audio/it/adjectives/it_audio_simpatico_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_simpatico_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_simpatico_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_simpatico_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_simpatico_ex2_f.mp3"
+            ]
         }
     },
     "divertente": {
@@ -1057,6 +1717,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_divertente_m.mp3",
             "female": "audio/it/adjectives/it_audio_divertente_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_divertente_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_divertente_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_divertente_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_divertente_ex2_f.mp3"
+            ]
         }
     },
     "triste": {
@@ -1073,6 +1743,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_triste_m.mp3",
             "female": "audio/it/adjectives/it_audio_triste_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_triste_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_triste_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_triste_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_triste_ex2_f.mp3"
+            ]
         }
     },
     "felice": {
@@ -1089,6 +1769,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_felice_m.mp3",
             "female": "audio/it/adjectives/it_audio_felice_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_felice_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_felice_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_felice_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_felice_ex2_f.mp3"
+            ]
         }
     },
     "arrabbiato": {
@@ -1105,6 +1795,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_arrabbiato_m.mp3",
             "female": "audio/it/adjectives/it_audio_arrabbiato_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_arrabbiato_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_arrabbiato_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_arrabbiato_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_arrabbiato_ex2_f.mp3"
+            ]
         }
     },
     "calmo": {
@@ -1121,6 +1821,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_calmo_m.mp3",
             "female": "audio/it/adjectives/it_audio_calmo_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_calmo_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_calmo_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_calmo_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_calmo_ex2_f.mp3"
+            ]
         }
     },
     "delizioso": {
@@ -1136,6 +1846,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_delizioso_m.mp3",
             "female": "audio/it/adjectives/it_audio_delizioso_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_delizioso_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_delizioso_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_delizioso_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_delizioso_ex2_f.mp3"
+            ]
         }
     },
     "dolce": {
@@ -1152,6 +1872,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_dolce_m.mp3",
             "female": "audio/it/adjectives/it_audio_dolce_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_dolce_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_dolce_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_dolce_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_dolce_ex2_f.mp3"
+            ]
         }
     },
     "salato": {
@@ -1167,6 +1897,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_salato_m.mp3",
             "female": "audio/it/adjectives/it_audio_salato_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_salato_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_salato_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_salato_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_salato_ex2_f.mp3"
+            ]
         }
     },
     "acido": {
@@ -1183,6 +1923,16 @@
         "audio": {
             "male": "audio/it/adjectives/it_audio_acido_m.mp3",
             "female": "audio/it/adjectives/it_audio_acido_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/it/adjectives/it_audio_acido_ex1_m.mp3",
+                "audio/it/adjectives/it_audio_acido_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/it/adjectives/it_audio_acido_ex1_f.mp3",
+                "audio/it/adjectives/it_audio_acido_ex2_f.mp3"
+            ]
         }
     }
 }
