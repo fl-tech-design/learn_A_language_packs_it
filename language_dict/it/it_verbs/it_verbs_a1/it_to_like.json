@@ -199,17 +199,17 @@
     ],
     "audio": [
       [
-        "",
+        "audio/it/verbs/it_audio_to_like/audio_io_piacero_m.mp3",
         "audio/it/verbs/it_audio_to_like/audio_tu_piacerai_m.mp3",
-        "",
+        "audio/it/verbs/it_audio_to_like/audio_lui_lei_piacera_m.mp3",
         "audio/it/verbs/it_audio_to_like/audio_noi_piaceremo_m.mp3",
         "audio/it/verbs/it_audio_to_like/audio_voi_piacerete_m.mp3",
         "audio/it/verbs/it_audio_to_like/audio_loro_piaceranno_m.mp3"
       ],
       [
-        "",
+        "audio/it/verbs/it_audio_to_like/audio_io_piacero_f.mp3",
         "audio/it/verbs/it_audio_to_like/audio_tu_piacerai_f.mp3",
-        "",
+        "audio/it/verbs/it_audio_to_like/audio_lui_lei_piacera_f.mp3",
         "audio/it/verbs/it_audio_to_like/audio_noi_piaceremo_f.mp3",
         "audio/it/verbs/it_audio_to_like/audio_voi_piacerete_f.mp3",
         "audio/it/verbs/it_audio_to_like/audio_loro_piaceranno_f.mp3"

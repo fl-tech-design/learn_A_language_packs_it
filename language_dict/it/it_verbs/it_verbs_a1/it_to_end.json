@@ -126,7 +126,7 @@
         "audio/it/verbs/it_audio_to_end/audio_lui_lei_finisce_m.mp3",
         "audio/it/verbs/it_audio_to_end/audio_noi_finiamo_m.mp3",
         "audio/it/verbs/it_audio_to_end/audio_voi_finite_m.mp3",
-        ""
+        "audio/it/verbs/it_audio_to_end/audio_loro_finiscono_m.mp3"
       ],
       [
         "audio/it/verbs/it_audio_to_end/audio_io_finisco_f.mp3",
@@ -134,7 +134,7 @@
         "audio/it/verbs/it_audio_to_end/audio_lui_lei_finisce_f.mp3",
         "audio/it/verbs/it_audio_to_end/audio_noi_finiamo_f.mp3",
         "audio/it/verbs/it_audio_to_end/audio_voi_finite_f.mp3",
-        ""
+        "audio/it/verbs/it_audio_to_end/audio_loro_finiscono_f.mp3"
       ]
     ],
     "examples_audio": {
@@ -199,7 +199,7 @@
     ],
     "audio": [
       [
-        "",
+        "audio/it/verbs/it_audio_to_end/audio_io_finiro_m.mp3",
         "audio/it/verbs/it_audio_to_end/audio_tu_finirai_m.mp3",
         "audio/it/verbs/it_audio_to_end/audio_lui_lei_finira_m.mp3",
         "audio/it/verbs/it_audio_to_end/audio_noi_finiremo_m.mp3",
@@ -207,7 +207,7 @@
         "audio/it/verbs/it_audio_to_end/audio_loro_finiranno_m.mp3"
       ],
       [
-        "",
+        "audio/it/verbs/it_audio_to_end/audio_io_finiro_f.mp3",
         "audio/it/verbs/it_audio_to_end/audio_tu_finirai_f.mp3",
         "audio/it/verbs/it_audio_to_end/audio_lui_lei_finira_f.mp3",
         "audio/it/verbs/it_audio_to_end/audio_noi_finiremo_f.mp3",

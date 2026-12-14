@@ -199,17 +199,17 @@
     ],
     "audio": [
       [
-        "",
+        "audio/it/verbs/it_audio_to_read/audio_io_leggero_m.mp3",
         "audio/it/verbs/it_audio_to_read/audio_tu_leggerai_m.mp3",
-        "",
+        "audio/it/verbs/it_audio_to_read/audio_lui_lei_leggera_m.mp3",
         "audio/it/verbs/it_audio_to_read/audio_noi_leggeremo_m.mp3",
         "audio/it/verbs/it_audio_to_read/audio_voi_leggerete_m.mp3",
         "audio/it/verbs/it_audio_to_read/audio_loro_leggeranno_m.mp3"
       ],
       [
-        "",
+        "audio/it/verbs/it_audio_to_read/audio_io_leggero_f.mp3",
         "audio/it/verbs/it_audio_to_read/audio_tu_leggerai_f.mp3",
-        "",
+        "audio/it/verbs/it_audio_to_read/audio_lui_lei_leggera_f.mp3",
         "audio/it/verbs/it_audio_to_read/audio_noi_leggeremo_f.mp3",
         "audio/it/verbs/it_audio_to_read/audio_voi_leggerete_f.mp3",
         "audio/it/verbs/it_audio_to_read/audio_loro_leggeranno_f.mp3"

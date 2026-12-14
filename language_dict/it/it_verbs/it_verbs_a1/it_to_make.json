@@ -200,7 +200,7 @@
     "audio": [
       [
         "audio/it/verbs/it_audio_to_make/audio_io_faro_m.mp3",
-        "",
+        "audio/it/verbs/it_audio_to_make/audio_tu_farai_m.mp3",
         "audio/it/verbs/it_audio_to_make/audio_lui_lei_fara_m.mp3",
         "audio/it/verbs/it_audio_to_make/audio_noi_faremo_m.mp3",
         "audio/it/verbs/it_audio_to_make/audio_voi_farete_m.mp3",
@@ -208,7 +208,7 @@
       ],
       [
         "audio/it/verbs/it_audio_to_make/audio_io_faro_f.mp3",
-        "",
+        "audio/it/verbs/it_audio_to_make/audio_tu_farai_f.mp3",
         "audio/it/verbs/it_audio_to_make/audio_lui_lei_fara_f.mp3",
         "audio/it/verbs/it_audio_to_make/audio_noi_faremo_f.mp3",
         "audio/it/verbs/it_audio_to_make/audio_voi_farete_f.mp3",
