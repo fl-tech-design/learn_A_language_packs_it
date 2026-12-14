@@ -1,0 +1,3443 @@
+{
+    "pack": "lesetexte_it_a1",
+    "language": "it",
+    "level": "A1",
+    "type": "reading_texts",
+    "version": "1.0",
+    "groups": [
+        {
+            "id": "alltag_tagesablauf",
+            "title": "Vita quotidiana & routine giornaliera",
+            "level": "A1",
+            "texts": [
+                {
+                    "id": "reading_01_01",
+                    "text": "Anna si alza ogni giorno alle sei. Prima fa la doccia e poi fa colazione con la sua famiglia. Alle sette e mezza va al lavoro in autobus. Il tragitto dura venti minuti.",
+                    "questions": [
+                        {
+                            "q": "A che ora si alza Anna?",
+                            "options": [
+                                "Alle sei",
+                                "Alle sette",
+                                "Alle sette e mezza"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Come va Anna al lavoro?",
+                            "options": [
+                                "In macchina",
+                                "In autobus",
+                                "In bicicletta"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "Verbo riflessivo: alzarsi → si alza. Espressioni di tempo: 'alle sei', 'alle sette e mezza' = 7:30. 'Prima ... e poi ...'. 'Il tragitto dura ...' – espressione fissa con 'durare'."
+                },
+                {
+                    "id": "reading_01_02",
+                    "text": "La mia giornata di lavoro inizia alle nove. Lavoro al computer e ho molte riunioni. A mezzogiorno mangio con i miei colleghi in mensa. Dopo il lavoro vado spesso a fare la spesa.",
+                    "questions": [
+                        {
+                            "q": "A che ora inizia la giornata di lavoro?",
+                            "options": [
+                                "Alle otto",
+                                "Alle nove",
+                                "Alle dieci"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Dove mangia la persona a mezzogiorno?",
+                            "options": [
+                                "A casa",
+                                "Al ristorante",
+                                "In mensa"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Che cosa fa spesso la persona dopo il lavoro?",
+                            "options": [
+                                "Sport",
+                                "La spesa",
+                                "Dorme"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "Possessivi con preposizione: 'con i miei colleghi'. 'lavorare al computer' – preposizione fissa. 'A mezzogiorno' vs. 'dopo il lavoro' – avverbio di tempo vs. gruppo preposizionale. 'spesso' = avverbio di frequenza."
+                },
+                {
+                    "id": "reading_01_03",
+                    "text": "La sera Paul cucina quasi sempre lui. Gli piacciono i piatti semplici come la pasta o il riso con le verdure. Dopo cena guarda ancora una serie o legge un libro. Alle undici va a letto.",
+                    "questions": [
+                        {
+                            "q": "Che cosa cucina Paul la sera?",
+                            "options": [
+                                "Sempre al ristorante",
+                                "Quasi sempre lui",
+                                "Mai"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa fa Paul dopo cena?",
+                            "options": [
+                                "Continua a lavorare",
+                                "Guarda una serie o legge",
+                                "Va subito a dormire"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'come' per gli esempi. 'dopo cena' – 'dopo' + nome. 'andare a letto' – moto a luogo. 'quasi sempre', 'ancora', 'spesso' = avverbi nella frase."
+                },
+                {
+                    "id": "reading_01_04",
+                    "text": "Il sabato Lisa dorme più a lungo. Fa colazione con calma e intanto beve un caffè. Poi riordina l'appartamento e fa il bucato. Nel pomeriggio incontra un'amica al bar.",
+                    "questions": [
+                        {
+                            "q": "Che cosa fa Lisa per prima cosa il sabato?",
+                            "options": [
+                                "Lavora",
+                                "Dorme più a lungo",
+                                "Cucina"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Chi incontra Lisa nel pomeriggio?",
+                            "options": [
+                                "Il suo capo",
+                                "Un'amica",
+                                "Sua madre"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Dove incontra l'amica?",
+                            "options": [
+                                "Al parco",
+                                "Al cinema",
+                                "Al bar"
+                            ],
+                            "answer": 2
+                        }
+                    ],
+                    "notes": "'riordinare l'appartamento' – verbo + oggetto diretto. 'fare colazione con calma'. 'intanto'. 'Poi' / 'Nel pomeriggio' – marcatori di sequenza. 'incontrare un'amica' – oggetto diretto."
+                },
+                {
+                    "id": "reading_01_05",
+                    "text": "Tom ha una lunga giornata di lavoro. Si alza presto e torna a casa tardi. Tuttavia cucina ancora qualcosa di leggero. Poi si rilassa sul divano.",
+                    "questions": [
+                        {
+                            "q": "Quando torna a casa Tom?",
+                            "options": [
+                                "Presto",
+                                "A mezzogiorno",
+                                "Tardi"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Che cosa fa Tom nonostante tutto?",
+                            "options": [
+                                "Cucina qualcosa",
+                                "Va a correre",
+                                "Chiama gli amici"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "Connettore 'tuttavia'. 'rilassarsi' – riflessivo. 'sul divano' – 'su' + articolo (stato in luogo). 'qualcosa di leggero' – aggettivo dopo 'qualcosa di'."
+                },
+                {
+                    "id": "reading_01_06",
+                    "text": "La mattina Maria beve sempre tè invece del caffè. Poi è più sveglia e può lavorare meglio. Prima del lavoro fa dieci minuti di yoga. Questo la aiuta molto.",
+                    "questions": [
+                        {
+                            "q": "Che cosa beve Maria la mattina?",
+                            "options": [
+                                "Caffè",
+                                "Tè",
+                                "Succo"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa fa prima del lavoro?",
+                            "options": [
+                                "Yoga",
+                                "Sport in un club",
+                                "La spesa"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Come la aiuta?",
+                            "options": [
+                                "È più sveglia",
+                                "È più stanca",
+                                "È malata"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'invece di' = al posto di. Comparativo: 'più sveglia', 'meglio'. 'Questo la aiuta' – oggetto diretto con 'aiutare'. 'prima del lavoro' – 'prima di' + articolo."
+                },
+                {
+                    "id": "reading_01_07",
+                    "text": "La famiglia Weber di solito cena insieme. I bambini apparecchiano la tavola e il padre cucina. Durante la cena tutti raccontano la loro giornata. Poi i bambini sparecchiano la tavola.",
+                    "questions": [
+                        {
+                            "q": "Chi cucina la cena?",
+                            "options": [
+                                "La madre",
+                                "Il padre",
+                                "I bambini"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa fanno i bambini durante la cena?",
+                            "options": [
+                                "Dormono",
+                                "Raccontano la loro giornata",
+                                "Telefonano"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa fanno i bambini dopo?",
+                            "options": [
+                                "Sparecchiano la tavola",
+                                "Vanno a fare la spesa",
+                                "Fanno i compiti"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'apparecchiare la tavola' e 'sparecchiare la tavola' – espressioni fisse. 'cenare' = mangiare la sera. 'durante la cena'. 'raccontare la loro giornata' – oggetto diretto."
+                },
+                {
+                    "id": "reading_01_08",
+                    "text": "Jonas va ogni mattina all'università in bicicletta. Il tragitto dura solo quindici minuti. In aula si siede quasi sempre davanti. Dopo le lezioni incontra gli amici in mensa.",
+                    "questions": [
+                        {
+                            "q": "Come va Jonas all'università?",
+                            "options": [
+                                "In autobus",
+                                "In bicicletta",
+                                "A piedi"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Dove si siede Jonas in aula?",
+                            "options": [
+                                "Dietro",
+                                "In mezzo",
+                                "Davanti"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Dove incontra gli amici?",
+                            "options": [
+                                "In biblioteca",
+                                "In mensa",
+                                "Al parco"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'andare all'università' – 'a' + articolo. 'dopo le lezioni' – 'dopo' + articolo. Indicazioni di posizione: 'davanti', 'dietro', 'in mezzo'. 'quasi sempre'."
+                },
+                {
+                    "id": "reading_01_09",
+                    "text": "La domenica la famiglia fa spesso una gita. Vanno in montagna o al lago. I bambini giocano fuori e i genitori leggono. La sera sono tutti stanchi, ma felici.",
+                    "questions": [
+                        {
+                            "q": "Che cosa fa la famiglia la domenica?",
+                            "options": [
+                                "Resta a casa",
+                                "Fa una gita",
+                                "Lavora"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa fanno i genitori durante la gita?",
+                            "options": [
+                                "Leggono",
+                                "Giocano a calcio",
+                                "Cucinano"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "Preposizioni di luogo: 'in montagna' (moto), 'al lago'. 'fuori'. 'ma' – contrasto. 'stanchi, ma felici' – aggettivi dopo 'essere', accordo al plurale."
+                },
+                {
+                    "id": "reading_01_10",
+                    "text": "Sabine lavora da casa. Inizia alle otto e alle dodici fa una pausa. Nella pausa mangia un'insalata e va a fare una breve passeggiata. Nel pomeriggio ha ancora due videochiamate.",
+                    "questions": [
+                        {
+                            "q": "Dove lavora Sabine?",
+                            "options": [
+                                "In ufficio",
+                                "Da casa",
+                                "Al bar"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa fa Sabine nella pausa?",
+                            "options": [
+                                "Dorme",
+                                "Mangia e va a fare una passeggiata",
+                                "Cucina per la famiglia"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa ha Sabine nel pomeriggio?",
+                            "options": [
+                                "Due videochiamate",
+                                "Una riunione in ufficio",
+                                "Libero"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'fare una pausa' – espressione fissa. 'andare a fare una passeggiata'. 'mangiare un'insalata' – elisione davanti a vocale. 'videochiamata' – femminile."
+                }
+            ]
+        },
+        {
+            "id": "familie_freunde",
+            "title": "Famiglia & amici",
+            "level": "A1",
+            "texts": [
+                {
+                    "id": "reading_02_01",
+                    "text": "La mia famiglia non è grande. Ho un fratello e una sorella. I miei genitori abitano ad Amburgo e mia nonna abita con noi. Ci vediamo spesso nel fine settimana.",
+                    "questions": [
+                        {
+                            "q": "Quanti fratelli e sorelle ha la persona?",
+                            "options": [
+                                "Un fratello",
+                                "Un fratello e una sorella",
+                                "Due sorelle"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Dove abitano i genitori?",
+                            "options": [
+                                "A Berlino",
+                                "Ad Amburgo",
+                                "Dalla nonna"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Quando si vede spesso la famiglia?",
+                            "options": [
+                                "Nel fine settimana",
+                                "Ogni giorno",
+                                "Solo in estate"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "Possessivi: 'i miei genitori' (pl.), 'mia nonna' (femm., senza articolo con i nomi di parentela al singolare). 'un fratello' – oggetto diretto. 'con noi' – preposizione + pronome. 'vedersi' – riflessivo reciproco."
+                },
+                {
+                    "id": "reading_02_02",
+                    "text": "Il sabato Lena va a trovare i suoi genitori. Sua madre cucina il suo piatto preferito e suo padre le mostra il nuovo giardino. La sera sono tutti seduti insieme e raccontano storie.",
+                    "questions": [
+                        {
+                            "q": "Chi va a trovare Lena il sabato?",
+                            "options": [
+                                "I suoi amici",
+                                "I suoi genitori",
+                                "Suo fratello"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa le mostra il padre?",
+                            "options": [
+                                "Il nuovo giardino",
+                                "La nuova macchina",
+                                "Le foto"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Che cosa fa la famiglia la sera?",
+                            "options": [
+                                "Va al cinema",
+                                "Sta seduta insieme e racconta",
+                                "Lavora"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "Possessivi: 'i suoi genitori', 'il suo piatto preferito'. Doppio oggetto: 'le mostra il giardino' – pronome indiretto prima dell'oggetto diretto."
+                },
+                {
+                    "id": "reading_02_03",
+                    "text": "Il mio migliore amico si chiama Karim. Ci conosciamo dai tempi della scuola. Lui adesso abita in un'altra città, ma ci telefoniamo ogni settimana. In estate vado a trovarlo.",
+                    "questions": [
+                        {
+                            "q": "Da dove si conoscono i due?",
+                            "options": [
+                                "Da un club sportivo",
+                                "Dai tempi della scuola",
+                                "Da una vacanza"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Ogni quanto si telefonano?",
+                            "options": [
+                                "Ogni giorno",
+                                "Ogni settimana",
+                                "Ogni mese"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Quando la persona va a trovare l'amico?",
+                            "options": [
+                                "In inverno",
+                                "In primavera",
+                                "In estate"
+                            ],
+                            "answer": 2
+                        }
+                    ],
+                    "notes": "'da' + tempo (durata). 'conoscersi' – riflessivo reciproco. 'ogni settimana' – espressione di tempo. 'lo' – pronome diretto maschile unito all'infinito: 'trovarlo'."
+                },
+                {
+                    "id": "reading_02_04",
+                    "text": "Nonna Hilde ha già 82 anni. Ha tre figli e sei nipoti. Ogni domenica vengono tutti per il caffè. La nonna prepara allora la sua famosa torta di mele.",
+                    "questions": [
+                        {
+                            "q": "Quanti anni ha nonna Hilde?",
+                            "options": [
+                                "72",
+                                "82",
+                                "92"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Quanti nipoti ha?",
+                            "options": [
+                                "Tre",
+                                "Sei",
+                                "Otto"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa fa nonna Hilde la domenica?",
+                            "options": [
+                                "Prepara una torta di mele",
+                                "Va a fare una passeggiata",
+                                "Dorme"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'avere 82 anni' – l'età con 'avere'. 'venire per il caffè' – 'per' + articolo. 'la sua famosa torta di mele' – possessivo + aggettivo prima del nome."
+                },
+                {
+                    "id": "reading_02_05",
+                    "text": "Ho molti amici nel mio corso di tedesco. Studiamo insieme e a volte facciamo delle gite. Il fine settimana scorso siamo stati al museo. Poi siamo stati seduti in un bar e abbiamo riso molto.",
+                    "questions": [
+                        {
+                            "q": "Dove ha molti amici la persona?",
+                            "options": [
+                                "In ufficio",
+                                "Al corso di tedesco",
+                                "In un club sportivo"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Dove sono stati il fine settimana scorso?",
+                            "options": [
+                                "Al cinema",
+                                "Al museo",
+                                "Al parco"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa hanno fatto al bar?",
+                            "options": [
+                                "Hanno studiato",
+                                "Hanno riso",
+                                "Hanno dormito"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "Passato prossimo: 'siamo stati', 'abbiamo riso'. 'in un bar' – 'in' + articolo. 'il fine settimana scorso' – espressione di tempo. 'a volte'."
+                },
+                {
+                    "id": "reading_02_06",
+                    "text": "La famiglia Özdemir ha un appartamento grande. I nonni, i genitori e i due figli abitano insieme. Tutti danno una mano in casa. La sera cucina la nonna e i bambini apparecchiano la tavola.",
+                    "questions": [
+                        {
+                            "q": "Chi abita insieme nell'appartamento?",
+                            "options": [
+                                "Solo i genitori",
+                                "Nonni, genitori e figli",
+                                "Solo i figli"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Chi cucina la sera?",
+                            "options": [
+                                "Il padre",
+                                "La nonna",
+                                "I bambini"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa fanno i bambini?",
+                            "options": [
+                                "Apparecchiano la tavola",
+                                "Vanno a fare la spesa",
+                                "Dormono"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'dare una mano' – espressione fissa per 'aiutare'. 'in casa'. 'abitare insieme'. 'apparecchiare la tavola' – oggetto diretto."
+                },
+                {
+                    "id": "reading_02_07",
+                    "text": "Ho una buona amica, si chiama Sofia. Ci conosciamo già da dieci anni. È molto allegra e sempre disponibile ad aiutare. Quando ho problemi, mi chiama spesso al telefono.",
+                    "questions": [
+                        {
+                            "q": "Da quanto tempo si conoscono i due?",
+                            "options": [
+                                "Due anni",
+                                "Dieci anni",
+                                "Vent'anni"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Com'è Sofia?",
+                            "options": [
+                                "Allegra e disponibile",
+                                "Tranquilla e timida",
+                                "Stanca e malata"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Che cosa fa Sofia quando ci sono problemi?",
+                            "options": [
+                                "Chiama al telefono",
+                                "Scrive lettere",
+                                "Sta in silenzio"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "Frase secondaria con 'quando' (in italiano il verbo resta nella posizione normale). 'chiamare al telefono'. 'già da dieci anni'. Aggettivi dopo 'essere'."
+                },
+                {
+                    "id": "reading_02_08",
+                    "text": "Max festeggia il compleanno la settimana prossima. Compie 30 anni. I suoi amici organizzano una festa a sorpresa. Comprano una torta e decorano l'appartamento di nascosto.",
+                    "questions": [
+                        {
+                            "q": "Quanti anni compie Max?",
+                            "options": [
+                                "20",
+                                "25",
+                                "30"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Che cosa organizzano i suoi amici?",
+                            "options": [
+                                "Un viaggio",
+                                "Una festa a sorpresa",
+                                "Un concerto"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa comprano?",
+                            "options": [
+                                "Dei fiori",
+                                "Una torta",
+                                "Un libro"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'festeggiare il compleanno'. 'la settimana prossima' – espressione di tempo. Presente per il futuro vicino: 'compie 30 anni'. 'di nascosto'. 'decorare l'appartamento'."
+                },
+                {
+                    "id": "reading_02_09",
+                    "text": "Mia sorella e io siamo gemelle, ma siamo molto diverse. A lei piacciono lo sport e la musica, io preferisco leggere libri. Tuttavia facciamo molte cose insieme. Nel fine settimana cuciniamo spesso insieme.",
+                    "questions": [
+                        {
+                            "q": "Come sono le sorelle?",
+                            "options": [
+                                "Uguali",
+                                "Molto diverse",
+                                "Sempre insieme"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa piace fare alla sorella?",
+                            "options": [
+                                "Sport e musica",
+                                "Solo leggere",
+                                "Solo cucinare"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Che cosa fanno spesso nel fine settimana?",
+                            "options": [
+                                "Cucinano insieme",
+                                "Vanno al cinema",
+                                "Litigano"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'preferisco' – per esprimere 'più volentieri'. 'ma' + 'tuttavia'. 'diverse'. 'insieme'."
+                },
+                {
+                    "id": "reading_02_10",
+                    "text": "Ali ha molti parenti in Turchia. Sua cugina viene in visita in estate. Resta tre settimane. Poi vanno insieme al mare.",
+                    "questions": [
+                        {
+                            "q": "Dove ha molti parenti Ali?",
+                            "options": [
+                                "In Germania",
+                                "In Turchia",
+                                "In Spagna"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Chi viene in estate?",
+                            "options": [
+                                "Sua cugina",
+                                "Suo fratello",
+                                "Sua nonna"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Quanto tempo resta?",
+                            "options": [
+                                "Tre giorni",
+                                "Tre settimane",
+                                "Tre mesi"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "Possessivi: 'sua cugina', 'i suoi parenti'. 'venire in visita'. 'restare tre settimane' – durata senza preposizione. 'al mare' – moto a luogo."
+                }
+            ]
+        },
+        {
+            "id": "wohnen_zuhause",
+            "title": "Abitare & casa",
+            "level": "A1",
+            "texts": [
+                {
+                    "id": "reading_03_01",
+                    "text": "Abito in un piccolo appartamento al terzo piano. Ha due stanze, una cucina e un bagno. Il balcone è piccolo, ma molto bello. Da lì vedo il parco.",
+                    "questions": [
+                        {
+                            "q": "A che piano abita la persona?",
+                            "options": [
+                                "Al primo",
+                                "Al secondo",
+                                "Al terzo"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Quante stanze ha l'appartamento?",
+                            "options": [
+                                "Una stanza",
+                                "Due stanze",
+                                "Tre stanze"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa vede la persona dal balcone?",
+                            "options": [
+                                "Il parco",
+                                "La scuola",
+                                "Il mare"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'al terzo piano' – numero ordinale + 'a' + articolo. 'da lì'. 'vedere il parco' – oggetto diretto."
+                },
+                {
+                    "id": "reading_03_02",
+                    "text": "La famiglia Klein cerca un nuovo appartamento. Il vecchio appartamento è troppo piccolo per quattro persone. Hanno bisogno di almeno tre stanze e di un giardino. L'affitto non deve essere troppo alto.",
+                    "questions": [
+                        {
+                            "q": "Perché la famiglia cerca un nuovo appartamento?",
+                            "options": [
+                                "Il vecchio è troppo caro",
+                                "Il vecchio è troppo piccolo",
+                                "Il vecchio è troppo lontano"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Quante stanze servono loro?",
+                            "options": [
+                                "Due",
+                                "Tre",
+                                "Quattro"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa non deve essere troppo alto?",
+                            "options": [
+                                "L'affitto",
+                                "Il balcone",
+                                "La cucina"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'cercare' + oggetto diretto. 'troppo piccolo per quattro persone'. 'almeno'. 'dovere' + negazione: 'non deve essere'."
+                },
+                {
+                    "id": "reading_03_03",
+                    "text": "Sabato c'è il trasloco. Tutti gli amici danno una mano. Portano scatole e mobili su per le scale. La sera ordinano una pizza e sono molto stanchi.",
+                    "questions": [
+                        {
+                            "q": "Quando è il trasloco?",
+                            "options": [
+                                "Venerdì",
+                                "Sabato",
+                                "Domenica"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa portano gli amici?",
+                            "options": [
+                                "Scatole e mobili",
+                                "Solo scatole",
+                                "Solo libri"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Che cosa fanno la sera?",
+                            "options": [
+                                "Cucinano",
+                                "Ordinano una pizza",
+                                "Vanno al cinema"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'dare una mano' = aiutare. 'su per le scale' – direzione. 'ordinare' + oggetto diretto. 'essere stanchi'."
+                },
+                {
+                    "id": "reading_03_04",
+                    "text": "Il mio vicino è molto gentile. Abita in questa casa da vent'anni. Ogni volta che sono in vacanza, lui annaffia i miei fiori. Per questo a volte lo invito a cena.",
+                    "questions": [
+                        {
+                            "q": "Com'è il vicino?",
+                            "options": [
+                                "Antipatico",
+                                "Gentile",
+                                "Rumoroso"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa fa quando la persona è in vacanza?",
+                            "options": [
+                                "Annaffia i fiori",
+                                "Cucina",
+                                "Pulisce l'appartamento"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Che cosa fa la persona in cambio?",
+                            "options": [
+                                "Lo invita a cena",
+                                "Gli scrive lettere",
+                                "Lo paga"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'ogni volta che ...'. 'da vent'anni'. 'invitare qualcuno a cena'. 'per questo' – contraccambio."
+                },
+                {
+                    "id": "reading_03_05",
+                    "text": "Il soggiorno è luminoso e accogliente. Ci sono un grande divano, un tavolo e molte piante. Alla parete è appesa una foto della mia famiglia. Vicino alla finestra c'è una piccola lampada.",
+                    "questions": [
+                        {
+                            "q": "Com'è il soggiorno?",
+                            "options": [
+                                "Buio e freddo",
+                                "Luminoso e accogliente",
+                                "Rumoroso e vuoto"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa è appeso alla parete?",
+                            "options": [
+                                "Una foto",
+                                "Uno scaffale",
+                                "Un tappeto"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Dove si trova la lampada?",
+                            "options": [
+                                "Vicino alla finestra",
+                                "Sul pavimento",
+                                "Nell'ingresso"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'c'è / ci sono' + oggetto. 'alla parete' – 'a' + articolo. 'essere appesa' – stato in luogo. Aggettivi: 'un grande divano', 'una piccola lampada'."
+                },
+                {
+                    "id": "reading_03_06",
+                    "text": "Finalmente ho una stanza tutta mia. Non è grande, ma ci tengo molte cose. Il mio letto è vicino alla parete e la mia scrivania vicino alla finestra. Mi piace molto.",
+                    "questions": [
+                        {
+                            "q": "Com'è la stanza?",
+                            "options": [
+                                "Grande",
+                                "Non grande",
+                                "Molto grande"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Dove si trova il letto?",
+                            "options": [
+                                "Vicino alla finestra",
+                                "Vicino alla parete",
+                                "In mezzo"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Come trova la persona la stanza?",
+                            "options": [
+                                "Le piace molto",
+                                "La odia",
+                                "La trova troppo piccola"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'una stanza tutta mia' – possessivo rafforzato. 'ci' = lì dentro. Preposizioni di luogo: 'vicino alla parete', 'vicino alla finestra'. 'mi piace' – costruzione con pronome indiretto."
+                },
+                {
+                    "id": "reading_03_07",
+                    "text": "L'appartamento si trova in centro. Accanto alla casa c'è una panetteria e di fronte c'è una farmacia. La fermata dell'autobus è a soli due minuti. È molto comodo.",
+                    "questions": [
+                        {
+                            "q": "Dove si trova l'appartamento?",
+                            "options": [
+                                "In periferia",
+                                "In centro",
+                                "In paese"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa c'è di fronte?",
+                            "options": [
+                                "Una farmacia",
+                                "Una scuola",
+                                "Un parco"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Quanto dista la fermata dell'autobus?",
+                            "options": [
+                                "Due minuti",
+                                "Dieci minuti",
+                                "Un'ora"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'accanto a' + articolo, 'di fronte'. 'in centro'. 'essere a due minuti'. 'comodo'."
+                },
+                {
+                    "id": "reading_03_08",
+                    "text": "Ogni mattina pulisco la cucina. Poi rifaccio il letto e arieggio le stanze. Una volta alla settimana passo l'aspirapolvere. Ci vuole solo un'ora.",
+                    "questions": [
+                        {
+                            "q": "Che cosa fa per prima cosa la persona ogni mattina?",
+                            "options": [
+                                "Pulisce la cucina",
+                                "Rifà il letto",
+                                "Passa l'aspirapolvere"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Ogni quanto passa l'aspirapolvere?",
+                            "options": [
+                                "Ogni giorno",
+                                "Una volta alla settimana",
+                                "Mai"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Quanto durano le pulizie?",
+                            "options": [
+                                "Un'ora",
+                                "Tre ore",
+                                "Tutto il giorno"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'pulire la cucina', 'rifare il letto', 'arieggiare le stanze', 'passare l'aspirapolvere'. 'una volta alla settimana'. 'ci vuole' + tempo."
+                },
+                {
+                    "id": "reading_03_09",
+                    "text": "Da bambino ho abitato dai miei nonni in una fattoria. C'erano molti animali e un grande giardino. Oggi abito in città, ma a volte mi manca la vita in campagna.",
+                    "questions": [
+                        {
+                            "q": "Dove ha abitato la persona da bambino?",
+                            "options": [
+                                "In città",
+                                "In una fattoria",
+                                "All'estero"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa c'era nella fattoria?",
+                            "options": [
+                                "Molti animali",
+                                "Solo campi",
+                                "Un museo"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Che cosa manca oggi alla persona?",
+                            "options": [
+                                "La vita in campagna",
+                                "La scuola",
+                                "Il suo lavoro"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'da bambino' + passato prossimo: 'ho abitato'. 'c'erano' – imperfetto di 'c'è / ci sono'. 'mi manca' – costruzione con pronome indiretto."
+                },
+                {
+                    "id": "reading_03_10",
+                    "text": "Vogliamo ristrutturare la cucina. Gli armadi sono vecchi e le pareti bianche. Prima tinteggiamo tutto. Poi compriamo un nuovo tavolo. Il lavoro dura due fine settimana.",
+                    "questions": [
+                        {
+                            "q": "Che cosa vogliono ristrutturare?",
+                            "options": [
+                                "Il bagno",
+                                "La cucina",
+                                "La camera da letto"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa fanno per prima cosa?",
+                            "options": [
+                                "Tinteggiano tutto",
+                                "Comprano mobili",
+                                "Puliscono"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Quanto dura il lavoro?",
+                            "options": [
+                                "Due giorni",
+                                "Due fine settimana",
+                                "Due mesi"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'volere' + infinito. 'tinteggiare' – verbo in -are. 'prima' / 'poi'. 'durare' + durata."
+                }
+            ]
+        },
+        {
+            "id": "essen_einkaufen",
+            "title": "Cibo & spesa",
+            "level": "A1",
+            "texts": [
+                {
+                    "id": "reading_04_01",
+                    "text": "Ogni sabato la famiglia Roth va a fare la spesa. Comprano frutta, verdura, latte e pane. I bambini possono scegliere una torta. Alla fine pagano alla cassa.",
+                    "questions": [
+                        {
+                            "q": "Quando va a fare la spesa la famiglia?",
+                            "options": [
+                                "Ogni venerdì",
+                                "Ogni sabato",
+                                "Ogni domenica"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa possono scegliere i bambini?",
+                            "options": [
+                                "Una torta",
+                                "Un gelato",
+                                "Un succo"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Dove pagano?",
+                            "options": [
+                                "Alla cassa",
+                                "All'ingresso",
+                                "A casa"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "Nomi di alimenti senza articolo nell'elenco. 'potere' + infinito. 'alla cassa' – 'a' + articolo. 'alla fine'."
+                },
+                {
+                    "id": "reading_04_02",
+                    "text": "Al mercato settimanale ci sono verdura e frutta fresca. I prezzi sono spesso migliori che al supermercato. Lì compro anche formaggio e uova da un contadino. Così tutto è molto più fresco.",
+                    "questions": [
+                        {
+                            "q": "Che cosa c'è al mercato settimanale?",
+                            "options": [
+                                "Verdura e frutta fresca",
+                                "Solo fiori",
+                                "Solo carne"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Come sono i prezzi?",
+                            "options": [
+                                "Peggiori che al supermercato",
+                                "Spesso migliori che al supermercato",
+                                "Esattamente uguali"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che altro compra la persona?",
+                            "options": [
+                                "Formaggio e uova",
+                                "Pasta",
+                                "Riso"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'c'è / ci sono'. Comparativo: 'migliori che', 'più fresco'. 'da un contadino' – 'da' + articolo. 'essere fresco'."
+                },
+                {
+                    "id": "reading_04_03",
+                    "text": "Mi piace cucinare, ma ho poco tempo. Per questo preparo spesso piatti semplici con pasta o riso. Taglio le verdure la sera per il giorno dopo. Così tutto va più veloce.",
+                    "questions": [
+                        {
+                            "q": "Che cosa fa spesso la persona, dato che ha poco tempo?",
+                            "options": [
+                                "Piatti semplici",
+                                "Solo piatti pronti",
+                                "Niente"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Quando taglia le verdure?",
+                            "options": [
+                                "La mattina",
+                                "La sera",
+                                "A mezzogiorno"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Perché lo fa?",
+                            "options": [
+                                "Perché così tutto va più veloce",
+                                "Perché le piace",
+                                "Perché deve"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'mi piace cucinare'. 'per questo' – verbo nella posizione normale. 'per il giorno dopo'. 'così tutto va più veloce'."
+                },
+                {
+                    "id": "reading_04_04",
+                    "text": "Ieri ero al ristorante con la mia amica. Abbiamo ordinato entrambi una pizza. Il cibo era buono, ma il servizio era lento. Alla fine abbiamo pagato insieme.",
+                    "questions": [
+                        {
+                            "q": "Dove era ieri la persona?",
+                            "options": [
+                                "Al cinema",
+                                "Al ristorante",
+                                "Al bar"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa hanno ordinato?",
+                            "options": [
+                                "Pizza",
+                                "Pasta",
+                                "Insalata"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Com'era il servizio?",
+                            "options": [
+                                "Veloce",
+                                "Lento",
+                                "Gentile"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "Passato prossimo: 'abbiamo ordinato', 'abbiamo pagato'; imperfetto: 'ero', 'era'. 'al ristorante'. 'entrambi'. 'pagare insieme'."
+                },
+                {
+                    "id": "reading_04_05",
+                    "text": "A colazione mangio quasi sempre cereali con yogurt e frutta. Bevo caffè con latte. Mio fratello preferisce panini con burro e marmellata. Facciamo colazione insieme raramente.",
+                    "questions": [
+                        {
+                            "q": "Che cosa mangia a colazione la persona?",
+                            "options": [
+                                "Panini",
+                                "Cereali con yogurt",
+                                "Uova"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa beve?",
+                            "options": [
+                                "Tè",
+                                "Succo",
+                                "Caffè con latte"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Che cosa preferisce il fratello?",
+                            "options": [
+                                "Cereali",
+                                "Panini con burro e marmellata",
+                                "Caffè"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'a colazione' – 'a' senza articolo. 'preferire'. 'con latte'. 'raramente'."
+                },
+                {
+                    "id": "reading_04_06",
+                    "text": "I miei genitori non mangiano carne. Sono vegetariani da cinque anni. Per questo da noi ci sono spesso piatti di verdura. La domenica mio padre cucina una zuppa speciale con molte erbe aromatiche.",
+                    "questions": [
+                        {
+                            "q": "Che cosa non mangiano i genitori?",
+                            "options": [
+                                "Carne",
+                                "Verdura",
+                                "Zuppa"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Da quanto tempo sono vegetariani?",
+                            "options": [
+                                "Un anno",
+                                "Cinque anni",
+                                "Dieci anni"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa cucina il padre la domenica?",
+                            "options": [
+                                "Una zuppa",
+                                "Un arrosto",
+                                "Pasta"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "Negazione con 'non'. 'da cinque anni'. 'per questo'. 'una zuppa speciale'."
+                },
+                {
+                    "id": "reading_04_07",
+                    "text": "Per un'insalata semplice servono solo pochi ingredienti. Si prendono pomodori, cetrioli e cipolle. Poi si aggiungono un po' di olio e sale. Alla fine si mescola tutto bene e l'insalata è pronta.",
+                    "questions": [
+                        {
+                            "q": "Che cosa serve per l'insalata?",
+                            "options": [
+                                "Solo pochi ingredienti",
+                                "Molti ingredienti",
+                                "Solo carne"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Che cosa si aggiunge?",
+                            "options": [
+                                "Zucchero",
+                                "Olio e sale",
+                                "Solo acqua"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa si fa alla fine?",
+                            "options": [
+                                "Si cuoce tutto",
+                                "Si mescola tutto bene",
+                                "Si inforna tutto"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "Frasi impersonali con 'si': 'si prendono', 'si aggiungono', 'si mescola'. 'pochi ingredienti'. 'alla fine'."
+                },
+                {
+                    "id": "reading_04_08",
+                    "text": "Vado spesso in panetteria dietro l'angolo. Lì compro panini freschi e a volte un pezzo di torta. Il venditore è molto gentile e conosce il mio nome. Nella macelleria accanto compro salumi e formaggio.",
+                    "questions": [
+                        {
+                            "q": "Dove compra i panini la persona?",
+                            "options": [
+                                "In panetteria",
+                                "Al supermercato",
+                                "In macelleria"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Che altro compra in panetteria?",
+                            "options": [
+                                "Salumi",
+                                "A volte un pezzo di torta",
+                                "Solo pane"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Dove si trova la macelleria?",
+                            "options": [
+                                "Accanto alla panetteria",
+                                "In centro",
+                                "Lontano"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'dietro l'angolo'. 'in macelleria' – 'in' senza articolo. 'accanto'. 'conoscere' + oggetto diretto."
+                },
+                {
+                    "id": "reading_04_09",
+                    "text": "Il venerdì ordiniamo spesso cibo online. La consegna dura circa trenta minuti. Ci piace molto il cibo asiatico. Di solito ordiniamo pasta con pollo o sushi.",
+                    "questions": [
+                        {
+                            "q": "Quando ordina online la persona?",
+                            "options": [
+                                "Il lunedì",
+                                "Il venerdì",
+                                "La domenica"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Quanto dura la consegna?",
+                            "options": [
+                                "Dieci minuti",
+                                "Trenta minuti",
+                                "Un'ora"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa ordinano di solito?",
+                            "options": [
+                                "Pizza",
+                                "Pasta con pollo o sushi",
+                                "Insalata"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'circa'. 'ci piace molto'. 'piacere' + oggetto. 'di solito' all'inizio della frase."
+                },
+                {
+                    "id": "reading_04_10",
+                    "text": "Cerco di mangiare in modo più sano. Per questo mangio più frutta e verdura e meno dolci. Adesso bevo acqua invece della cola. Dopo due settimane mi sento già meglio.",
+                    "questions": [
+                        {
+                            "q": "Che cosa cerca di fare la persona?",
+                            "options": [
+                                "Più sport",
+                                "Mangiare in modo più sano",
+                                "Dormire di più"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa mangia di più adesso?",
+                            "options": [
+                                "Dolci",
+                                "Frutta e verdura",
+                                "Carne"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa beve invece della cola?",
+                            "options": [
+                                "Succo",
+                                "Acqua",
+                                "Tè"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'più sano', 'più', 'meno'. 'cercare di' + infinito. 'invece di' + articolo. 'sentirsi' + avverbio."
+                }
+            ]
+        },
+        {
+            "id": "arbeit_schule",
+            "title": "Lavoro & scuola",
+            "level": "A1",
+            "texts": [
+                {
+                    "id": "reading_05_01",
+                    "text": "Lisa fa un apprendistato come infermiera. Lavora in ospedale e lì impara molto ogni giorno. L'apprendistato dura tre anni. Poi vorrebbe lavorare in una clinica pediatrica.",
+                    "questions": [
+                        {
+                            "q": "Che cosa fa Lisa?",
+                            "options": [
+                                "Un corso di laurea",
+                                "Un apprendistato",
+                                "Uno stage"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Dove lavora?",
+                            "options": [
+                                "In una scuola",
+                                "In ospedale",
+                                "In ufficio"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Quanto dura l'apprendistato?",
+                            "options": [
+                                "Un anno",
+                                "Due anni",
+                                "Tre anni"
+                            ],
+                            "answer": 2
+                        }
+                    ],
+                    "notes": "'fare un apprendistato'. 'come infermiera' – nome di professione. 'vorrebbe' + infinito. 'durare' + durata."
+                },
+                {
+                    "id": "reading_05_02",
+                    "text": "Il mio primo giorno di lavoro è stato molto emozionante. Ho conosciuto tutti i colleghi e mi hanno mostrato il mio ufficio. A mezzogiorno abbiamo mangiato insieme. La sera ero molto stanco, ma felice.",
+                    "questions": [
+                        {
+                            "q": "Com'è stato il primo giorno di lavoro?",
+                            "options": [
+                                "Noioso",
+                                "Emozionante",
+                                "Brutto"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa ha fatto la persona a mezzogiorno?",
+                            "options": [
+                                "Ha mangiato da sola",
+                                "Ha mangiato con i colleghi",
+                                "Ha lavorato"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Com'era la persona la sera?",
+                            "options": [
+                                "Stanco, ma felice",
+                                "Triste",
+                                "Arrabbiato"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "Passato prossimo: 'ho conosciuto', 'abbiamo mangiato', 'è stato'; imperfetto: 'ero'. 'mi hanno mostrato' – pronome indiretto. 'ma'."
+                },
+                {
+                    "id": "reading_05_03",
+                    "text": "A scuola Tom ha molte materie. Matematica e inglese gli piacciono molto, ma fisica la trova difficile. Dopo le lezioni fa spesso i compiti in biblioteca. Alle quattro va a casa.",
+                    "questions": [
+                        {
+                            "q": "Quali materie piacciono particolarmente a Tom?",
+                            "options": [
+                                "Matematica e inglese",
+                                "Fisica e chimica",
+                                "Solo inglese"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Quale materia trova difficile?",
+                            "options": [
+                                "Matematica",
+                                "Fisica",
+                                "Inglese"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Dove fa i compiti?",
+                            "options": [
+                                "A casa",
+                                "In biblioteca",
+                                "Al parco"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'trovare' + oggetto + aggettivo. 'gli piacciono molto'. 'dopo le lezioni'. 'alle quattro'."
+                },
+                {
+                    "id": "reading_05_04",
+                    "text": "La signora Meier è maestra in una scuola elementare. Insegna tedesco e arte. I suoi alunni hanno tra i sei e i dieci anni. Dice che lavorare con i bambini le piace molto.",
+                    "questions": [
+                        {
+                            "q": "Che cosa insegna la signora Meier?",
+                            "options": [
+                                "Matematica e sport",
+                                "Tedesco e arte",
+                                "Solo tedesco"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Quanti anni hanno i suoi alunni?",
+                            "options": [
+                                "Tra 6 e 10",
+                                "Tra 10 e 14",
+                                "Tra 14 e 18"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Le piace il lavoro?",
+                            "options": [
+                                "No, per niente",
+                                "Sì, molto",
+                                "A volte"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'in una scuola elementare' – 'in' + articolo. 'insegnare' + oggetto. 'tra ... e ...'. 'le piace' – pronome indiretto. Discorso indiretto: 'Dice che ...'."
+                },
+                {
+                    "id": "reading_05_05",
+                    "text": "Faccio uno stage in un'agenzia pubblicitaria. Lavoro tre volte alla settimana dalle nove alle cinque. I miei compiti sono ricerca e design. Imparo molto e i colleghi sono simpatici.",
+                    "questions": [
+                        {
+                            "q": "Dove fa lo stage la persona?",
+                            "options": [
+                                "In una banca",
+                                "In un'agenzia pubblicitaria",
+                                "In una scuola"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Quante volte lavora?",
+                            "options": [
+                                "Ogni giorno",
+                                "Tre volte alla settimana",
+                                "Una volta alla settimana"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Come sono i colleghi?",
+                            "options": [
+                                "Antipatici",
+                                "Simpatici",
+                                "Severi"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'fare uno stage'. 'dalle nove alle cinque'. 'tre volte alla settimana'. 'essere simpatici'."
+                },
+                {
+                    "id": "reading_05_06",
+                    "text": "L'esame è la settimana prossima. Anna studia tre ore ogni giorno. Legge i suoi appunti e fa esercizi al computer. Prima dell'esame va a dormire presto, per essere in forma.",
+                    "questions": [
+                        {
+                            "q": "Quando è l'esame?",
+                            "options": [
+                                "Oggi",
+                                "La settimana prossima",
+                                "Il mese prossimo"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Quante ore studia Anna ogni giorno?",
+                            "options": [
+                                "Un'ora",
+                                "Due ore",
+                                "Tre ore"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Che cosa fa prima dell'esame?",
+                            "options": [
+                                "Va a dormire presto",
+                                "Studia tutta la notte",
+                                "Esce"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'la settimana prossima'. 'ogni giorno'. 'per' + infinito (scopo). 'andare a dormire presto'."
+                },
+                {
+                    "id": "reading_05_07",
+                    "text": "Mio padre lavora come meccanico da vent'anni. Ha un'officina propria. La mattina inizia alle sette e la sera finisce verso le sei. Il lavoro a volte è faticoso, ma a lui piace.",
+                    "questions": [
+                        {
+                            "q": "Che lavoro fa il padre?",
+                            "options": [
+                                "L'insegnante",
+                                "Il meccanico",
+                                "Il cuoco"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "A che ora inizia la mattina?",
+                            "options": [
+                                "Alle sette",
+                                "Alle otto",
+                                "Alle nove"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Come trova il lavoro?",
+                            "options": [
+                                "Faticoso, ma gli piace",
+                                "Solo noioso",
+                                "Troppo facile"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'da vent'anni'. 'come meccanico'. 'iniziare' / 'finire' – 'finire' in -ire con -isc-: finisce. 'verso le sei'. 'ma'."
+                },
+                {
+                    "id": "reading_05_08",
+                    "text": "Dopo la maturità Maria vuole studiare all'università. Si interessa di biologia e medicina. I suoi genitori la sostengono. Per l'università deve fare domanda online.",
+                    "questions": [
+                        {
+                            "q": "Che cosa vuole fare Maria dopo la maturità?",
+                            "options": [
+                                "Lavorare",
+                                "Studiare all'università",
+                                "Viaggiare"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Di che cosa si interessa?",
+                            "options": [
+                                "Di biologia e medicina",
+                                "Solo di sport",
+                                "Solo di arte"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Come deve fare domanda?",
+                            "options": [
+                                "Per lettera",
+                                "Online",
+                                "Di persona"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'dopo la maturità'. 'interessarsi di' + oggetto. 'fare domanda' – espressione fissa. 'dovere' + infinito."
+                },
+                {
+                    "id": "reading_05_09",
+                    "text": "Il corso inizia alle nove. Il professore spiega prima la grammatica e poi facciamo esercizi. Nella pausa i partecipanti parlano tra loro. Alla fine ci sono i compiti.",
+                    "questions": [
+                        {
+                            "q": "A che ora inizia il corso?",
+                            "options": [
+                                "Alle otto",
+                                "Alle nove",
+                                "Alle dieci"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa fa per prima cosa il professore?",
+                            "options": [
+                                "Spiega la grammatica",
+                                "Dà i compiti",
+                                "Fa una verifica"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Che cosa fanno i partecipanti nella pausa?",
+                            "options": [
+                                "Parlano tra loro",
+                                "Dormono",
+                                "Leggono"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'prima' / 'poi' / 'alla fine'. 'tra loro'. 'ci sono i compiti'. 'nella pausa' – 'in' + articolo."
+                },
+                {
+                    "id": "reading_05_10",
+                    "text": "La settimana scorsa ho avuto un colloquio di lavoro. Ero molto nervoso, ma il colloquio è andato bene. Il capo ha fatto molte domande. Due giorni dopo ho ricevuto la risposta positiva.",
+                    "questions": [
+                        {
+                            "q": "Quando ha avuto il colloquio la persona?",
+                            "options": [
+                                "La settimana scorsa",
+                                "Il mese scorso",
+                                "Ieri"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Com'è andato il colloquio?",
+                            "options": [
+                                "È andato bene",
+                                "È andato male",
+                                "È stato noioso"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Che cosa ha ricevuto dopo la persona?",
+                            "options": [
+                                "Un'e-mail",
+                                "La risposta positiva",
+                                "Il rifiuto"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "Passato prossimo: 'ho avuto', 'ha fatto', 'ho ricevuto'; imperfetto: 'ero'. 'è andato bene'. 'risposta positiva / rifiuto'."
+                }
+            ]
+        },
+        {
+            "id": "freizeit_hobbys",
+            "title": "Tempo libero & hobby",
+            "level": "A1",
+            "texts": [
+                {
+                    "id": "reading_06_01",
+                    "text": "Nel mio tempo libero gioco volentieri a calcio. Sono in una squadra e ci alleniamo due volte alla settimana. Nel fine settimana abbiamo spesso una partita. Poi andiamo a bere qualcosa insieme.",
+                    "questions": [
+                        {
+                            "q": "Che cosa fa volentieri la persona nel tempo libero?",
+                            "options": [
+                                "Legge",
+                                "Gioca a calcio",
+                                "Cucina"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Quante volte si allena?",
+                            "options": [
+                                "Una volta alla settimana",
+                                "Due volte alla settimana",
+                                "Ogni giorno"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa fanno dopo la partita?",
+                            "options": [
+                                "Vanno a bere qualcosa",
+                                "Tornano a casa",
+                                "Continuano ad allenarsi"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'nel mio tempo libero'. 'volentieri'. 'in una squadra' – 'in' + articolo. 'due volte alla settimana'. 'andare a bere qualcosa'."
+                },
+                {
+                    "id": "reading_06_02",
+                    "text": "A mia sorella piace molto ascoltare musica. Suona anche il pianoforte da dieci anni. Ogni sera si esercita per mezz'ora. A volte suona con una piccola band in un bar.",
+                    "questions": [
+                        {
+                            "q": "Che cosa fa volentieri la sorella?",
+                            "options": [
+                                "Ascolta musica e suona il pianoforte",
+                                "Legge",
+                                "Dipinge"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Da quanto tempo suona il pianoforte?",
+                            "options": [
+                                "Due anni",
+                                "Dieci anni",
+                                "Vent'anni"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Dove suona a volte con una band?",
+                            "options": [
+                                "Al parco",
+                                "In un bar",
+                                "A scuola"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'piacere molto'. 'da dieci anni'. 'esercitarsi per mezz'ora'. 'con una band'. 'a volte'."
+                },
+                {
+                    "id": "reading_06_03",
+                    "text": "Nel fine settimana vado spesso a fare escursioni. Parto presto con il treno per la montagna. I sentieri a volte sono difficili, ma il panorama è bellissimo. Dopo tre ore faccio una pausa e mangio un panino.",
+                    "questions": [
+                        {
+                            "q": "Che cosa fa spesso la persona nel fine settimana?",
+                            "options": [
+                                "Va a fare escursioni",
+                                "Resta a casa",
+                                "Va a nuotare"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Come va in montagna?",
+                            "options": [
+                                "In macchina",
+                                "Con il treno",
+                                "In bicicletta"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa fa dopo tre ore?",
+                            "options": [
+                                "Torna a casa",
+                                "Fa una pausa e mangia",
+                                "Continua a salire"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'andare a fare escursioni'. 'con il treno'. 'per la montagna' – direzione. 'dopo tre ore' – 'dopo' + tempo."
+                },
+                {
+                    "id": "reading_06_04",
+                    "text": "Leggo ogni sera prima di dormire. Mi piacciono i gialli e i romanzi. Ho già letto il mio libro preferito tre volte. In biblioteca prendo in prestito libri nuovi.",
+                    "questions": [
+                        {
+                            "q": "Quando legge la persona?",
+                            "options": [
+                                "La mattina",
+                                "Ogni sera prima di dormire",
+                                "Solo in vacanza"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Quali libri le piacciono?",
+                            "options": [
+                                "Solo saggi",
+                                "Gialli e romanzi",
+                                "Solo fumetti"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Dove prende i libri nuovi?",
+                            "options": [
+                                "Su internet",
+                                "In biblioteca",
+                                "Al supermercato"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'prima di' + infinito. 'già tre volte'. 'prendere in prestito' – espressione fissa. Passato prossimo: 'ho letto'."
+                },
+                {
+                    "id": "reading_06_05",
+                    "text": "Sabato siamo stati al cinema. Il film era avvincente e gli attori erano molto bravi. Poi siamo andati anche in un ristorante. È stata una bella serata.",
+                    "questions": [
+                        {
+                            "q": "Quando sono stati al cinema?",
+                            "options": [
+                                "Venerdì",
+                                "Sabato",
+                                "Domenica"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Com'era il film?",
+                            "options": [
+                                "Noioso",
+                                "Avvincente",
+                                "Triste"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Dove sono andati dopo?",
+                            "options": [
+                                "A casa",
+                                "In un ristorante",
+                                "In un parco"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "Passato prossimo con 'essere': 'siamo andati', 'siamo stati'; imperfetto: 'era'. Aggettivi dopo 'essere'. 'una bella serata'."
+                },
+                {
+                    "id": "reading_06_06",
+                    "text": "Il mio hobby è fotografare. Faccio foto di animali e paesaggi. Nel fine settimana vado spesso in bicicletta nella natura. A casa modifico poi le foto al computer.",
+                    "questions": [
+                        {
+                            "q": "Qual è l'hobby della persona?",
+                            "options": [
+                                "Dipingere",
+                                "Fotografare",
+                                "La musica"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa fotografa volentieri?",
+                            "options": [
+                                "Persone",
+                                "Animali e paesaggi",
+                                "Solo edifici"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Dove modifica le foto?",
+                            "options": [
+                                "A casa al computer",
+                                "In uno studio fotografico",
+                                "A scuola"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "Infinito sostantivato: 'fotografare'. 'fare foto di ...'. 'nella natura'. 'modificare' + oggetto diretto."
+                },
+                {
+                    "id": "reading_06_07",
+                    "text": "Mi piace molto nuotare. Due volte alla settimana vado in piscina. Lì nuoto per un'ora e poi sto in sauna. Questo mi rilassa completamente.",
+                    "questions": [
+                        {
+                            "q": "Quante volte va in piscina la persona?",
+                            "options": [
+                                "Una volta alla settimana",
+                                "Due volte alla settimana",
+                                "Ogni giorno"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Quanto tempo nuota?",
+                            "options": [
+                                "Mezz'ora",
+                                "Un'ora",
+                                "Due ore"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa fa dopo?",
+                            "options": [
+                                "Va subito a casa",
+                                "Sta in sauna",
+                                "Corre"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'andare in piscina' – 'in' senza articolo. 'nuotare per un'ora'. 'rilassare qualcuno'. 'completamente'."
+                },
+                {
+                    "id": "reading_06_08",
+                    "text": "Domenica abbiamo fatto una gita al lago. Siamo partiti presto e abbiamo preparato un picnic. I bambini hanno giocato nell'acqua. La sera erano tutti molto stanchi.",
+                    "questions": [
+                        {
+                            "q": "Dove sono andati?",
+                            "options": [
+                                "Al lago",
+                                "In montagna",
+                                "In città"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Che cosa hanno preparato?",
+                            "options": [
+                                "Un picnic",
+                                "Un gioco",
+                                "Solo bevande"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Come erano tutti la sera?",
+                            "options": [
+                                "Arrabbiati",
+                                "Molto stanchi",
+                                "Non a casa"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'al lago' – moto a luogo. Passato prossimo: 'siamo partiti', 'abbiamo preparato', 'hanno giocato'; imperfetto: 'erano'. 'partire' con ausiliare 'essere'."
+                },
+                {
+                    "id": "reading_06_09",
+                    "text": "Mi interessano i corsi di cucina. Una volta al mese faccio un corso con gli amici. Impariamo nuove ricette di vari paesi. Poi, naturalmente, mangiamo tutto insieme.",
+                    "questions": [
+                        {
+                            "q": "Che cosa interessa alla persona?",
+                            "options": [
+                                "Lo sport",
+                                "I corsi di cucina",
+                                "La musica"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Quante volte fa un corso?",
+                            "options": [
+                                "Ogni settimana",
+                                "Una volta al mese",
+                                "Ogni giorno"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa fanno dopo il corso?",
+                            "options": [
+                                "Mangiano insieme",
+                                "Vanno a casa",
+                                "Comprano gli ingredienti"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'interessare' + pronome indiretto: 'mi interessano'. 'una volta al mese'. 'di vari paesi'. 'naturalmente'."
+                },
+                {
+                    "id": "reading_06_10",
+                    "text": "I miei nonni giocano a carte ogni pomeriggio. Sono seduti in giardino e ridono molto. A volte vengono i vicini e giocano con loro. Giocare a carte è il loro hobby preferito.",
+                    "questions": [
+                        {
+                            "q": "A che cosa giocano i nonni?",
+                            "options": [
+                                "A calcio",
+                                "A carte",
+                                "Il pianoforte"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Dove sono seduti?",
+                            "options": [
+                                "In giardino",
+                                "In soggiorno",
+                                "In un bar"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Qual è il loro hobby preferito?",
+                            "options": [
+                                "Fare passeggiate",
+                                "Giocare a carte",
+                                "Leggere"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'giocare a carte' – 'a' senza articolo. 'a volte'. 'giocare con loro'. Infinito come soggetto: 'Giocare a carte è ...'."
+                }
+            ]
+        },
+        {
+            "id": "reisen_verkehr",
+            "title": "Viaggi & trasporti",
+            "level": "A1",
+            "texts": [
+                {
+                    "id": "reading_07_01",
+                    "text": "In estate la famiglia Braun va al mare. Vanno in macchina in Italia. Il viaggio dura circa dieci ore. Lungo la strada fanno una pausa e mangiano un gelato.",
+                    "questions": [
+                        {
+                            "q": "Dove va la famiglia in estate?",
+                            "options": [
+                                "In montagna",
+                                "Al mare",
+                                "In città"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Come viaggiano?",
+                            "options": [
+                                "Con il treno",
+                                "In macchina",
+                                "In aereo"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa fanno lungo la strada?",
+                            "options": [
+                                "Dormono",
+                                "Fanno una pausa e mangiano un gelato",
+                                "Telefonano"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'al mare' – moto a luogo. 'in macchina'. 'durare' + tempo. 'lungo la strada'."
+                },
+                {
+                    "id": "reading_07_02",
+                    "text": "Vado spesso al lavoro con il treno. Il treno parte puntuale alle sette. Compro il biglietto online o alla macchinetta. A volte il treno è pieno e devo stare in piedi.",
+                    "questions": [
+                        {
+                            "q": "Con che mezzo va al lavoro la persona?",
+                            "options": [
+                                "Con l'autobus",
+                                "Con il treno",
+                                "In bicicletta"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "A che ora parte il treno?",
+                            "options": [
+                                "Alle sette",
+                                "Alle otto",
+                                "Alle nove"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Dove compra il biglietto?",
+                            "options": [
+                                "Solo online",
+                                "Online o alla macchinetta",
+                                "Solo in ufficio"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'partire' con ausiliare 'essere'. 'puntuale'. 'alla macchinetta' – 'a' + articolo. 'devo stare in piedi'."
+                },
+                {
+                    "id": "reading_07_03",
+                    "text": "L'estate scorsa ero in Spagna. Lì ho fatto una settimana di vacanza. Ho visitato molte città e ho mangiato molta paella. Il tempo era bello e le persone erano gentili.",
+                    "questions": [
+                        {
+                            "q": "Dove era la persona l'estate scorsa?",
+                            "options": [
+                                "In Italia",
+                                "In Spagna",
+                                "In Grecia"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Quanto tempo è stata lì?",
+                            "options": [
+                                "Una settimana",
+                                "Due settimane",
+                                "Un mese"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Che cosa ha mangiato?",
+                            "options": [
+                                "Pizza",
+                                "Paella",
+                                "Sushi"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "Passato prossimo: 'ho fatto', 'ho visitato', 'ho mangiato'; imperfetto: 'ero', 'era'. 'l'estate scorsa' – espressione di tempo."
+                },
+                {
+                    "id": "reading_07_04",
+                    "text": "All'aeroporto bisogna arrivare presto. Io arrivo due ore prima della partenza. Prima consegno la mia valigia e poi passo il controllo di sicurezza. Dopo aspetto al gate.",
+                    "questions": [
+                        {
+                            "q": "Quanto tempo prima è la persona all'aeroporto?",
+                            "options": [
+                                "Un'ora prima della partenza",
+                                "Due ore prima della partenza",
+                                "Tre ore prima della partenza"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa fa per prima cosa?",
+                            "options": [
+                                "Passa il controllo",
+                                "Consegna la valigia",
+                                "Aspetta al gate"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Dove aspetta dopo?",
+                            "options": [
+                                "Al gate",
+                                "In un bar",
+                                "Alla macchinetta"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'bisogna' + infinito. 'prima della partenza' – 'prima di' + articolo. 'consegnare'. 'passare il controllo'. 'prima' / 'poi' / 'dopo'."
+                },
+                {
+                    "id": "reading_07_05",
+                    "text": "In città mi piace andare in metropolitana. È veloce e passa ogni cinque minuti. Per andare al lavoro mi basta mezz'ora. Con l'autobus ci vuole più tempo.",
+                    "questions": [
+                        {
+                            "q": "Con che mezzo va volentieri la persona?",
+                            "options": [
+                                "Con l'autobus",
+                                "Con la metropolitana",
+                                "In taxi"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Ogni quanto passa la metropolitana?",
+                            "options": [
+                                "Ogni cinque minuti",
+                                "Ogni dieci minuti",
+                                "Ogni ora"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Che cosa dura di più?",
+                            "options": [
+                                "La metropolitana",
+                                "L'autobus",
+                                "La bicicletta"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'in metropolitana' – 'in' senza articolo. 'ogni cinque minuti'. 'mi basta' + tempo. 'più tempo' – comparativo. 'ci vuole'."
+                },
+                {
+                    "id": "reading_07_06",
+                    "text": "Nel fine settimana facciamo una gita in montagna. Andiamo in autobus fino al paese e poi camminiamo per tre ore. Lungo la strada facciamo foto. La sera torniamo a casa stanchi.",
+                    "questions": [
+                        {
+                            "q": "Dove fanno una gita?",
+                            "options": [
+                                "Al mare",
+                                "In montagna",
+                                "In città"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Come arrivano al paese?",
+                            "options": [
+                                "In macchina",
+                                "In autobus",
+                                "A piedi"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa fanno lungo la strada?",
+                            "options": [
+                                "Dormono",
+                                "Fanno foto",
+                                "Mangiano"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'in montagna' – moto a luogo. 'fino al paese' – 'fino a' + articolo. 'camminare'. 'tornare a casa'."
+                },
+                {
+                    "id": "reading_07_07",
+                    "text": "Non ho mai preso un aereo. Ho un po' di paura. Ma l'anno prossimo vorrei volare in Giappone. Per questo devo comprare un biglietto e richiedere un passaporto.",
+                    "questions": [
+                        {
+                            "q": "La persona ha già volato una volta?",
+                            "options": [
+                                "Sì, spesso",
+                                "Sì, una volta",
+                                "No, mai"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Dove vuole volare l'anno prossimo?",
+                            "options": [
+                                "In Giappone",
+                                "In Spagna",
+                                "In America"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Che cosa deve richiedere?",
+                            "options": [
+                                "Un visto",
+                                "Un passaporto",
+                                "Un biglietto"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'non ... mai'. 'ho preso'. 'avere paura di'. 'l'anno prossimo'. 'richiedere' + oggetto diretto."
+                },
+                {
+                    "id": "reading_07_08",
+                    "text": "In centro ci sono molti mezzi di trasporto. Si può andare in autobus, in tram o in bicicletta. Molte persone usano anche il car sharing. È comodo e spesso economico.",
+                    "questions": [
+                        {
+                            "q": "Quali mezzi di trasporto ci sono?",
+                            "options": [
+                                "Solo l'autobus",
+                                "Autobus, tram e bicicletta",
+                                "Solo la bicicletta"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa usano anche molte persone?",
+                            "options": [
+                                "Il car sharing",
+                                "Solo i taxi",
+                                "Solo la moto"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Come trova la persona il car sharing?",
+                            "options": [
+                                "Caro e scomodo",
+                                "Comodo e spesso economico",
+                                "Brutto"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'ci sono' + plurale. 'si può' + infinito. 'in autobus / in tram'. 'usare' + oggetto. 'comodo', 'economico'."
+                },
+                {
+                    "id": "reading_07_09",
+                    "text": "Ieri sono arrivato in ritardo. Volevo prendere l'autobus, ma è partito sotto il mio naso. Poi ho dovuto prendere un taxi. È stato caro, ma sono arrivato puntuale in ufficio.",
+                    "questions": [
+                        {
+                            "q": "Perché la persona è arrivata in ritardo?",
+                            "options": [
+                                "Ha dormito troppo",
+                                "L'autobus era già partito",
+                                "Non aveva soldi"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa ha preso poi?",
+                            "options": [
+                                "Un taxi",
+                                "Una bicicletta",
+                                "Il treno"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Alla fine è arrivata puntuale?",
+                            "options": [
+                                "No, ancora in ritardo",
+                                "Sì, in ufficio",
+                                "No, è rimasta a casa"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "Imperfetto dei modali: 'volevo', 'ho dovuto' (+ infinito). Passato prossimo: 'è partito'. 'sotto il mio naso'. 'arrivare in ritardo'."
+                },
+                {
+                    "id": "reading_07_10",
+                    "text": "Mi piace viaggiare in bicicletta. La scorsa vacanza sono andato da Monaco di Baviera al Lago di Costanza. Avevo uno zaino e una piccola tenda. È stato faticoso, ma ho visto molti bei posti.",
+                    "questions": [
+                        {
+                            "q": "Come viaggia volentieri la persona?",
+                            "options": [
+                                "In macchina",
+                                "In bicicletta",
+                                "Con il treno"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Dove è andata la scorsa vacanza?",
+                            "options": [
+                                "Da Berlino ad Amburgo",
+                                "Da Monaco di Baviera al Lago di Costanza",
+                                "Da Vienna a Salisburgo"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa aveva con sé?",
+                            "options": [
+                                "Uno zaino e una tenda",
+                                "Solo una valigia",
+                                "Niente"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'da ... a ...'. Passato prossimo: 'sono andato', 'ho visto'; imperfetto: 'avevo'. 'è stato faticoso'. 'molti bei posti'."
+                }
+            ]
+        },
+        {
+            "id": "gesundheit_koerper",
+            "title": "Salute & corpo",
+            "level": "A1",
+            "texts": [
+                {
+                    "id": "reading_08_01",
+                    "text": "Ieri sono stato dal medico perché avevo mal di gola. Il medico mi ha visitato e mi ha misurato la temperatura. Ha detto che devo bere molto e restare a letto. Oggi mi sento già meglio.",
+                    "questions": [
+                        {
+                            "q": "Perché la persona è stata dal medico?",
+                            "options": [
+                                "Per mal di pancia",
+                                "Per mal di gola",
+                                "Per la febbre"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa deve fare la persona?",
+                            "options": [
+                                "Bere molto e restare a letto",
+                                "Fare sport",
+                                "Andare al lavoro"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Come si sente oggi?",
+                            "options": [
+                                "Peggio",
+                                "Già meglio",
+                                "Uguale"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'dal medico' – 'da' + articolo. Frase secondaria con 'perché'. Passato prossimo: 'ha visitato', 'ha misurato', 'ha detto'. 'mi sento' – riflessivo."
+                },
+                {
+                    "id": "reading_08_02",
+                    "text": "In farmacia si possono comprare medicine. Per il mal di testa a volte prendo delle pastiglie. Ma prima vado sempre dal medico. Mi dice che cosa posso prendere.",
+                    "questions": [
+                        {
+                            "q": "Dove si comprano le medicine?",
+                            "options": [
+                                "Al supermercato",
+                                "In farmacia",
+                                "In panetteria"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa prende la persona per il mal di testa?",
+                            "options": [
+                                "Tè",
+                                "A volte delle pastiglie",
+                                "Niente"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Da chi va prima?",
+                            "options": [
+                                "Dal medico",
+                                "In farmacia",
+                                "A scuola"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'si possono' + infinito (impersonale). 'per il mal di testa'. 'prendere delle pastiglie'. Domanda indiretta con 'che cosa'. 'potere'."
+                },
+                {
+                    "id": "reading_08_03",
+                    "text": "Faccio sport tre volte alla settimana. Vado a correre o a nuotare. Fa bene al mio corpo e alla mia testa. Dopo lo sport mi sento sempre meglio.",
+                    "questions": [
+                        {
+                            "q": "Quante volte fa sport la persona?",
+                            "options": [
+                                "Una volta alla settimana",
+                                "Tre volte alla settimana",
+                                "Ogni giorno"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Quale sport fa?",
+                            "options": [
+                                "Solo calcio",
+                                "Corsa o nuoto",
+                                "Solo yoga"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Come si sente dopo lo sport?",
+                            "options": [
+                                "Stanco",
+                                "Meglio",
+                                "Malato"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'fare sport'. 'fare bene a' + articolo. 'tre volte alla settimana'. 'dopo lo sport' – 'dopo' + articolo."
+                },
+                {
+                    "id": "reading_08_04",
+                    "text": "Mia madre ha mal di schiena da tre giorni. Ha preso un appuntamento dall'ortopedico. Il medico le ha mostrato degli esercizi. Adesso fa i suoi esercizi ogni mattina a casa.",
+                    "questions": [
+                        {
+                            "q": "Che cosa ha la madre?",
+                            "options": [
+                                "Mal di testa",
+                                "Mal di schiena",
+                                "Mal di gola"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Da quale medico ha un appuntamento?",
+                            "options": [
+                                "Dal dentista",
+                                "Dall'ortopedico",
+                                "Dal medico di base"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa fa ogni mattina?",
+                            "options": [
+                                "Dorme di più",
+                                "Fa gli esercizi",
+                                "Va a correre"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'da tre giorni'. 'prendere un appuntamento'. 'dall'ortopedico' – 'da' + articolo. Passato prossimo: 'le ha mostrato' – pronome indiretto. 'a casa'."
+                },
+                {
+                    "id": "reading_08_05",
+                    "text": "Se si ha la febbre, bisognerebbe restare a casa. Si beve molta acqua e si dorme molto. Con la febbre alta si va dal medico. Non si deve andare al lavoro, per non far ammalare gli altri.",
+                    "questions": [
+                        {
+                            "q": "Che cosa bisognerebbe fare con la febbre?",
+                            "options": [
+                                "Fare sport",
+                                "Restare a casa",
+                                "Andare al lavoro"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Quando si va dal medico?",
+                            "options": [
+                                "Con la febbre leggera",
+                                "Con la febbre alta",
+                                "Mai"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Perché non si deve andare al lavoro?",
+                            "options": [
+                                "Per non far ammalare gli altri",
+                                "Perché è vietato",
+                                "Perché si è stanchi"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "Frasi impersonali con 'si': 'si ha', 'si beve', 'si deve'. 'se' – frase secondaria. 'con la febbre alta'. 'per' + infinito (scopo)."
+                },
+                {
+                    "id": "reading_08_06",
+                    "text": "Ho uno stile di vita sano. Mangio molta frutta e verdura e poco zucchero. Dormo sette-otto ore per notte. Non bevo alcol e non fumo.",
+                    "questions": [
+                        {
+                            "q": "Che cosa mangia molto la persona?",
+                            "options": [
+                                "Zucchero",
+                                "Frutta e verdura",
+                                "Carne"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Quante ore dorme per notte?",
+                            "options": [
+                                "Quattro o cinque ore",
+                                "Sette-otto ore",
+                                "Dieci ore"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa non beve?",
+                            "options": [
+                                "Acqua",
+                                "Alcol",
+                                "Tè"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'non' + verbo: 'non bevo alcol'. 'molto / poco'. 'per notte'. 'fumare' – senza oggetto."
+                },
+                {
+                    "id": "reading_08_07",
+                    "text": "Mio fratello ieri si è rotto la gamba. È caduto giocando a calcio. Adesso ha un gesso e deve restare a casa. Per fortuna non è così grave.",
+                    "questions": [
+                        {
+                            "q": "Che cosa si è rotto il fratello?",
+                            "options": [
+                                "Il braccio",
+                                "La gamba",
+                                "La mano"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Com'è successo?",
+                            "options": [
+                                "Giocando a calcio",
+                                "Andando in bicicletta",
+                                "A casa"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Che cosa deve fare adesso?",
+                            "options": [
+                                "Deve restare a casa",
+                                "Deve lavorare",
+                                "Deve fare sport"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'rompersi la gamba' – riflessivo + oggetto. Passato prossimo: 'è caduto'. 'giocando a calcio' – gerundio. 'per fortuna'."
+                },
+                {
+                    "id": "reading_08_08",
+                    "text": "Faccio dieci minuti di yoga ogni sera. Mi aiuta a rilassarmi. I miei muscoli non sono più così tesi. Prima di dormire mi sento molto più tranquillo.",
+                    "questions": [
+                        {
+                            "q": "Quando fa yoga la persona?",
+                            "options": [
+                                "La mattina",
+                                "Ogni sera",
+                                "Solo nel fine settimana"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Quanto tempo fa yoga?",
+                            "options": [
+                                "Dieci minuti",
+                                "Trenta minuti",
+                                "Un'ora"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Come si sente prima di dormire?",
+                            "options": [
+                                "Più nervoso",
+                                "Più tranquillo",
+                                "Più stanco"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'aiutare a' + infinito: 'mi aiuta a rilassarmi'. 'non ... più così'. 'più tranquillo' – comparativo. 'sentirsi'. 'prima di dormire'."
+                },
+                {
+                    "id": "reading_08_09",
+                    "text": "Dal medico bisogna spesso aspettare molto. Per questo porto sempre con me un libro. In sala d'attesa ci sono molte persone. Dopo dieci minuti la dottoressa chiama il mio nome.",
+                    "questions": [
+                        {
+                            "q": "Che cosa bisogna fare spesso dal medico?",
+                            "options": [
+                                "Sport",
+                                "Aspettare molto",
+                                "Niente"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa porta con sé la persona?",
+                            "options": [
+                                "Un libro",
+                                "Un cellulare",
+                                "Un caffè"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Chi chiama il suo nome?",
+                            "options": [
+                                "Il medico",
+                                "La dottoressa",
+                                "La farmacista"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'dal medico'. 'per questo'. 'portare con sé'. 'in sala d'attesa'. 'dopo dieci minuti'. Femminile delle professioni: 'dottoressa'."
+                },
+                {
+                    "id": "reading_08_10",
+                    "text": "Cerco di avere meno stress. Faccio pause al lavoro e a mezzogiorno vado a fare una passeggiata. Nel fine settimana spengo spesso il cellulare. Mi fa molto bene.",
+                    "questions": [
+                        {
+                            "q": "Che cosa cerca di ridurre la persona?",
+                            "options": [
+                                "Lo sport",
+                                "Lo stress",
+                                "Il sonno"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa fa al lavoro?",
+                            "options": [
+                                "Fa pause",
+                                "Lavora di più",
+                                "Telefona"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Che cosa fa nel fine settimana con il cellulare?",
+                            "options": [
+                                "Ne compra uno nuovo",
+                                "Lo spegne spesso",
+                                "Lo perde"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'cercare di' + infinito. 'meno'. 'al lavoro'. 'spegnere' – verbo irregolare: spengo. 'mi fa bene' + pronome indiretto."
+                }
+            ]
+        },
+        {
+            "id": "feste_kultur",
+            "title": "Feste & cultura",
+            "level": "A1",
+            "texts": [
+                {
+                    "id": "reading_09_01",
+                    "text": "La settimana prossima Anna festeggia il compleanno. Compie 25 anni e vuole fare una festa. Invita i suoi amici e la sua famiglia. Tutti portano qualcosa da mangiare o da bere.",
+                    "questions": [
+                        {
+                            "q": "Quanti anni compie Anna?",
+                            "options": [
+                                "20",
+                                "25",
+                                "30"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa vuole fare?",
+                            "options": [
+                                "Un viaggio",
+                                "Fare una festa",
+                                "Lavorare"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa portano gli ospiti?",
+                            "options": [
+                                "Regali e cibo",
+                                "Solo bevande",
+                                "Niente"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'festeggiare il compleanno'. 'la settimana prossima'. 'fare una festa'. 'invitare', 'portare'. 'qualcosa da mangiare / da bere'."
+                },
+                {
+                    "id": "reading_09_02",
+                    "text": "Natale lo festeggiamo tradizionalmente con la famiglia. Il 24 dicembre decoriamo l'albero e mangiamo insieme. I bambini ricevono regali. Poi cantiamo canzoni e beviamo tè.",
+                    "questions": [
+                        {
+                            "q": "Quando festeggiano Natale?",
+                            "options": [
+                                "Il 23 dicembre",
+                                "Il 24 dicembre",
+                                "Il 25 dicembre"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa decorano?",
+                            "options": [
+                                "L'albero",
+                                "La porta",
+                                "La macchina"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Che cosa fanno dopo aver mangiato?",
+                            "options": [
+                                "Dormono",
+                                "Cantano canzoni e bevono tè",
+                                "Vanno a fare una passeggiata"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'il 24 dicembre' – data con 'il'. 'decorare l'albero' – oggetto diretto. 'ricevere' + oggetto. 'poi'. 'cantare canzoni'."
+                },
+                {
+                    "id": "reading_09_03",
+                    "text": "L'ultimo dell'anno molte persone festeggiano con gli amici. Mangiano bene e bevono spumante. A mezzanotte tutti guardano i fuochi d'artificio. Poi si augurano un felice anno nuovo.",
+                    "questions": [
+                        {
+                            "q": "Con chi festeggiano l'ultimo dell'anno molte persone?",
+                            "options": [
+                                "Con la famiglia",
+                                "Con gli amici",
+                                "Da soli"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa guardano a mezzanotte?",
+                            "options": [
+                                "Un film",
+                                "I fuochi d'artificio",
+                                "L'orologio"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa si augurano dopo?",
+                            "options": [
+                                "Un felice anno nuovo",
+                                "Una vacanza",
+                                "Soldi"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'con gli amici'. 'a mezzanotte'. 'guardare'. 'augurarsi qualcosa' – riflessivo + oggetto. 'un felice anno nuovo'."
+                },
+                {
+                    "id": "reading_09_04",
+                    "text": "Pasqua è in primavera. Molte famiglie dipingono le uova e le nascondono in giardino. I bambini cercano le uova e sono molto contenti. La sera tutti mangiano insieme.",
+                    "questions": [
+                        {
+                            "q": "Quando è Pasqua?",
+                            "options": [
+                                "In inverno",
+                                "In primavera",
+                                "In autunno"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa fanno le famiglie con le uova?",
+                            "options": [
+                                "Le mangiano subito",
+                                "Le dipingono e le nascondono",
+                                "Le buttano via"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa fanno i bambini?",
+                            "options": [
+                                "Cercano le uova",
+                                "Dormono",
+                                "Cucinano"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'in primavera' – 'in' senza articolo. 'dipingere', 'nascondere' + oggetto diretto. Pronome 'le' per 'le uova'. 'cercare' + oggetto."
+                },
+                {
+                    "id": "reading_09_05",
+                    "text": "A un matrimonio la sposa e lo sposo festeggiano il loro amore. Gli ospiti portano regali e augurano felicità alla coppia. Spesso ci sono musica e balli. La festa a volte dura fino a tarda notte.",
+                    "questions": [
+                        {
+                            "q": "Chi festeggia a un matrimonio?",
+                            "options": [
+                                "Solo la famiglia",
+                                "La sposa e lo sposo",
+                                "Solo gli amici"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa portano gli ospiti?",
+                            "options": [
+                                "Fiori",
+                                "Regali",
+                                "Niente"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Quanto dura a volte la festa?",
+                            "options": [
+                                "Un'ora",
+                                "Fino a tarda notte",
+                                "Una settimana"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'a un matrimonio' – 'a' + articolo. 'augurare felicità alla coppia' – oggetto + destinatario. 'ci sono'. 'fino a tarda notte'."
+                },
+                {
+                    "id": "reading_09_06",
+                    "text": "Il carnevale è una grande festa in molte città. Le persone indossano costumi colorati e maschere. Per le strade ci sono musica e balli. Tutti cantano e ridono insieme.",
+                    "questions": [
+                        {
+                            "q": "Che cos'è il carnevale?",
+                            "options": [
+                                "Un giorno di festa",
+                                "Una grande festa",
+                                "Un concerto"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa indossano le persone?",
+                            "options": [
+                                "Abiti eleganti",
+                                "Costumi e maschere",
+                                "Abbigliamento sportivo"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa c'è per le strade?",
+                            "options": [
+                                "Solo cibo",
+                                "Musica e balli",
+                                "Solo silenzio"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'indossare' + oggetto. 'per le strade' – 'per' + articolo plurale. 'ci sono'. 'tutti cantano e ridono'."
+                },
+                {
+                    "id": "reading_09_07",
+                    "text": "Quando si è invitati, in Germania si portano spesso fiori o vino. Si arriva puntuali o qualche minuto più tardi. All'inizio si dice 'buongiorno' e si dà la mano. Alla fine si ringrazia il padrone di casa.",
+                    "questions": [
+                        {
+                            "q": "Che cosa si porta quando si è invitati?",
+                            "options": [
+                                "Solo cibo",
+                                "Fiori o vino",
+                                "Niente"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Quando si arriva?",
+                            "options": [
+                                "Molto presto",
+                                "Puntuali o qualche minuto più tardi",
+                                "Molto tardi"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa si fa alla fine?",
+                            "options": [
+                                "Si va via senza salutare",
+                                "Si ringrazia il padrone di casa",
+                                "Si dorme lì"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'quando si è invitati'. 'portare'. 'puntuale'. 'all'inizio' / 'alla fine'. 'ringraziare qualcuno'."
+                },
+                {
+                    "id": "reading_09_08",
+                    "text": "Nel mio paese d'origine c'è una grande festa del raccolto. Si svolge in autunno. Le persone ringraziano per il raccolto e festeggiano nella piazza del mercato. Ci sono cibo tradizionale e musica.",
+                    "questions": [
+                        {
+                            "q": "Quando si svolge la festa del raccolto?",
+                            "options": [
+                                "In primavera",
+                                "In autunno",
+                                "In inverno"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Dove festeggiano le persone?",
+                            "options": [
+                                "In chiesa",
+                                "Nella piazza del mercato",
+                                "A casa"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa c'è alla festa?",
+                            "options": [
+                                "Solo musica",
+                                "Cibo tradizionale e musica",
+                                "Solo cibo"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'c'è / ci sono'. 'svolgersi' – riflessivo. 'in autunno'. 'nella piazza del mercato' – 'in' + articolo. 'ringraziare per'."
+                },
+                {
+                    "id": "reading_09_09",
+                    "text": "In Germania ci sono molti giorni festivi. A Natale e a Pasqua i negozi sono chiusi. Il 1° maggio è la Festa del Lavoro. In questi giorni la maggior parte delle persone non lavora.",
+                    "questions": [
+                        {
+                            "q": "Quando sono chiusi i negozi?",
+                            "options": [
+                                "A Natale e a Pasqua",
+                                "Ogni giorno",
+                                "In estate"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Che cosa è il 1° maggio?",
+                            "options": [
+                                "Natale",
+                                "La Festa del Lavoro",
+                                "San Silvestro"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa hanno la maggior parte delle persone nei giorni festivi?",
+                            "options": [
+                                "Il giorno libero",
+                                "Una vacanza all'estero",
+                                "Più lavoro"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'ci sono' + plurale. 'a Natale' – 'a' senza articolo. 'essere chiusi'. 'non lavorare' / 'avere libero'. 'la maggior parte delle persone'."
+                },
+                {
+                    "id": "reading_09_10",
+                    "text": "La mia amica si sposa il mese prossimo. Mi ha invitato al matrimonio. Devo ancora comprare un regalo. Penso di regalarle qualcosa per la nuova casa.",
+                    "questions": [
+                        {
+                            "q": "Che cosa fa l'amica il mese prossimo?",
+                            "options": [
+                                "Si trasferisce",
+                                "Si sposa",
+                                "Festeggia il compleanno"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "A che cosa ha invitato la persona?",
+                            "options": [
+                                "Al matrimonio",
+                                "Al compleanno",
+                                "Al trasloco"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Che cosa vuole regalare la persona?",
+                            "options": [
+                                "Qualcosa per la nuova casa",
+                                "Soldi",
+                                "Fiori"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'sposarsi' – riflessivo. 'il mese prossimo'. Passato prossimo: 'ha invitato'. 'regalare qualcosa a qualcuno': 'le regalo qualcosa'. 'penso di' + infinito."
+                }
+            ]
+        },
+        {
+            "id": "wetter_jahreszeiten",
+            "title": "Meteo & stagioni",
+            "level": "A1",
+            "texts": [
+                {
+                    "id": "reading_10_01",
+                    "text": "In primavera fa lentamente più caldo. Gli alberi mettono foglie verdi e molti fiori sbocciano. Le persone vanno di nuovo più spesso a fare passeggiate all'aperto. Ma piove anche spesso.",
+                    "questions": [
+                        {
+                            "q": "Come diventa il tempo in primavera?",
+                            "options": [
+                                "Più freddo",
+                                "Più caldo",
+                                "Uguale"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa succede agli alberi?",
+                            "options": [
+                                "Perdono le foglie",
+                                "Mettono foglie verdi",
+                                "Diventano grigi"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa fanno spesso le persone?",
+                            "options": [
+                                "Restano a casa",
+                                "Vanno a fare passeggiate",
+                                "Dormono"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'fa più caldo' – 'fare' + comparativo. 'foglie verdi' – aggettivo dopo il nome. 'sbocciare'. 'all'aperto'. 'più spesso'."
+                },
+                {
+                    "id": "reading_10_02",
+                    "text": "In estate fa spesso molto caldo. Le temperature a volte superano i 30 gradi. Molte persone vanno in piscina o al lago. La sera diventa un po' più fresco.",
+                    "questions": [
+                        {
+                            "q": "Com'è spesso in estate?",
+                            "options": [
+                                "Freddo",
+                                "Molto caldo",
+                                "Ventoso"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Dove vanno molte persone?",
+                            "options": [
+                                "Al cinema",
+                                "In piscina o al lago",
+                                "In montagna"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Com'è la sera?",
+                            "options": [
+                                "Più caldo",
+                                "Un po' più fresco",
+                                "Ugualmente caldo"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'fa caldo' – espressione impersonale. 'oltre i 30 gradi'. 'in piscina / al lago' – moto a luogo. 'un po' più fresco'. 'diventare' + aggettivo."
+                },
+                {
+                    "id": "reading_10_03",
+                    "text": "In autunno le foglie cadono dagli alberi. Fa più fresco e piove di più. Le giornate diventano più corte e le notti più lunghe. Molte persone adesso tornano a bere tè.",
+                    "questions": [
+                        {
+                            "q": "Che cosa succede in autunno alle foglie?",
+                            "options": [
+                                "Crescono",
+                                "Cadono dagli alberi",
+                                "Diventano verdi"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Come diventano le giornate?",
+                            "options": [
+                                "Più lunghe",
+                                "Più corte",
+                                "Uguali"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa bevono molte persone in autunno?",
+                            "options": [
+                                "Caffè",
+                                "Tè",
+                                "Succo"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'cadere dagli alberi'. 'piove di più'. 'più corte / più lunghe' – comparativi. 'diventare' + aggettivo. 'tornare a'."
+                },
+                {
+                    "id": "reading_10_04",
+                    "text": "In inverno fa spesso freddo e nevica. Le strade a volte sono ghiacciate, per questo bisogna guidare con prudenza. Molti bambini fanno un pupazzo di neve. La sera le famiglie stanno comodamente a casa.",
+                    "questions": [
+                        {
+                            "q": "Com'è spesso il tempo in inverno?",
+                            "options": [
+                                "Caldo e soleggiato",
+                                "Freddo e nevica",
+                                "Solo ventoso"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Perché bisogna guidare con prudenza?",
+                            "options": [
+                                "Perché le strade sono ghiacciate",
+                                "Perché è buio",
+                                "Perché piove"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Che cosa fanno molti bambini?",
+                            "options": [
+                                "Una casa",
+                                "Un pupazzo di neve",
+                                "Una macchina"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'nevica', 'piove'. 'essere ghiacciate'. 'per questo' – verbo nella posizione normale. 'guidare con prudenza'. 'a casa'."
+                },
+                {
+                    "id": "reading_10_05",
+                    "text": "Ieri il tempo era brutto. Ha piovuto tutto il giorno e c'era vento. Sono rimasto a casa e ho letto. Oggi torna a splendere il sole.",
+                    "questions": [
+                        {
+                            "q": "Com'era il tempo ieri?",
+                            "options": [
+                                "Soleggiato",
+                                "Brutto",
+                                "Caldo"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa ha fatto a casa la persona?",
+                            "options": [
+                                "Ha letto",
+                                "Ha guardato la televisione",
+                                "Ha cucinato"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Com'è il tempo oggi?",
+                            "options": [
+                                "Piove",
+                                "Splende il sole",
+                                "Nevica"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "Passato prossimo: 'ha piovuto', 'sono rimasto', 'ho letto'; imperfetto: 'era', 'c'era'. 'tutto il giorno'. 'splende il sole'."
+                },
+                {
+                    "id": "reading_10_06",
+                    "text": "Nel meteo si dice che tempo farà domani. Per domani prevedono sole e nuvole. Le temperature sono tra i 15 e i 20 gradi. Nel pomeriggio può piovere.",
+                    "questions": [
+                        {
+                            "q": "Che cosa si dice nel meteo?",
+                            "options": [
+                                "Com'era ieri",
+                                "Che tempo farà domani",
+                                "Solo l'ora"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Quali temperature prevedono per domani?",
+                            "options": [
+                                "5 e 10 gradi",
+                                "15 e 20 gradi",
+                                "25 e 30 gradi"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Quando può piovere?",
+                            "options": [
+                                "La mattina",
+                                "Nel pomeriggio",
+                                "Di notte"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'nel meteo'. 'che tempo farà' – domanda indiretta al futuro. 'tra ... e ...'. 'può piovere'."
+                },
+                {
+                    "id": "reading_10_07",
+                    "text": "Con la pioggia mi serve sempre un ombrello. Quando piove forte, a volte resto a casa. Con il bel tempo vado volentieri a fare passeggiate. La pioggia mi va bene, ma preferisco il sole.",
+                    "questions": [
+                        {
+                            "q": "Che cosa serve alla persona con la pioggia?",
+                            "options": [
+                                "Una giacca",
+                                "Un ombrello",
+                                "Un cappello"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa fa con il bel tempo?",
+                            "options": [
+                                "Resta a casa",
+                                "Va a fare passeggiate",
+                                "Dorme"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa preferisce?",
+                            "options": [
+                                "La pioggia",
+                                "Il sole",
+                                "La neve"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'con la pioggia' – 'con' + articolo. 'quando' – frase secondaria. 'andare volentieri a fare passeggiate'. 'preferisco'. 'mi va bene'."
+                },
+                {
+                    "id": "reading_10_08",
+                    "text": "Sulle Alpi in inverno nevica molto. Molte persone vanno lì a sciare. Ma ci sono anche pericoli: possono cadere valanghe. Per questo bisogna fare attenzione agli avvisi.",
+                    "questions": [
+                        {
+                            "q": "Dove nevica molto in inverno?",
+                            "options": [
+                                "Al mare",
+                                "Sulle Alpi",
+                                "In città"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa fanno lì molte persone?",
+                            "options": [
+                                "Nuotano",
+                                "Sciano",
+                                "Camminano nella neve"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "A che cosa bisogna fare attenzione?",
+                            "options": [
+                                "Agli avvisi",
+                                "Al cibo",
+                                "Ai vestiti"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'sulle Alpi' – 'su' + articolo plurale. 'andare a sciare'. 'ci sono' + plurale. 'fare attenzione a' + articolo. 'per questo'."
+                },
+                {
+                    "id": "reading_10_09",
+                    "text": "In autunno e in inverno indosso vestiti caldi. Mi servono una giacca, una sciarpa e i guanti. Con il freddo mi vesto pesante. In estate bastano una maglietta e un paio di pantaloncini.",
+                    "questions": [
+                        {
+                            "q": "Quando indossa vestiti caldi la persona?",
+                            "options": [
+                                "In estate",
+                                "In autunno e in inverno",
+                                "In primavera"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa le serve in inverno?",
+                            "options": [
+                                "Una maglietta",
+                                "Giacca, sciarpa e guanti",
+                                "Solo sandali"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa basta in estate?",
+                            "options": [
+                                "Un cappotto",
+                                "Una maglietta e pantaloncini",
+                                "Stivali"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'indossare' + oggetto. 'vestirsi' – riflessivo. 'vestiti caldi'. 'una sciarpa'. 'bastare'."
+                },
+                {
+                    "id": "reading_10_10",
+                    "text": "L'estate scorsa il tempo era fantastico. Avevamo sole e 28 gradi quasi ogni giorno. Ho passato molto tempo al lago. Quest'anno spero in un tempo altrettanto bello.",
+                    "questions": [
+                        {
+                            "q": "Com'era il tempo l'estate scorsa?",
+                            "options": [
+                                "Brutto",
+                                "Fantastico",
+                                "Freddo"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Quanti gradi avevano?",
+                            "options": [
+                                "18",
+                                "28",
+                                "38"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Che cosa spera la persona per quest'anno?",
+                            "options": [
+                                "La neve",
+                                "Un tempo altrettanto bello",
+                                "La pioggia"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'avevamo' – imperfetto di 'avere' + passato prossimo 'ho passato'. 'quasi ogni giorno' – espressione di tempo. 'sperare in' + oggetto. 'altrettanto bello'."
+                }
+            ]
+        }
+    ]
+}
