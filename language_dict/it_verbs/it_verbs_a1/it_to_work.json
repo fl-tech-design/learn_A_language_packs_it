@@ -1,6 +1,11 @@
 {
   "infinitive": "lavorare",
   "ipa": "lavoˈrare",
+  "tags": {
+    "topic": "work",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "regular",
   "collocations": [
     "lavorare in un ufficio",

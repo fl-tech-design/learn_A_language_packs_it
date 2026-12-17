@@ -1,6 +1,11 @@
 {
   "infinitive": "scrivere",
   "ipa": "ˈskrivere",
+  "tags": {
+    "topic": "work",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "irregular",
   "past": {
     "translations": [

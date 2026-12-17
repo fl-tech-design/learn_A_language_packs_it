@@ -2,6 +2,11 @@
     "grande": {
         "word": "grande",
         "ipa": "ˈɡrande",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "size_01",
         "group": "size",
         "examples": [
@@ -32,6 +37,11 @@
     "piccolo": {
         "word": "piccolo",
         "ipa": "ˈpikkolo",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "size_02",
         "group": "size",
         "examples": [
@@ -62,6 +72,11 @@
     "lungo": {
         "word": "lungo",
         "ipa": "ˈluŋɡo",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "size_03",
         "group": "size",
         "examples": [
@@ -89,6 +104,11 @@
     "corto": {
         "word": "corto",
         "ipa": "ˈkorto",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "size_04",
         "group": "size",
         "examples": [
@@ -116,6 +136,11 @@
     "alto": {
         "word": "alto",
         "ipa": "ˈalto",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "size_05",
         "group": "size",
         "examples": [
@@ -143,6 +168,11 @@
     "basso": {
         "word": "basso",
         "ipa": "ˈbasso",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "size_06",
         "group": "size",
         "examples": [
@@ -170,6 +200,11 @@
     "profondo": {
         "word": "profondo",
         "ipa": "proˈfondo",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "size_07",
         "group": "size",
         "examples": [
@@ -197,6 +232,11 @@
     "largo": {
         "word": "largo",
         "ipa": "ˈlarɡo",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "size_08",
         "group": "size",
         "examples": [
@@ -224,6 +264,11 @@
     "angusto": {
         "word": "angusto",
         "ipa": "anˈɡusto",
+        "tags": {
+            "topic": "description",
+            "freq": "low",
+            "sublevel": "a1_2"
+        },
         "id": "size_09",
         "group": "size",
         "examples": [
@@ -255,6 +300,11 @@
     "grosso": {
         "word": "grosso",
         "ipa": "ˈɡrosso",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "size_10",
         "group": "size",
         "examples": [
@@ -282,6 +332,11 @@
     "sottile": {
         "word": "sottile",
         "ipa": "sotˈtile",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "size_11",
         "group": "size",
         "examples": [
@@ -309,6 +364,11 @@
     "lontano": {
         "word": "lontano",
         "ipa": "lonˈtano",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "size_12",
         "group": "size",
         "examples": [
@@ -336,6 +396,11 @@
     "stretto": {
         "word": "stretto",
         "ipa": "ˈstretto",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "size_13",
         "group": "size",
         "examples": [
@@ -363,6 +428,11 @@
     "leggero": {
         "word": "leggero",
         "ipa": "ledˈdʒɛro",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "size_14",
         "group": "size",
         "examples": [
@@ -390,6 +460,11 @@
     "pesante": {
         "word": "pesante",
         "ipa": "peˈzante",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "size_15",
         "group": "size",
         "examples": [
@@ -417,6 +492,11 @@
     "buono": {
         "word": "buono",
         "ipa": "ˈbwɔno",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_01",
         "group": "quality",
         "examples": [
@@ -447,6 +527,11 @@
     "cattivo": {
         "word": "cattivo",
         "ipa": "katˈtivo",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_02",
         "group": "quality",
         "examples": [
@@ -477,6 +562,11 @@
     "economico": {
         "word": "economico",
         "ipa": "ekoˈnɔmiko",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "quality_03",
         "group": "quality",
         "examples": [
@@ -507,6 +597,11 @@
     "caro": {
         "word": "caro",
         "ipa": "ˈkaro",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_04",
         "group": "quality",
         "examples": [
@@ -534,6 +629,11 @@
     "facile": {
         "word": "facile",
         "ipa": "ˈfatʃile",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_05",
         "group": "quality",
         "examples": [
@@ -564,6 +664,11 @@
     "difficile": {
         "word": "difficile",
         "ipa": "difˈfitʃile",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "quality_06",
         "group": "quality",
         "examples": [
@@ -594,6 +699,11 @@
     "importante": {
         "word": "importante",
         "ipa": "imporˈtante",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_07",
         "group": "quality",
         "examples": [
@@ -621,6 +731,11 @@
     "giusto": {
         "word": "giusto",
         "ipa": "ˈdʒusto",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_08",
         "group": "quality",
         "examples": [
@@ -649,6 +764,11 @@
     "sbagliato": {
         "word": "sbagliato",
         "ipa": "zbaʎˈʎato",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_09",
         "group": "quality",
         "examples": [
@@ -674,6 +794,11 @@
     "bello": {
         "word": "bello",
         "ipa": "ˈbɛllo",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_10",
         "group": "quality",
         "examples": [
@@ -704,6 +829,11 @@
     "brutto": {
         "word": "brutto",
         "ipa": "ˈbrutto",
+        "tags": {
+            "topic": "description",
+            "freq": "low",
+            "sublevel": "a1_2"
+        },
         "id": "quality_11",
         "group": "quality",
         "examples": [
@@ -731,6 +861,11 @@
     "interessante": {
         "word": "interessante",
         "ipa": "interesˈsante",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "quality_12",
         "group": "quality",
         "examples": [
@@ -761,6 +896,11 @@
     "noioso": {
         "word": "noioso",
         "ipa": "noˈjozo",
+        "tags": {
+            "topic": "description",
+            "freq": "low",
+            "sublevel": "a1_2"
+        },
         "id": "quality_13",
         "group": "quality",
         "examples": [
@@ -788,6 +928,11 @@
     "comodo": {
         "word": "comodo",
         "ipa": "ˈkɔmodo",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "quality_14",
         "group": "quality",
         "examples": [
@@ -818,6 +963,11 @@
     "pratico": {
         "word": "pratico",
         "ipa": "ˈpratiko",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "quality_15",
         "group": "quality",
         "examples": [
@@ -848,6 +998,11 @@
     "vecchio": {
         "word": "vecchio",
         "ipa": "ˈvɛkkjo",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "state_01",
         "group": "state",
         "examples": [
@@ -875,6 +1030,11 @@
     "giovane": {
         "word": "giovane",
         "ipa": "ˈdʒovane",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "state_02",
         "group": "state",
         "examples": [
@@ -902,6 +1062,11 @@
     "nuovo": {
         "word": "nuovo",
         "ipa": "ˈnwɔvo",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "state_03",
         "group": "state",
         "examples": [
@@ -929,6 +1094,11 @@
     "finito": {
         "word": "finito",
         "ipa": "fiˈnito",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "state_04",
         "group": "state",
         "examples": [
@@ -954,6 +1124,11 @@
     "rotto": {
         "word": "rotto",
         "ipa": "ˈrotto",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "state_05",
         "group": "state",
         "examples": [
@@ -982,6 +1157,11 @@
     "aperto": {
         "word": "aperto",
         "ipa": "aˈpɛrto",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "state_06",
         "group": "state",
         "examples": [
@@ -1007,6 +1187,11 @@
     "chiuso": {
         "word": "chiuso",
         "ipa": "ˈkjuzo",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "state_07",
         "group": "state",
         "examples": [
@@ -1032,6 +1217,11 @@
     "libero": {
         "word": "libero",
         "ipa": "ˈlibero",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "state_08",
         "group": "state",
         "examples": [
@@ -1059,6 +1249,11 @@
     "occupato": {
         "word": "occupato",
         "ipa": "okkuˈpato",
+        "tags": {
+            "topic": "description",
+            "freq": "low",
+            "sublevel": "a1_2"
+        },
         "id": "state_09",
         "group": "state",
         "examples": [
@@ -1084,6 +1279,11 @@
     "pieno": {
         "word": "pieno",
         "ipa": "ˈpjɛno",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "state_10",
         "group": "state",
         "examples": [
@@ -1111,6 +1311,11 @@
     "vuoto": {
         "word": "vuoto",
         "ipa": "ˈvwɔto",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "state_11",
         "group": "state",
         "examples": [
@@ -1138,6 +1343,11 @@
     "pulito": {
         "word": "pulito",
         "ipa": "puˈlito",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "state_12",
         "group": "state",
         "examples": [
@@ -1165,6 +1375,11 @@
     "sporco": {
         "word": "sporco",
         "ipa": "ˈsporko",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "state_13",
         "group": "state",
         "examples": [
@@ -1192,6 +1407,11 @@
     "sposato": {
         "word": "sposato",
         "ipa": "spoˈzato",
+        "tags": {
+            "topic": "people",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "state_14",
         "group": "state",
         "examples": [
@@ -1217,6 +1437,11 @@
     "single": {
         "word": "single",
         "ipa": "ˈsinɡol",
+        "tags": {
+            "topic": "people",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "state_15",
         "group": "state",
         "examples": [
@@ -1243,6 +1468,11 @@
     "caldo": {
         "word": "caldo",
         "ipa": "ˈkaldo",
+        "tags": {
+            "topic": "weather",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "senses_01",
         "group": "senses",
         "examples": [
@@ -1270,6 +1500,11 @@
     "freddo": {
         "word": "freddo",
         "ipa": "ˈfreddo",
+        "tags": {
+            "topic": "weather",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "senses_02",
         "group": "senses",
         "examples": [
@@ -1297,6 +1532,11 @@
     "bollente": {
         "word": "bollente",
         "ipa": "bolˈlɛnte",
+        "tags": {
+            "topic": "weather",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "senses_03",
         "group": "senses",
         "examples": [
@@ -1325,6 +1565,11 @@
     "fresco": {
         "word": "fresco",
         "ipa": "ˈfresko",
+        "tags": {
+            "topic": "weather",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "senses_04",
         "group": "senses",
         "examples": [
@@ -1352,6 +1597,11 @@
     "bagnato": {
         "word": "bagnato",
         "ipa": "baɲˈɲato",
+        "tags": {
+            "topic": "weather",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "senses_05",
         "group": "senses",
         "examples": [
@@ -1379,6 +1629,11 @@
     "asciutto": {
         "word": "asciutto",
         "ipa": "aʃˈʃutto",
+        "tags": {
+            "topic": "weather",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "senses_06",
         "group": "senses",
         "examples": [
@@ -1406,6 +1661,11 @@
     "luminoso": {
         "word": "luminoso",
         "ipa": "lumiˈnoso",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "senses_07",
         "group": "senses",
         "examples": [
@@ -1433,6 +1693,11 @@
     "scuro": {
         "word": "scuro",
         "ipa": "ˈskuro",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "senses_08",
         "group": "senses",
         "examples": [
@@ -1460,6 +1725,11 @@
     "rumoroso": {
         "word": "rumoroso",
         "ipa": "rumoˈroso",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "senses_09",
         "group": "senses",
         "examples": [
@@ -1487,6 +1757,11 @@
     "silenzioso": {
         "word": "silenzioso",
         "ipa": "silenˈtsjozo",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "senses_10",
         "group": "senses",
         "examples": [
@@ -1514,6 +1789,11 @@
     "sano": {
         "word": "sano",
         "ipa": "ˈsano",
+        "tags": {
+            "topic": "health",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "senses_11",
         "group": "senses",
         "examples": [
@@ -1541,6 +1821,11 @@
     "malato": {
         "word": "malato",
         "ipa": "maˈlato",
+        "tags": {
+            "topic": "health",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "senses_12",
         "group": "senses",
         "examples": [
@@ -1568,6 +1853,11 @@
     "affamato": {
         "word": "affamato",
         "ipa": "affaˈmato",
+        "tags": {
+            "topic": "food",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "senses_13",
         "group": "senses",
         "examples": [
@@ -1596,6 +1886,11 @@
     "assetato": {
         "word": "assetato",
         "ipa": "asseˈtato",
+        "tags": {
+            "topic": "food",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "senses_14",
         "group": "senses",
         "examples": [
@@ -1623,6 +1918,11 @@
     "stanco": {
         "word": "stanco",
         "ipa": "ˈstanko",
+        "tags": {
+            "topic": "health",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "senses_15",
         "group": "senses",
         "examples": [
@@ -1650,6 +1950,11 @@
     "tardivo": {
         "word": "tardivo",
         "ipa": "tarˈdivo",
+        "tags": {
+            "topic": "time",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_01",
         "group": "feelings",
         "examples": [
@@ -1678,6 +1983,11 @@
     "precoce": {
         "word": "precoce",
         "ipa": "preˈkɔtʃe",
+        "tags": {
+            "topic": "time",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_02",
         "group": "feelings",
         "examples": [
@@ -1706,6 +2016,11 @@
     "veloce": {
         "word": "veloce",
         "ipa": "veˈlotʃe",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_03",
         "group": "feelings",
         "examples": [
@@ -1733,6 +2048,11 @@
     "lento": {
         "word": "lento",
         "ipa": "ˈlɛnto",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_04",
         "group": "feelings",
         "examples": [
@@ -1760,6 +2080,11 @@
     "gentile": {
         "word": "gentile",
         "ipa": "dʒenˈtile",
+        "tags": {
+            "topic": "people",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_05",
         "group": "feelings",
         "examples": [
@@ -1790,6 +2115,11 @@
     "simpatico": {
         "word": "simpatico",
         "ipa": "simˈpatiko",
+        "tags": {
+            "topic": "people",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_06",
         "group": "feelings",
         "examples": [
@@ -1820,6 +2150,11 @@
     "divertente": {
         "word": "divertente",
         "ipa": "divertˈɛnte",
+        "tags": {
+            "topic": "feelings",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_07",
         "group": "feelings",
         "examples": [
@@ -1850,6 +2185,11 @@
     "triste": {
         "word": "triste",
         "ipa": "ˈtriste",
+        "tags": {
+            "topic": "feelings",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_08",
         "group": "feelings",
         "examples": [
@@ -1877,6 +2217,11 @@
     "felice": {
         "word": "felice",
         "ipa": "feˈlitʃe",
+        "tags": {
+            "topic": "feelings",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_09",
         "group": "feelings",
         "examples": [
@@ -1907,6 +2252,11 @@
     "arrabbiato": {
         "word": "arrabbiato",
         "ipa": "arrabˈbjato",
+        "tags": {
+            "topic": "feelings",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "feelings_10",
         "group": "feelings",
         "examples": [
@@ -1934,6 +2284,11 @@
     "calmo": {
         "word": "calmo",
         "ipa": "ˈkalmo",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "feelings_11",
         "group": "feelings",
         "examples": [
@@ -1961,6 +2316,11 @@
     "delizioso": {
         "word": "delizioso",
         "ipa": "deliˈtsjozo",
+        "tags": {
+            "topic": "food",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_12",
         "group": "feelings",
         "examples": [
@@ -1990,6 +2350,11 @@
     "dolce": {
         "word": "dolce",
         "ipa": "ˈdoltʃe",
+        "tags": {
+            "topic": "food",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_13",
         "group": "feelings",
         "examples": [
@@ -2017,6 +2382,11 @@
     "salato": {
         "word": "salato",
         "ipa": "saˈlato",
+        "tags": {
+            "topic": "food",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "feelings_14",
         "group": "feelings",
         "examples": [
@@ -2043,6 +2413,11 @@
     "acido": {
         "word": "acido",
         "ipa": "ˈatʃido",
+        "tags": {
+            "topic": "food",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "feelings_15",
         "group": "feelings",
         "examples": [

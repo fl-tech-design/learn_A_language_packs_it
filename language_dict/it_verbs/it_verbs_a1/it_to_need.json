@@ -1,6 +1,11 @@
 {
   "infinitive": "avere bisogno",
   "ipa": "aˈvere biˈzoɲɲo",
+  "tags": {
+    "topic": "grammar",
+    "freq": "medium",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "irregular",
   "past": {
     "translations": [

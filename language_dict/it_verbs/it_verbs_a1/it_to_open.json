@@ -1,6 +1,11 @@
 {
   "infinitive": "aprire",
   "ipa": "aˈprire",
+  "tags": {
+    "topic": "home",
+    "freq": "medium",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "irregular",
   "collocations": [
     "aprire la porta",

@@ -1,6 +1,11 @@
 {
   "infinitive": "venire",
   "ipa": "veˈnire",
+  "tags": {
+    "topic": "transport",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "irregular",
   "collocations": [
     "venire a casa",

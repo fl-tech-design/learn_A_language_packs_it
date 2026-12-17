@@ -1,6 +1,11 @@
 {
   "infinitive": "vedere",
   "ipa": "veˈdere",
+  "tags": {
+    "topic": "description",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "irregular",
   "past": {
     "translations": [

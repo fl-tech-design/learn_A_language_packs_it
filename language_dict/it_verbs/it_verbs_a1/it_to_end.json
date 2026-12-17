@@ -1,6 +1,11 @@
 {
   "infinitive": "finire",
   "ipa": "fiˈnire",
+  "tags": {
+    "topic": "time",
+    "freq": "medium",
+    "sublevel": "a1_2"
+  },
   "conjugation_type": "regular",
   "collocations": [
     "finire bene",

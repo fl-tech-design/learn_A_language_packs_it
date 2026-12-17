@@ -1,6 +1,11 @@
 {
   "infinitive": "chiudere",
   "ipa": "ˈkjudere",
+  "tags": {
+    "topic": "home",
+    "freq": "medium",
+    "sublevel": "a1_2"
+  },
   "conjugation_type": "irregular",
   "collocations": [
     "chiudere la porta",

@@ -11,6 +11,11 @@
       "plural": "gli uomini",
       "plural_type": "irregular",
       "ipa": "ˈwɔmo",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "L'uomo è alto.",
         "Conosco l'uomo."
@@ -42,6 +47,11 @@
       "plural": "le donne",
       "plural_type": "regular",
       "ipa": "ˈdɔnna",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La donna è insegnante.",
         "La donna abita qui."
@@ -73,6 +83,11 @@
       "plural": "i bambini",
       "plural_type": "regular",
       "ipa": "bamˈbino",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Il bambino gioca in giardino.",
         "Vedo un bambino."
@@ -104,6 +119,11 @@
       "plural": "le famiglie",
       "plural_type": "regular",
       "ipa": "faˈmiʎʎa",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La mia famiglia è grande.",
         "La famiglia abita a Berlino."
@@ -135,6 +155,11 @@
       "plural": "gli amici",
       "plural_type": "regular",
       "ipa": "aˈmiko",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Questo è il mio amico.",
         "Il mio amico viene dalla Spagna."
@@ -166,6 +191,11 @@
       "plural": "le amiche",
       "plural_type": "regular",
       "ipa": "aˈmika",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La mia amica si chiama Anna.",
         "Incontro la mia amica."
@@ -197,6 +227,11 @@
       "plural": "i padri",
       "plural_type": "regular",
       "ipa": "ˈpadre",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Mio padre lavora molto.",
         "Il padre cucina oggi."
@@ -228,6 +263,11 @@
       "plural": "le madri",
       "plural_type": "regular",
       "ipa": "ˈmadre",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Mia madre è medico.",
         "La madre legge un libro."
@@ -259,6 +299,11 @@
       "plural": "i fratelli",
       "plural_type": "regular",
       "ipa": "fraˈtɛllo",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Mio fratello ha dieci anni.",
         "Ho un fratello."
@@ -290,6 +335,11 @@
       "plural": "le sorelle",
       "plural_type": "regular",
       "ipa": "soˈrɛlla",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Mia sorella abita ad Amburgo.",
         "Voglio bene a mia sorella."
@@ -321,6 +371,11 @@
       "plural": "i figli",
       "plural_type": "regular",
       "ipa": "ˈfiʎʎo",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Il figlio gioca a calcio.",
         "Questo è mio figlio."
@@ -352,6 +407,11 @@
       "plural": "le figlie",
       "plural_type": "regular",
       "ipa": "ˈfiʎʎa",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Mia figlia va a scuola.",
         "Lei ha una figlia."
@@ -383,6 +443,11 @@
       "plural": "i ragazzi",
       "plural_type": "regular",
       "ipa": "raˈɡattso",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Il ragazzo è molto simpatico.",
         "Al ragazzo piace giocare."
@@ -414,6 +479,11 @@
       "plural": "le ragazze",
       "plural_type": "regular",
       "ipa": "raˈɡattsa",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La ragazza canta bene.",
         "Conosco la ragazza."
@@ -445,6 +515,11 @@
       "plural": "i vicini",
       "plural_type": "regular",
       "ipa": "viˈtʃino",
+      "tags": {
+        "topic": "people",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Il mio vicino è gentile.",
         "Il vicino mi aiuta."
@@ -476,6 +551,11 @@
       "plural": "gli appartamenti",
       "plural_type": "regular",
       "ipa": "appartaˈmento",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "L'appartamento è piccolo.",
         "Cerco un appartamento."
@@ -511,6 +591,11 @@
       "plural": "le case",
       "plural_type": "regular",
       "ipa": "ˈkaza",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La casa è vecchia.",
         "Abbiamo una casa."
@@ -542,6 +627,11 @@
       "plural": "le camere",
       "plural_type": "regular",
       "ipa": "ˈkamera",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La mia camera è grande.",
         "La camera ha una finestra."
@@ -577,6 +667,11 @@
       "plural": "le cucine",
       "plural_type": "regular",
       "ipa": "kuˈtʃina",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La cucina è moderna.",
         "Cucino in cucina."
@@ -608,6 +703,11 @@
       "plural": "i bagni",
       "plural_type": "regular",
       "ipa": "ˈbaɲɲo",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Il bagno è pulito.",
         "Pulisco il bagno."
@@ -639,6 +739,11 @@
       "plural": "le camere da letto",
       "plural_type": "regular",
       "ipa": "ˈkamera da ˈlɛtto",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "La camera da letto è al piano di sopra.",
         "Dormo nella camera da letto."
@@ -670,6 +775,11 @@
       "plural": "i soggiorni",
       "plural_type": "regular",
       "ipa": "sodˈdʒorno",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "In soggiorno c'è un divano.",
         "Ci sediamo in soggiorno."
@@ -701,6 +811,11 @@
       "plural": "i tavoli",
       "plural_type": "regular",
       "ipa": "ˈtavolo",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Il tavolo è grande.",
         "Il libro è sul tavolo."
@@ -732,6 +847,11 @@
       "plural": "le sedie",
       "plural_type": "regular",
       "ipa": "ˈsɛdja",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La sedia è comoda.",
         "Mi siedo sulla sedia."
@@ -763,6 +883,11 @@
       "plural": "i letti",
       "plural_type": "regular",
       "ipa": "ˈlɛtto",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Il letto è morbido.",
         "Vado a letto."
@@ -794,6 +919,11 @@
       "plural": "gli armadi",
       "plural_type": "regular",
       "ipa": "arˈmadjo",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "L'armadio è nuovo.",
         "I vestiti sono nell'armadio."
@@ -825,6 +955,11 @@
       "plural": "i divani",
       "plural_type": "regular",
       "ipa": "diˈvano",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Il divano è grigio.",
         "Ci sediamo sul divano."
@@ -856,6 +991,11 @@
       "plural": "le lampade",
       "plural_type": "regular",
       "ipa": "ˈlampada",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "La lampada è rotta.",
         "La lampada è sul tavolo."
@@ -887,6 +1027,11 @@
       "plural": "le porte",
       "plural_type": "regular",
       "ipa": "ˈpɔrta",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La porta è aperta.",
         "Per favore, chiudi la porta."
@@ -918,6 +1063,11 @@
       "plural": "le finestre",
       "plural_type": "regular",
       "ipa": "fiˈnɛstra",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La finestra è grande.",
         "Per favore, apri la finestra."
@@ -949,6 +1099,11 @@
       "plural": "i balconi",
       "plural_type": "regular",
       "ipa": "balˈkone",
+      "tags": {
+        "topic": "home",
+        "freq": "low",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Abbiamo un balcone.",
         "Mi piace sedermi sul balcone."
@@ -980,6 +1135,11 @@
       "plural": "i giardini",
       "plural_type": "regular",
       "ipa": "dʒarˈdino",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Il giardino è bello.",
         "I bambini giocano in giardino."
@@ -1011,6 +1171,11 @@
       "plural": "gli affitti",
       "plural_type": "regular",
       "ipa": "afˈfitto",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "L'affitto è caro.",
         "Pago l'affitto alla fine del mese."
@@ -1042,6 +1207,11 @@
       "plural": "i pani",
       "plural_type": "regular",
       "ipa": "ˈpane",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Il pane è fresco.",
         "Compro il pane al panificio."
@@ -1073,6 +1243,11 @@
       "plural": "i formaggi",
       "plural_type": "regular",
       "ipa": "forˈmaddʒo",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Il formaggio è buono.",
         "Mangio pane con formaggio."
@@ -1104,6 +1279,11 @@
       "plural": "le mele",
       "plural_type": "regular",
       "ipa": "ˈmɛla",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La mela è rossa.",
         "Mangio una mela ogni giorno."
@@ -1135,6 +1315,11 @@
       "plural": "le banane",
       "plural_type": "regular",
       "ipa": "baˈnana",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La banana è gialla.",
         "Compro tre banane."
@@ -1166,6 +1351,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈakkwa",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "L'acqua è fredda.",
@@ -1194,6 +1384,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "kafˈfɛ",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "Il caffè è caldo.",
@@ -1226,6 +1421,11 @@
       "plural": "i tè",
       "plural_type": "irregular",
       "ipa": "tɛ",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Il tè è buono.",
         "Mi piace bere il tè."
@@ -1257,6 +1457,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈlatte",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually no plural",
       "examples": [
         "Il latte è fresco.",
@@ -1285,6 +1490,11 @@
       "plural": "le uova",
       "plural_type": "irregular",
       "ipa": "ˈwɔvo",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "L'uovo è sodo.",
         "Mangio due uova a colazione."
@@ -1316,6 +1526,11 @@
       "plural": "i pesci",
       "plural_type": "regular",
       "ipa": "ˈpeʃʃe",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Il pesce è delizioso.",
         "Mi piace mangiare il pesce."
@@ -1347,6 +1562,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈkarne",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "La carne è cara.",
@@ -1375,6 +1595,11 @@
       "plural": "le insalate",
       "plural_type": "regular",
       "ipa": "insaˈlata",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "L'insalata è fresca.",
         "Prendo l'insalata."
@@ -1406,6 +1631,11 @@
       "plural": "le zuppe",
       "plural_type": "regular",
       "ipa": "ˈtsuppa",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "La zuppa è calda.",
         "La zuppa è buona."
@@ -1437,6 +1667,11 @@
       "plural": "le torte",
       "plural_type": "regular",
       "ipa": "ˈtorta",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La torta è dolce.",
         "Preparo una torta."
@@ -1468,6 +1703,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "dʒeˈlato",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "Il gelato è freddo.",
@@ -1496,6 +1736,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈfrutta",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "usually singular",
       "examples": [
         "La frutta è fresca.",
@@ -1524,6 +1769,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "verˈdura",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "usually singular",
       "examples": [
         "La verdura è sana.",
@@ -1552,6 +1802,11 @@
       "plural": "i succhi",
       "plural_type": "regular",
       "ipa": "ˈsukko",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Il succo è dolce.",
         "Bevo un succo."
@@ -1583,6 +1838,11 @@
       "plural": "i lavori",
       "plural_type": "regular",
       "ipa": "laˈvoro",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Il lavoro mi piace.",
         "Vado al lavoro."
@@ -1618,6 +1878,11 @@
       "plural": "le professioni",
       "plural_type": "regular",
       "ipa": "profesˈsjone",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Qual è la tua professione?",
         "La mia professione è insegnante."
@@ -1649,6 +1914,11 @@
       "plural": "gli uffici",
       "plural_type": "regular",
       "ipa": "ufˈfitʃo",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "L'ufficio è al terzo piano.",
         "Lavoro in ufficio."
@@ -1680,6 +1950,11 @@
       "plural": "gli appuntamenti",
       "plural_type": "regular",
       "ipa": "appuntaˈmento",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Ho un appuntamento alle 10.",
         "L'appuntamento è importante."
@@ -1715,6 +1990,11 @@
       "plural": "le pause",
       "plural_type": "regular",
       "ipa": "ˈpauza",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Facciamo una pausa.",
         "La pausa è alle 12."
@@ -1750,6 +2030,11 @@
       "plural": "i computer",
       "plural_type": "irregular",
       "ipa": "komˈpjuter",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Il computer è nuovo.",
         "Lavoro al computer."
@@ -1781,6 +2066,11 @@
       "plural": "i telefoni",
       "plural_type": "regular",
       "ipa": "teˈlɛfono",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Il telefono squilla.",
         "Il mio telefono è rotto."
@@ -1812,6 +2102,11 @@
       "plural": "le e-mail",
       "plural_type": "irregular",
       "ipa": "ˈimeil",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Scrivo un'e-mail.",
         "Ho ricevuto un'e-mail."
@@ -1847,6 +2142,11 @@
       "plural": "i giorni",
       "plural_type": "regular",
       "ipa": "ˈdʒorno",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Il giorno è bello.",
         "Ho una buona giornata."
@@ -1878,6 +2178,11 @@
       "plural": "le settimane",
       "plural_type": "regular",
       "ipa": "settiˈmana",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La settimana è lunga.",
         "Lavoro cinque giorni a settimana."
@@ -1909,6 +2214,11 @@
       "plural": "i mesi",
       "plural_type": "regular",
       "ipa": "ˈmeze",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Il mese è quasi finito.",
         "Pago l'affitto ogni mese."
@@ -1940,6 +2250,11 @@
       "plural": "gli anni",
       "plural_type": "regular",
       "ipa": "ˈanno",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "L'anno ha dodici mesi.",
         "Studio il tedesco da un anno."
@@ -1971,6 +2286,11 @@
       "plural": "gli orologi",
       "plural_type": "regular",
       "ipa": "oroˈlɔdʒo",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "L'orologio è rotto.",
         "Che ore sono?"
@@ -2002,6 +2322,11 @@
       "plural": "le mattine",
       "plural_type": "regular",
       "ipa": "matˈtina",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La mattina è tranquilla.",
         "La mattina bevo il caffè."
@@ -2033,6 +2358,11 @@
       "plural": "le sere",
       "plural_type": "regular",
       "ipa": "ˈsera",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La sera è bella.",
         "La sera guardo la TV."
@@ -2064,6 +2394,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "spɔrt",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "Lo sport fa bene.",
@@ -2096,6 +2431,11 @@
       "plural": "i cinema",
       "plural_type": "irregular",
       "ipa": "ˈtʃinema",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Il cinema è nuovo.",
         "Andiamo al cinema."
@@ -2131,6 +2471,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈmuzika",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "La musica è alta.",
@@ -2163,6 +2508,11 @@
       "plural": "i parchi",
       "plural_type": "regular",
       "ipa": "ˈparko",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Il parco è grande.",
         "Andiamo al parco."
@@ -2194,6 +2544,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈtɛmpo",
+      "tags": {
+        "topic": "weather",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "Il tempo è bello.",
@@ -2222,6 +2577,11 @@
       "plural": "i libri",
       "plural_type": "regular",
       "ipa": "ˈlibro",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Il libro è interessante.",
         "Leggo un libro."
@@ -2253,6 +2613,11 @@
       "plural": "i film",
       "plural_type": "irregular",
       "ipa": "film",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Il film è bello.",
         "Guardo un film."
@@ -2284,6 +2649,11 @@
       "plural": "i giochi",
       "plural_type": "regular",
       "ipa": "ˈdʒɔko",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Il gioco è divertente.",
         "Facciamo un gioco."
@@ -2315,6 +2685,11 @@
       "plural": "le palle",
       "plural_type": "regular",
       "ipa": "ˈpalla",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La palla è rotonda.",
         "I bambini giocano con la palla."
@@ -2346,6 +2721,11 @@
       "plural": "le biciclette",
       "plural_type": "regular",
       "ipa": "bitʃiˈkletta",
+      "tags": {
+        "topic": "transport",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La bicicletta è nuova.",
         "Vado in bicicletta."
@@ -2377,6 +2757,11 @@
       "plural": "i laghi",
       "plural_type": "regular",
       "ipa": "ˈlaɡo",
+      "tags": {
+        "topic": "nature",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Il lago è profondo.",
         "Nuotiamo nel lago."
@@ -2408,6 +2793,11 @@
       "plural": "le montagne",
       "plural_type": "regular",
       "ipa": "monˈtaɲɲa",
+      "tags": {
+        "topic": "nature",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La montagna è alta.",
         "Facciamo escursioni in montagna."
@@ -2439,6 +2829,11 @@
       "plural": "le città",
       "plural_type": "irregular",
       "ipa": "tʃitˈta",
+      "tags": {
+        "topic": "nature",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La città è grande.",
         "Abito in una piccola città."
@@ -2470,6 +2865,11 @@
       "plural": "i paesi",
       "plural_type": "regular",
       "ipa": "paˈeze",
+      "tags": {
+        "topic": "nature",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Il paese è bello.",
         "Vengo da un paese caldo."
@@ -2501,6 +2901,11 @@
       "plural": "le strade",
       "plural_type": "regular",
       "ipa": "ˈstrada",
+      "tags": {
+        "topic": "transport",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La strada è lunga.",
         "Abito in questa strada."
