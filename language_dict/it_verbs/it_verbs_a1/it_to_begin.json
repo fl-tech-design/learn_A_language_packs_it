@@ -2,6 +2,16 @@
   "infinitive": "cominciare",
   "ipa": "komintʃiˈare",
   "conjugation_type": "regular",
+  "collocations": [
+    "cominciare il lavoro",
+    "cominciare una conversazione"
+  ],
+  "synonyms": [
+    "iniziare"
+  ],
+  "antonyms": [
+    "finire"
+  ],
   "past": {
     "translations": [
       "io ho cominciato",

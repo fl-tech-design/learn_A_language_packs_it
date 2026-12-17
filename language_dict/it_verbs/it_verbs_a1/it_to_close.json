@@ -2,6 +2,17 @@
   "infinitive": "chiudere",
   "ipa": "ˈkjudere",
   "conjugation_type": "irregular",
+  "collocations": [
+    "chiudere la porta",
+    "chiudere la finestra"
+  ],
+  "word_family": [
+    "chiuso",
+    "la chiusura"
+  ],
+  "antonyms": [
+    "aprire"
+  ],
   "past": {
     "translations": [
       "io ho chiuso",

@@ -2,6 +2,20 @@
   "infinitive": "finire",
   "ipa": "fiˈnire",
   "conjugation_type": "regular",
+  "collocations": [
+    "finire bene",
+    "finire male"
+  ],
+  "word_family": [
+    "la fine",
+    "il finale"
+  ],
+  "synonyms": [
+    "terminare"
+  ],
+  "antonyms": [
+    "cominciare"
+  ],
   "past": {
     "translations": [
       "io ho finito",

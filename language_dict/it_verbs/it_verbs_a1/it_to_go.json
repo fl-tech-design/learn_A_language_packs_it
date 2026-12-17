@@ -2,6 +2,16 @@
   "infinitive": "andare",
   "ipa": "anˈdare",
   "conjugation_type": "irregular",
+  "collocations": [
+    "andare a casa",
+    "andare a fare la spesa"
+  ],
+  "synonyms": [
+    "partire"
+  ],
+  "antonyms": [
+    "venire"
+  ],
   "past": {
     "translations": [
       "io sono andato",

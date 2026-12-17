@@ -2,6 +2,17 @@
   "infinitive": "parlare",
   "ipa": "parˈlare",
   "conjugation_type": "regular",
+  "collocations": [
+    "parlare italiano",
+    "parlare al telefono"
+  ],
+  "word_family": [
+    "la parola",
+    "il parlante"
+  ],
+  "synonyms": [
+    "chiacchierare"
+  ],
   "past": {
     "translations": [
       "io ho parlato",

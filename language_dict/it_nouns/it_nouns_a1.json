@@ -480,6 +480,10 @@
         "L'appartamento è piccolo.",
         "Cerco un appartamento."
       ],
+      "collocations": [
+        "affittare un appartamento",
+        "abitare in un appartamento"
+      ],
       "audio": {
         "male": "audio/it/nouns/it_noun_l_appartamento_m.mp3",
         "female": "audio/it/nouns/it_noun_l_appartamento_f.mp3"
@@ -541,6 +545,10 @@
       "examples": [
         "La mia camera è grande.",
         "La camera ha una finestra."
+      ],
+      "collocations": [
+        "prenotare una camera",
+        "mettere in ordine la camera"
       ],
       "audio": {
         "male": "audio/it/nouns/it_noun_la_camera_m.mp3",
@@ -1191,6 +1199,10 @@
         "Il caffè è caldo.",
         "Vorrei un caffè, per favore."
       ],
+      "collocations": [
+        "bere il caffè",
+        "fare il caffè"
+      ],
       "audio": {
         "male": "audio/it/nouns/it_noun_il_caffe_m.mp3",
         "female": "audio/it/nouns/it_noun_il_caffe_f.mp3"
@@ -1575,6 +1587,10 @@
         "Il lavoro mi piace.",
         "Vado al lavoro."
       ],
+      "collocations": [
+        "andare al lavoro",
+        "cercare lavoro"
+      ],
       "audio": {
         "male": "audio/it/nouns/it_noun_il_lavoro_m.mp3",
         "female": "audio/it/nouns/it_noun_il_lavoro_f.mp3"
@@ -1668,6 +1684,10 @@
         "Ho un appuntamento alle 10.",
         "L'appuntamento è importante."
       ],
+      "collocations": [
+        "avere un appuntamento",
+        "prendere un appuntamento"
+      ],
       "audio": {
         "male": "audio/it/nouns/it_noun_l_appuntamento_m.mp3",
         "female": "audio/it/nouns/it_noun_l_appuntamento_f.mp3"
@@ -1698,6 +1718,10 @@
       "examples": [
         "Facciamo una pausa.",
         "La pausa è alle 12."
+      ],
+      "collocations": [
+        "fare una pausa",
+        "avere una pausa"
       ],
       "audio": {
         "male": "audio/it/nouns/it_noun_la_pausa_m.mp3",
@@ -1791,6 +1815,10 @@
       "examples": [
         "Scrivo un'e-mail.",
         "Ho ricevuto un'e-mail."
+      ],
+      "collocations": [
+        "scrivere un'e-mail",
+        "inviare un'e-mail"
       ],
       "audio": {
         "male": "audio/it/nouns/it_noun_l_e_mail_m.mp3",
@@ -2041,6 +2069,10 @@
         "Lo sport fa bene.",
         "Faccio sport ogni giorno."
       ],
+      "collocations": [
+        "fare sport",
+        "praticare uno sport"
+      ],
       "audio": {
         "male": "audio/it/nouns/it_noun_lo_sport_m.mp3",
         "female": "audio/it/nouns/it_noun_lo_sport_f.mp3"
@@ -2067,6 +2099,10 @@
       "examples": [
         "Il cinema è nuovo.",
         "Andiamo al cinema."
+      ],
+      "collocations": [
+        "andare al cinema",
+        "vedere un film al cinema"
       ],
       "audio": {
         "male": "audio/it/nouns/it_noun_il_cinema_m.mp3",
@@ -2099,6 +2135,10 @@
       "examples": [
         "La musica è alta.",
         "Mi piace ascoltare la musica."
+      ],
+      "collocations": [
+        "ascoltare musica",
+        "suonare la musica"
       ],
       "audio": {
         "male": "audio/it/nouns/it_noun_la_musica_m.mp3",

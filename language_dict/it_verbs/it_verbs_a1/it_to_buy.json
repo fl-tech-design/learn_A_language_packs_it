@@ -2,6 +2,17 @@
   "infinitive": "comprare",
   "ipa": "komˈprare",
   "conjugation_type": "regular",
+  "collocations": [
+    "comprare una macchina",
+    "comprare il pane"
+  ],
+  "word_family": [
+    "l'acquisto",
+    "l'acquirente"
+  ],
+  "antonyms": [
+    "vendere"
+  ],
   "past": {
     "translations": [
       "io ho comprato",

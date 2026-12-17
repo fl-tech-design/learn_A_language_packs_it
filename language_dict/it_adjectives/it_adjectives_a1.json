@@ -8,6 +8,9 @@
             "La casa è grande.",
             "Mio fratello è molto grande."
         ],
+        "synonyms": [
+            "enorme"
+        ],
         "opposite": "piccolo",
         "comparative": "più grande",
         "superlative": "il più grande",
@@ -34,6 +37,9 @@
         "examples": [
             "Il bambino è piccolo.",
             "L'appartamento è piccolo."
+        ],
+        "synonyms": [
+            "minuscolo"
         ],
         "opposite": "grande",
         "comparative": "più piccolo",
@@ -223,6 +229,9 @@
         "examples": [
             "Il sentiero è angusto.",
             "La strada è angusta."
+        ],
+        "synonyms": [
+            "stretto"
         ],
         "opposite": "largo",
         "comparative": "più angusto",
@@ -414,6 +423,9 @@
             "Il cibo è buono.",
             "Sto bene."
         ],
+        "synonyms": [
+            "ottimo"
+        ],
         "opposite": "cattivo",
         "comparative": "migliore",
         "superlative": "il migliore",
@@ -441,6 +453,9 @@
             "Il tempo è cattivo.",
             "Il film è cattivo."
         ],
+        "synonyms": [
+            "pessimo"
+        ],
         "opposite": "buono",
         "comparative": "peggiore",
         "superlative": "il peggiore",
@@ -467,6 +482,9 @@
         "examples": [
             "Il pane è economico.",
             "Le scarpe sono economiche."
+        ],
+        "synonyms": [
+            "conveniente"
         ],
         "opposite": "caro",
         "comparative": "più economico",
@@ -522,6 +540,9 @@
             "Il compito è facile.",
             "È molto facile."
         ],
+        "synonyms": [
+            "semplice"
+        ],
         "opposite": "difficile",
         "comparative": "più facile",
         "superlative": "il più facile",
@@ -548,6 +569,9 @@
         "examples": [
             "La domanda è difficile.",
             "Il tedesco non è difficile."
+        ],
+        "synonyms": [
+            "complicato"
         ],
         "opposite": "facile",
         "comparative": "più difficile",
@@ -603,6 +627,9 @@
             "La risposta è giusta.",
             "È giusto."
         ],
+        "synonyms": [
+            "corretto"
+        ],
         "opposite": "sbagliato",
         "audio": {
             "male": "audio/it/adjectives/it_audio_giusto_m.mp3",
@@ -652,6 +679,9 @@
         "examples": [
             "Il fiore è bello.",
             "Il tempo è bello."
+        ],
+        "synonyms": [
+            "carino"
         ],
         "opposite": "brutto",
         "comparative": "più bello",
@@ -707,6 +737,9 @@
             "Il libro è interessante.",
             "Il film è interessante."
         ],
+        "synonyms": [
+            "avvincente"
+        ],
         "opposite": "noioso",
         "comparative": "più interessante",
         "superlative": "il più interessante",
@@ -761,6 +794,9 @@
             "La sedia è comoda.",
             "Le scarpe sono comode."
         ],
+        "synonyms": [
+            "confortevole"
+        ],
         "opposite": "scomodo",
         "comparative": "più comodo",
         "superlative": "il più comodo",
@@ -787,6 +823,9 @@
         "examples": [
             "La borsa è pratica.",
             "È molto pratico."
+        ],
+        "synonyms": [
+            "utile"
         ],
         "opposite": "poco pratico",
         "comparative": "più pratico",
@@ -920,6 +959,9 @@
         "examples": [
             "La macchina è rotta.",
             "Il mio telefono è rotto."
+        ],
+        "synonyms": [
+            "guasto"
         ],
         "opposite": "intero",
         "audio": {
@@ -1724,6 +1766,9 @@
             "La donna è gentile.",
             "Il venditore è gentile."
         ],
+        "synonyms": [
+            "simpatico"
+        ],
         "opposite": "scortese",
         "comparative": "più gentile",
         "superlative": "il più gentile",
@@ -1751,6 +1796,9 @@
             "Il vicino è simpatico.",
             "È molto simpatico da parte tua."
         ],
+        "synonyms": [
+            "gentile"
+        ],
         "opposite": "antipatico",
         "comparative": "più simpatico",
         "superlative": "il più simpatico",
@@ -1777,6 +1825,9 @@
         "examples": [
             "Il film è divertente.",
             "Lui è molto divertente."
+        ],
+        "synonyms": [
+            "buffo"
         ],
         "opposite": "triste",
         "comparative": "più divertente",
@@ -1831,6 +1882,9 @@
         "examples": [
             "Sono felice.",
             "I bambini sono felici."
+        ],
+        "synonyms": [
+            "contento"
         ],
         "opposite": "triste",
         "comparative": "più felice",
@@ -1912,6 +1966,9 @@
         "examples": [
             "Il cibo è delizioso.",
             "La torta è deliziosa."
+        ],
+        "synonyms": [
+            "gustoso"
         ],
         "comparative": "più delizioso",
         "superlative": "il più delizioso",

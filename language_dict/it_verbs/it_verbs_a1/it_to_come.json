@@ -2,6 +2,16 @@
   "infinitive": "venire",
   "ipa": "veˈnire",
   "conjugation_type": "irregular",
+  "collocations": [
+    "venire a casa",
+    "venire tardi"
+  ],
+  "synonyms": [
+    "arrivare"
+  ],
+  "antonyms": [
+    "andare"
+  ],
   "past": {
     "translations": [
       "io sono venuto",

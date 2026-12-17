@@ -2,6 +2,17 @@
   "infinitive": "vendere",
   "ipa": "ˈvɛndere",
   "conjugation_type": "regular",
+  "collocations": [
+    "vendere una macchina",
+    "vendere una casa"
+  ],
+  "word_family": [
+    "la vendita",
+    "il venditore"
+  ],
+  "antonyms": [
+    "comprare"
+  ],
   "past": {
     "translations": [
       "io ho venduto",

@@ -2,6 +2,14 @@
   "infinitive": "lavorare",
   "ipa": "lavoˈrare",
   "conjugation_type": "regular",
+  "collocations": [
+    "lavorare in un ufficio",
+    "lavorare come insegnante"
+  ],
+  "word_family": [
+    "il lavoro",
+    "il lavoratore"
+  ],
   "past": {
     "translations": [
       "io lavoravo",

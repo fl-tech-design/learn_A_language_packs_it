@@ -2,6 +2,17 @@
   "infinitive": "aprire",
   "ipa": "aˈprire",
   "conjugation_type": "irregular",
+  "collocations": [
+    "aprire la porta",
+    "aprire la finestra"
+  ],
+  "word_family": [
+    "aperto",
+    "l'apertura"
+  ],
+  "antonyms": [
+    "chiudere"
+  ],
   "past": {
     "translations": [
       "io ho aperto",
