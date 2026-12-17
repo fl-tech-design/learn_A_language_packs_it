@@ -1,0 +1,107 @@
+{
+    "pack": "satzmuster_it_a1",
+    "language": "it",
+    "level": "A1",
+    "type": "sentence_patterns",
+    "version": "1.0",
+    "groups": [
+        {
+            "id": "wunsch_besitz",
+            "title": "Desideri e possesso",
+            "level": "A1",
+            "patterns": [
+                {
+                    "id": "want_01",
+                    "pattern": "Vorrei {X}.",
+                    "example": "Vorrei un caffè.",
+                    "variations": [
+                        "Vorrei dell'acqua.",
+                        "Vorrei un tè.",
+                        "Vorrei un panino."
+                    ],
+                    "note": "'Vorrei' ist höflicher als 'voglio'; 'dell'acqua' = etwas Wasser."
+                },
+                {
+                    "id": "have_01",
+                    "pattern": "Ho {X}.",
+                    "example": "Ho un cane.",
+                    "variations": [
+                        "Ho una macchina.",
+                        "Ho una domanda.",
+                        "Ho tempo."
+                    ],
+                    "note": "Bei 'tempo' steht kein Artikel."
+                }
+            ]
+        },
+        {
+            "id": "fragen",
+            "title": "Domande",
+            "level": "A1",
+            "patterns": [
+                {
+                    "id": "where_01",
+                    "pattern": "Dov'è {X}?",
+                    "example": "Dov'è la stazione?",
+                    "variations": [
+                        "Dov'è il bagno?",
+                        "Dov'è l'hotel?",
+                        "Dov'è la farmacia?"
+                    ],
+                    "note": "Ortsangaben mit 'essere'; Artikel: il/la/l'."
+                },
+                {
+                    "id": "cost_01",
+                    "pattern": "Quanto costa {X}?",
+                    "example": "Quanto costa il pane?",
+                    "variations": [
+                        "Quanto costa un caffè?",
+                        "Quanto costa il biglietto?",
+                        "Quanto costa una camera?"
+                    ],
+                    "note": "Singular 'costa', Plural 'costano'."
+                }
+            ]
+        },
+        {
+            "id": "person",
+            "title": "Origine, casa e professione",
+            "level": "A1",
+            "patterns": [
+                {
+                    "id": "from_01",
+                    "pattern": "Vengo da {X}.",
+                    "example": "Vengo dalla Germania.",
+                    "variations": [
+                        "Vengo dalla Spagna.",
+                        "Vengo dalla Turchia.",
+                        "Vengo dalla Svizzera."
+                    ],
+                    "note": "'da' + Artikel: dalla Germania, dalla Svizzera."
+                },
+                {
+                    "id": "live_01",
+                    "pattern": "Abito a {X}.",
+                    "example": "Abito a Berlino.",
+                    "variations": [
+                        "Abito ad Amburgo.",
+                        "Abito in una piccola città.",
+                        "Abito in un paese."
+                    ],
+                    "note": "'abitare a' + Stadt, 'abitare in' + Ort: in una città, in un paese; 'ad' vor Vokal."
+                },
+                {
+                    "id": "work_01",
+                    "pattern": "Lavoro come {X}.",
+                    "example": "Lavoro come insegnante.",
+                    "variations": [
+                        "Lavoro come medico.",
+                        "Lavoro come cuoco.",
+                        "Lavoro come commesso."
+                    ],
+                    "note": "Nach 'come' steht der Beruf ohne Artikel."
+                }
+            ]
+        }
+    ]
+}
