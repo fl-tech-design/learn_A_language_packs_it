@@ -7,7 +7,9 @@
       "id": "people_01",
       "group": "people",
       "word": "l'uomo",
+      "gender": "m",
       "plural": "gli uomini",
+      "plural_type": "irregular",
       "ipa": "ˈwɔmo",
       "examples": [
         "L'uomo è alto.",
@@ -36,7 +38,9 @@
       "id": "people_02",
       "group": "people",
       "word": "la donna",
+      "gender": "f",
       "plural": "le donne",
+      "plural_type": "regular",
       "ipa": "ˈdɔnna",
       "examples": [
         "La donna è insegnante.",
@@ -65,7 +69,9 @@
       "id": "people_03",
       "group": "people",
       "word": "il bambino",
+      "gender": "m",
       "plural": "i bambini",
+      "plural_type": "regular",
       "ipa": "bamˈbino",
       "examples": [
         "Il bambino gioca in giardino.",
@@ -94,7 +100,9 @@
       "id": "people_04",
       "group": "people",
       "word": "la famiglia",
+      "gender": "f",
       "plural": "le famiglie",
+      "plural_type": "regular",
       "ipa": "faˈmiʎʎa",
       "examples": [
         "La mia famiglia è grande.",
@@ -123,7 +131,9 @@
       "id": "people_05",
       "group": "people",
       "word": "l'amico",
+      "gender": "m",
       "plural": "gli amici",
+      "plural_type": "regular",
       "ipa": "aˈmiko",
       "examples": [
         "Questo è il mio amico.",
@@ -152,7 +162,9 @@
       "id": "people_06",
       "group": "people",
       "word": "l'amica",
+      "gender": "f",
       "plural": "le amiche",
+      "plural_type": "regular",
       "ipa": "aˈmika",
       "examples": [
         "La mia amica si chiama Anna.",
@@ -181,7 +193,9 @@
       "id": "people_07",
       "group": "people",
       "word": "il padre",
+      "gender": "m",
       "plural": "i padri",
+      "plural_type": "regular",
       "ipa": "ˈpadre",
       "examples": [
         "Mio padre lavora molto.",
@@ -210,7 +224,9 @@
       "id": "people_08",
       "group": "people",
       "word": "la madre",
+      "gender": "f",
       "plural": "le madri",
+      "plural_type": "regular",
       "ipa": "ˈmadre",
       "examples": [
         "Mia madre è medico.",
@@ -239,7 +255,9 @@
       "id": "people_09",
       "group": "people",
       "word": "il fratello",
+      "gender": "m",
       "plural": "i fratelli",
+      "plural_type": "regular",
       "ipa": "fraˈtɛllo",
       "examples": [
         "Mio fratello ha dieci anni.",
@@ -268,7 +286,9 @@
       "id": "people_10",
       "group": "people",
       "word": "la sorella",
+      "gender": "f",
       "plural": "le sorelle",
+      "plural_type": "regular",
       "ipa": "soˈrɛlla",
       "examples": [
         "Mia sorella abita ad Amburgo.",
@@ -297,7 +317,9 @@
       "id": "people_11",
       "group": "people",
       "word": "il figlio",
+      "gender": "m",
       "plural": "i figli",
+      "plural_type": "regular",
       "ipa": "ˈfiʎʎo",
       "examples": [
         "Il figlio gioca a calcio.",
@@ -326,7 +348,9 @@
       "id": "people_12",
       "group": "people",
       "word": "la figlia",
+      "gender": "f",
       "plural": "le figlie",
+      "plural_type": "regular",
       "ipa": "ˈfiʎʎa",
       "examples": [
         "Mia figlia va a scuola.",
@@ -355,7 +379,9 @@
       "id": "people_13",
       "group": "people",
       "word": "il ragazzo",
+      "gender": "m",
       "plural": "i ragazzi",
+      "plural_type": "regular",
       "ipa": "raˈɡattso",
       "examples": [
         "Il ragazzo è molto simpatico.",
@@ -384,7 +410,9 @@
       "id": "people_14",
       "group": "people",
       "word": "la ragazza",
+      "gender": "f",
       "plural": "le ragazze",
+      "plural_type": "regular",
       "ipa": "raˈɡattsa",
       "examples": [
         "La ragazza canta bene.",
@@ -413,7 +441,9 @@
       "id": "people_15",
       "group": "people",
       "word": "il vicino",
+      "gender": "m",
       "plural": "i vicini",
+      "plural_type": "regular",
       "ipa": "viˈtʃino",
       "examples": [
         "Il mio vicino è gentile.",
@@ -442,7 +472,9 @@
       "id": "home_01",
       "group": "home",
       "word": "l'appartamento",
+      "gender": "m",
       "plural": "gli appartamenti",
+      "plural_type": "regular",
       "ipa": "appartaˈmento",
       "examples": [
         "L'appartamento è piccolo.",
@@ -471,7 +503,9 @@
       "id": "home_02",
       "group": "home",
       "word": "la casa",
+      "gender": "f",
       "plural": "le case",
+      "plural_type": "regular",
       "ipa": "ˈkaza",
       "examples": [
         "La casa è vecchia.",
@@ -500,7 +534,9 @@
       "id": "home_03",
       "group": "home",
       "word": "la camera",
+      "gender": "f",
       "plural": "le camere",
+      "plural_type": "regular",
       "ipa": "ˈkamera",
       "examples": [
         "La mia camera è grande.",
@@ -529,7 +565,9 @@
       "id": "home_04",
       "group": "home",
       "word": "la cucina",
+      "gender": "f",
       "plural": "le cucine",
+      "plural_type": "regular",
       "ipa": "kuˈtʃina",
       "examples": [
         "La cucina è moderna.",
@@ -558,7 +596,9 @@
       "id": "home_05",
       "group": "home",
       "word": "il bagno",
+      "gender": "m",
       "plural": "i bagni",
+      "plural_type": "regular",
       "ipa": "ˈbaɲɲo",
       "examples": [
         "Il bagno è pulito.",
@@ -587,7 +627,9 @@
       "id": "home_06",
       "group": "home",
       "word": "la camera da letto",
+      "gender": "f",
       "plural": "le camere da letto",
+      "plural_type": "regular",
       "ipa": "ˈkamera da ˈlɛtto",
       "examples": [
         "La camera da letto è al piano di sopra.",
@@ -616,7 +658,9 @@
       "id": "home_07",
       "group": "home",
       "word": "il soggiorno",
+      "gender": "m",
       "plural": "i soggiorni",
+      "plural_type": "regular",
       "ipa": "sodˈdʒorno",
       "examples": [
         "In soggiorno c'è un divano.",
@@ -645,7 +689,9 @@
       "id": "home_08",
       "group": "home",
       "word": "il tavolo",
+      "gender": "m",
       "plural": "i tavoli",
+      "plural_type": "regular",
       "ipa": "ˈtavolo",
       "examples": [
         "Il tavolo è grande.",
@@ -674,7 +720,9 @@
       "id": "home_09",
       "group": "home",
       "word": "la sedia",
+      "gender": "f",
       "plural": "le sedie",
+      "plural_type": "regular",
       "ipa": "ˈsɛdja",
       "examples": [
         "La sedia è comoda.",
@@ -703,7 +751,9 @@
       "id": "home_10",
       "group": "home",
       "word": "il letto",
+      "gender": "m",
       "plural": "i letti",
+      "plural_type": "regular",
       "ipa": "ˈlɛtto",
       "examples": [
         "Il letto è morbido.",
@@ -732,7 +782,9 @@
       "id": "home_11",
       "group": "home",
       "word": "l'armadio",
+      "gender": "m",
       "plural": "gli armadi",
+      "plural_type": "regular",
       "ipa": "arˈmadjo",
       "examples": [
         "L'armadio è nuovo.",
@@ -761,7 +813,9 @@
       "id": "home_12",
       "group": "home",
       "word": "il divano",
+      "gender": "m",
       "plural": "i divani",
+      "plural_type": "regular",
       "ipa": "diˈvano",
       "examples": [
         "Il divano è grigio.",
@@ -790,7 +844,9 @@
       "id": "home_13",
       "group": "home",
       "word": "la lampada",
+      "gender": "f",
       "plural": "le lampade",
+      "plural_type": "regular",
       "ipa": "ˈlampada",
       "examples": [
         "La lampada è rotta.",
@@ -819,7 +875,9 @@
       "id": "home_14",
       "group": "home",
       "word": "la porta",
+      "gender": "f",
       "plural": "le porte",
+      "plural_type": "regular",
       "ipa": "ˈpɔrta",
       "examples": [
         "La porta è aperta.",
@@ -848,7 +906,9 @@
       "id": "home_15",
       "group": "home",
       "word": "la finestra",
+      "gender": "f",
       "plural": "le finestre",
+      "plural_type": "regular",
       "ipa": "fiˈnɛstra",
       "examples": [
         "La finestra è grande.",
@@ -877,7 +937,9 @@
       "id": "home_16",
       "group": "home",
       "word": "il balcone",
+      "gender": "m",
       "plural": "i balconi",
+      "plural_type": "regular",
       "ipa": "balˈkone",
       "examples": [
         "Abbiamo un balcone.",
@@ -906,7 +968,9 @@
       "id": "home_17",
       "group": "home",
       "word": "il giardino",
+      "gender": "m",
       "plural": "i giardini",
+      "plural_type": "regular",
       "ipa": "dʒarˈdino",
       "examples": [
         "Il giardino è bello.",
@@ -935,7 +999,9 @@
       "id": "home_18",
       "group": "home",
       "word": "l'affitto",
+      "gender": "m",
       "plural": "gli affitti",
+      "plural_type": "regular",
       "ipa": "afˈfitto",
       "examples": [
         "L'affitto è caro.",
@@ -964,7 +1030,9 @@
       "id": "food_01",
       "group": "food",
       "word": "il pane",
+      "gender": "m",
       "plural": "i pani",
+      "plural_type": "regular",
       "ipa": "ˈpane",
       "examples": [
         "Il pane è fresco.",
@@ -993,7 +1061,9 @@
       "id": "food_02",
       "group": "food",
       "word": "il formaggio",
+      "gender": "m",
       "plural": "i formaggi",
+      "plural_type": "regular",
       "ipa": "forˈmaddʒo",
       "examples": [
         "Il formaggio è buono.",
@@ -1022,7 +1092,9 @@
       "id": "food_03",
       "group": "food",
       "word": "la mela",
+      "gender": "f",
       "plural": "le mele",
+      "plural_type": "regular",
       "ipa": "ˈmɛla",
       "examples": [
         "La mela è rossa.",
@@ -1051,7 +1123,9 @@
       "id": "food_04",
       "group": "food",
       "word": "la banana",
+      "gender": "f",
       "plural": "le banane",
+      "plural_type": "regular",
       "ipa": "baˈnana",
       "examples": [
         "La banana è gialla.",
@@ -1080,7 +1154,9 @@
       "id": "food_05",
       "group": "food",
       "word": "l'acqua",
+      "gender": "f",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈakkwa",
       "note": "usually singular",
       "examples": [
@@ -1106,7 +1182,9 @@
       "id": "food_06",
       "group": "food",
       "word": "il caffè",
+      "gender": "m",
       "plural": null,
+      "plural_type": "none",
       "ipa": "kafˈfɛ",
       "note": "usually singular",
       "examples": [
@@ -1132,7 +1210,9 @@
       "id": "food_07",
       "group": "food",
       "word": "il tè",
+      "gender": "m",
       "plural": "i tè",
+      "plural_type": "irregular",
       "ipa": "tɛ",
       "examples": [
         "Il tè è buono.",
@@ -1161,7 +1241,9 @@
       "id": "food_08",
       "group": "food",
       "word": "il latte",
+      "gender": "m",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈlatte",
       "note": "usually no plural",
       "examples": [
@@ -1187,7 +1269,9 @@
       "id": "food_09",
       "group": "food",
       "word": "l'uovo",
+      "gender": "m",
       "plural": "le uova",
+      "plural_type": "irregular",
       "ipa": "ˈwɔvo",
       "examples": [
         "L'uovo è sodo.",
@@ -1216,7 +1300,9 @@
       "id": "food_10",
       "group": "food",
       "word": "il pesce",
+      "gender": "m",
       "plural": "i pesci",
+      "plural_type": "regular",
       "ipa": "ˈpeʃʃe",
       "examples": [
         "Il pesce è delizioso.",
@@ -1245,7 +1331,9 @@
       "id": "food_11",
       "group": "food",
       "word": "la carne",
+      "gender": "f",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈkarne",
       "note": "usually singular",
       "examples": [
@@ -1271,7 +1359,9 @@
       "id": "food_12",
       "group": "food",
       "word": "l'insalata",
+      "gender": "f",
       "plural": "le insalate",
+      "plural_type": "regular",
       "ipa": "insaˈlata",
       "examples": [
         "L'insalata è fresca.",
@@ -1300,7 +1390,9 @@
       "id": "food_13",
       "group": "food",
       "word": "la zuppa",
+      "gender": "f",
       "plural": "le zuppe",
+      "plural_type": "regular",
       "ipa": "ˈtsuppa",
       "examples": [
         "La zuppa è calda.",
@@ -1329,7 +1421,9 @@
       "id": "food_14",
       "group": "food",
       "word": "la torta",
+      "gender": "f",
       "plural": "le torte",
+      "plural_type": "regular",
       "ipa": "ˈtorta",
       "examples": [
         "La torta è dolce.",
@@ -1358,7 +1452,9 @@
       "id": "food_15",
       "group": "food",
       "word": "il gelato",
+      "gender": "m",
       "plural": null,
+      "plural_type": "none",
       "ipa": "dʒeˈlato",
       "note": "usually singular",
       "examples": [
@@ -1384,7 +1480,9 @@
       "id": "food_16",
       "group": "food",
       "word": "la frutta",
+      "gender": "f",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈfrutta",
       "note": "usually singular",
       "examples": [
@@ -1410,7 +1508,9 @@
       "id": "food_17",
       "group": "food",
       "word": "la verdura",
+      "gender": "f",
       "plural": null,
+      "plural_type": "none",
       "ipa": "verˈdura",
       "note": "usually singular",
       "examples": [
@@ -1436,7 +1536,9 @@
       "id": "food_18",
       "group": "food",
       "word": "il succo",
+      "gender": "m",
       "plural": "i succhi",
+      "plural_type": "regular",
       "ipa": "ˈsukko",
       "examples": [
         "Il succo è dolce.",
@@ -1465,7 +1567,9 @@
       "id": "work_01",
       "group": "work",
       "word": "il lavoro",
+      "gender": "m",
       "plural": "i lavori",
+      "plural_type": "regular",
       "ipa": "laˈvoro",
       "examples": [
         "Il lavoro mi piace.",
@@ -1494,7 +1598,9 @@
       "id": "work_02",
       "group": "work",
       "word": "la professione",
+      "gender": "f",
       "plural": "le professioni",
+      "plural_type": "regular",
       "ipa": "profesˈsjone",
       "examples": [
         "Qual è la tua professione?",
@@ -1523,7 +1629,9 @@
       "id": "work_03",
       "group": "work",
       "word": "l'ufficio",
+      "gender": "m",
       "plural": "gli uffici",
+      "plural_type": "regular",
       "ipa": "ufˈfitʃo",
       "examples": [
         "L'ufficio è al terzo piano.",
@@ -1552,7 +1660,9 @@
       "id": "work_04",
       "group": "work",
       "word": "l'appuntamento",
+      "gender": "m",
       "plural": "gli appuntamenti",
+      "plural_type": "regular",
       "ipa": "appuntaˈmento",
       "examples": [
         "Ho un appuntamento alle 10.",
@@ -1581,7 +1691,9 @@
       "id": "work_05",
       "group": "work",
       "word": "la pausa",
+      "gender": "f",
       "plural": "le pause",
+      "plural_type": "regular",
       "ipa": "ˈpauza",
       "examples": [
         "Facciamo una pausa.",
@@ -1610,7 +1722,9 @@
       "id": "work_06",
       "group": "work",
       "word": "il computer",
+      "gender": "m",
       "plural": "i computer",
+      "plural_type": "irregular",
       "ipa": "komˈpjuter",
       "examples": [
         "Il computer è nuovo.",
@@ -1639,7 +1753,9 @@
       "id": "work_07",
       "group": "work",
       "word": "il telefono",
+      "gender": "m",
       "plural": "i telefoni",
+      "plural_type": "regular",
       "ipa": "teˈlɛfono",
       "examples": [
         "Il telefono squilla.",
@@ -1668,7 +1784,9 @@
       "id": "work_08",
       "group": "work",
       "word": "l'e-mail",
+      "gender": "f",
       "plural": "le e-mail",
+      "plural_type": "irregular",
       "ipa": "ˈimeil",
       "examples": [
         "Scrivo un'e-mail.",
@@ -1697,7 +1815,9 @@
       "id": "work_09",
       "group": "work",
       "word": "il giorno",
+      "gender": "m",
       "plural": "i giorni",
+      "plural_type": "regular",
       "ipa": "ˈdʒorno",
       "examples": [
         "Il giorno è bello.",
@@ -1726,7 +1846,9 @@
       "id": "work_10",
       "group": "work",
       "word": "la settimana",
+      "gender": "f",
       "plural": "le settimane",
+      "plural_type": "regular",
       "ipa": "settiˈmana",
       "examples": [
         "La settimana è lunga.",
@@ -1755,7 +1877,9 @@
       "id": "work_11",
       "group": "work",
       "word": "il mese",
+      "gender": "m",
       "plural": "i mesi",
+      "plural_type": "regular",
       "ipa": "ˈmeze",
       "examples": [
         "Il mese è quasi finito.",
@@ -1784,7 +1908,9 @@
       "id": "work_12",
       "group": "work",
       "word": "l'anno",
+      "gender": "m",
       "plural": "gli anni",
+      "plural_type": "regular",
       "ipa": "ˈanno",
       "examples": [
         "L'anno ha dodici mesi.",
@@ -1813,7 +1939,9 @@
       "id": "work_13",
       "group": "work",
       "word": "l'orologio",
+      "gender": "m",
       "plural": "gli orologi",
+      "plural_type": "regular",
       "ipa": "oroˈlɔdʒo",
       "examples": [
         "L'orologio è rotto.",
@@ -1842,7 +1970,9 @@
       "id": "work_14",
       "group": "work",
       "word": "la mattina",
+      "gender": "f",
       "plural": "le mattine",
+      "plural_type": "regular",
       "ipa": "matˈtina",
       "examples": [
         "La mattina è tranquilla.",
@@ -1871,7 +2001,9 @@
       "id": "work_15",
       "group": "work",
       "word": "la sera",
+      "gender": "f",
       "plural": "le sere",
+      "plural_type": "regular",
       "ipa": "ˈsera",
       "examples": [
         "La sera è bella.",
@@ -1900,7 +2032,9 @@
       "id": "leisure_01",
       "group": "leisure",
       "word": "lo sport",
+      "gender": "m",
       "plural": null,
+      "plural_type": "none",
       "ipa": "spɔrt",
       "note": "usually singular",
       "examples": [
@@ -1926,7 +2060,9 @@
       "id": "leisure_02",
       "group": "leisure",
       "word": "il cinema",
+      "gender": "m",
       "plural": "i cinema",
+      "plural_type": "irregular",
       "ipa": "ˈtʃinema",
       "examples": [
         "Il cinema è nuovo.",
@@ -1955,7 +2091,9 @@
       "id": "leisure_03",
       "group": "leisure",
       "word": "la musica",
+      "gender": "f",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈmuzika",
       "note": "usually singular",
       "examples": [
@@ -1981,7 +2119,9 @@
       "id": "leisure_04",
       "group": "leisure",
       "word": "il parco",
+      "gender": "m",
       "plural": "i parchi",
+      "plural_type": "regular",
       "ipa": "ˈparko",
       "examples": [
         "Il parco è grande.",
@@ -2010,7 +2150,9 @@
       "id": "leisure_05",
       "group": "leisure",
       "word": "il tempo",
+      "gender": "m",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈtɛmpo",
       "note": "usually singular",
       "examples": [
@@ -2036,7 +2178,9 @@
       "id": "leisure_06",
       "group": "leisure",
       "word": "il libro",
+      "gender": "m",
       "plural": "i libri",
+      "plural_type": "regular",
       "ipa": "ˈlibro",
       "examples": [
         "Il libro è interessante.",
@@ -2065,7 +2209,9 @@
       "id": "leisure_07",
       "group": "leisure",
       "word": "il film",
+      "gender": "m",
       "plural": "i film",
+      "plural_type": "irregular",
       "ipa": "film",
       "examples": [
         "Il film è bello.",
@@ -2094,7 +2240,9 @@
       "id": "leisure_08",
       "group": "leisure",
       "word": "il gioco",
+      "gender": "m",
       "plural": "i giochi",
+      "plural_type": "regular",
       "ipa": "ˈdʒɔko",
       "examples": [
         "Il gioco è divertente.",
@@ -2123,7 +2271,9 @@
       "id": "leisure_09",
       "group": "leisure",
       "word": "la palla",
+      "gender": "f",
       "plural": "le palle",
+      "plural_type": "regular",
       "ipa": "ˈpalla",
       "examples": [
         "La palla è rotonda.",
@@ -2152,7 +2302,9 @@
       "id": "leisure_10",
       "group": "leisure",
       "word": "la bicicletta",
+      "gender": "f",
       "plural": "le biciclette",
+      "plural_type": "regular",
       "ipa": "bitʃiˈkletta",
       "examples": [
         "La bicicletta è nuova.",
@@ -2181,7 +2333,9 @@
       "id": "leisure_11",
       "group": "leisure",
       "word": "il lago",
+      "gender": "m",
       "plural": "i laghi",
+      "plural_type": "regular",
       "ipa": "ˈlaɡo",
       "examples": [
         "Il lago è profondo.",
@@ -2210,7 +2364,9 @@
       "id": "leisure_12",
       "group": "leisure",
       "word": "la montagna",
+      "gender": "f",
       "plural": "le montagne",
+      "plural_type": "regular",
       "ipa": "monˈtaɲɲa",
       "examples": [
         "La montagna è alta.",
@@ -2239,7 +2395,9 @@
       "id": "leisure_13",
       "group": "leisure",
       "word": "la città",
+      "gender": "f",
       "plural": "le città",
+      "plural_type": "irregular",
       "ipa": "tʃitˈta",
       "examples": [
         "La città è grande.",
@@ -2268,7 +2426,9 @@
       "id": "leisure_14",
       "group": "leisure",
       "word": "il paese",
+      "gender": "m",
       "plural": "i paesi",
+      "plural_type": "regular",
       "ipa": "paˈeze",
       "examples": [
         "Il paese è bello.",
@@ -2297,7 +2457,9 @@
       "id": "leisure_15",
       "group": "leisure",
       "word": "la strada",
+      "gender": "f",
       "plural": "le strade",
+      "plural_type": "regular",
       "ipa": "ˈstrada",
       "examples": [
         "La strada è lunga.",
