@@ -8,6 +8,7 @@
       "group": "people",
       "word": "l'uomo",
       "plural": "gli uomini",
+      "ipa": "ˈwɔmo",
       "examples": [
         "L'uomo è alto.",
         "Conosco l'uomo."
@@ -36,6 +37,7 @@
       "group": "people",
       "word": "la donna",
       "plural": "le donne",
+      "ipa": "ˈdɔnna",
       "examples": [
         "La donna è insegnante.",
         "La donna abita qui."
@@ -64,6 +66,7 @@
       "group": "people",
       "word": "il bambino",
       "plural": "i bambini",
+      "ipa": "bamˈbino",
       "examples": [
         "Il bambino gioca in giardino.",
         "Vedo un bambino."
@@ -92,6 +95,7 @@
       "group": "people",
       "word": "la famiglia",
       "plural": "le famiglie",
+      "ipa": "faˈmiʎʎa",
       "examples": [
         "La mia famiglia è grande.",
         "La famiglia abita a Berlino."
@@ -120,6 +124,7 @@
       "group": "people",
       "word": "l'amico",
       "plural": "gli amici",
+      "ipa": "aˈmiko",
       "examples": [
         "Questo è il mio amico.",
         "Il mio amico viene dalla Spagna."
@@ -148,6 +153,7 @@
       "group": "people",
       "word": "l'amica",
       "plural": "le amiche",
+      "ipa": "aˈmika",
       "examples": [
         "La mia amica si chiama Anna.",
         "Incontro la mia amica."
@@ -176,6 +182,7 @@
       "group": "people",
       "word": "il padre",
       "plural": "i padri",
+      "ipa": "ˈpadre",
       "examples": [
         "Mio padre lavora molto.",
         "Il padre cucina oggi."
@@ -204,6 +211,7 @@
       "group": "people",
       "word": "la madre",
       "plural": "le madri",
+      "ipa": "ˈmadre",
       "examples": [
         "Mia madre è medico.",
         "La madre legge un libro."
@@ -232,6 +240,7 @@
       "group": "people",
       "word": "il fratello",
       "plural": "i fratelli",
+      "ipa": "fraˈtɛllo",
       "examples": [
         "Mio fratello ha dieci anni.",
         "Ho un fratello."
@@ -260,6 +269,7 @@
       "group": "people",
       "word": "la sorella",
       "plural": "le sorelle",
+      "ipa": "soˈrɛlla",
       "examples": [
         "Mia sorella abita ad Amburgo.",
         "Voglio bene a mia sorella."
@@ -288,6 +298,7 @@
       "group": "people",
       "word": "il figlio",
       "plural": "i figli",
+      "ipa": "ˈfiʎʎo",
       "examples": [
         "Il figlio gioca a calcio.",
         "Questo è mio figlio."
@@ -316,6 +327,7 @@
       "group": "people",
       "word": "la figlia",
       "plural": "le figlie",
+      "ipa": "ˈfiʎʎa",
       "examples": [
         "Mia figlia va a scuola.",
         "Lei ha una figlia."
@@ -344,6 +356,7 @@
       "group": "people",
       "word": "il ragazzo",
       "plural": "i ragazzi",
+      "ipa": "raˈɡattso",
       "examples": [
         "Il ragazzo è molto simpatico.",
         "Al ragazzo piace giocare."
@@ -372,6 +385,7 @@
       "group": "people",
       "word": "la ragazza",
       "plural": "le ragazze",
+      "ipa": "raˈɡattsa",
       "examples": [
         "La ragazza canta bene.",
         "Conosco la ragazza."
@@ -400,6 +414,7 @@
       "group": "people",
       "word": "il vicino",
       "plural": "i vicini",
+      "ipa": "viˈtʃino",
       "examples": [
         "Il mio vicino è gentile.",
         "Il vicino mi aiuta."
@@ -428,6 +443,7 @@
       "group": "home",
       "word": "l'appartamento",
       "plural": "gli appartamenti",
+      "ipa": "appartaˈmento",
       "examples": [
         "L'appartamento è piccolo.",
         "Cerco un appartamento."
@@ -456,6 +472,7 @@
       "group": "home",
       "word": "la casa",
       "plural": "le case",
+      "ipa": "ˈkaza",
       "examples": [
         "La casa è vecchia.",
         "Abbiamo una casa."
@@ -484,6 +501,7 @@
       "group": "home",
       "word": "la camera",
       "plural": "le camere",
+      "ipa": "ˈkamera",
       "examples": [
         "La mia camera è grande.",
         "La camera ha una finestra."
@@ -512,6 +530,7 @@
       "group": "home",
       "word": "la cucina",
       "plural": "le cucine",
+      "ipa": "kuˈtʃina",
       "examples": [
         "La cucina è moderna.",
         "Cucino in cucina."
@@ -540,6 +559,7 @@
       "group": "home",
       "word": "il bagno",
       "plural": "i bagni",
+      "ipa": "ˈbaɲɲo",
       "examples": [
         "Il bagno è pulito.",
         "Pulisco il bagno."
@@ -568,6 +588,7 @@
       "group": "home",
       "word": "la camera da letto",
       "plural": "le camere da letto",
+      "ipa": "ˈkamera da ˈlɛtto",
       "examples": [
         "La camera da letto è al piano di sopra.",
         "Dormo nella camera da letto."
@@ -596,6 +617,7 @@
       "group": "home",
       "word": "il soggiorno",
       "plural": "i soggiorni",
+      "ipa": "sodˈdʒorno",
       "examples": [
         "In soggiorno c'è un divano.",
         "Ci sediamo in soggiorno."
@@ -624,6 +646,7 @@
       "group": "home",
       "word": "il tavolo",
       "plural": "i tavoli",
+      "ipa": "ˈtavolo",
       "examples": [
         "Il tavolo è grande.",
         "Il libro è sul tavolo."
@@ -652,6 +675,7 @@
       "group": "home",
       "word": "la sedia",
       "plural": "le sedie",
+      "ipa": "ˈsɛdja",
       "examples": [
         "La sedia è comoda.",
         "Mi siedo sulla sedia."
@@ -680,6 +704,7 @@
       "group": "home",
       "word": "il letto",
       "plural": "i letti",
+      "ipa": "ˈlɛtto",
       "examples": [
         "Il letto è morbido.",
         "Vado a letto."
@@ -708,6 +733,7 @@
       "group": "home",
       "word": "l'armadio",
       "plural": "gli armadi",
+      "ipa": "arˈmadjo",
       "examples": [
         "L'armadio è nuovo.",
         "I vestiti sono nell'armadio."
@@ -736,6 +762,7 @@
       "group": "home",
       "word": "il divano",
       "plural": "i divani",
+      "ipa": "diˈvano",
       "examples": [
         "Il divano è grigio.",
         "Ci sediamo sul divano."
@@ -764,6 +791,7 @@
       "group": "home",
       "word": "la lampada",
       "plural": "le lampade",
+      "ipa": "ˈlampada",
       "examples": [
         "La lampada è rotta.",
         "La lampada è sul tavolo."
@@ -792,6 +820,7 @@
       "group": "home",
       "word": "la porta",
       "plural": "le porte",
+      "ipa": "ˈpɔrta",
       "examples": [
         "La porta è aperta.",
         "Per favore, chiudi la porta."
@@ -820,6 +849,7 @@
       "group": "home",
       "word": "la finestra",
       "plural": "le finestre",
+      "ipa": "fiˈnɛstra",
       "examples": [
         "La finestra è grande.",
         "Per favore, apri la finestra."
@@ -848,6 +878,7 @@
       "group": "home",
       "word": "il balcone",
       "plural": "i balconi",
+      "ipa": "balˈkone",
       "examples": [
         "Abbiamo un balcone.",
         "Mi piace sedermi sul balcone."
@@ -876,6 +907,7 @@
       "group": "home",
       "word": "il giardino",
       "plural": "i giardini",
+      "ipa": "dʒarˈdino",
       "examples": [
         "Il giardino è bello.",
         "I bambini giocano in giardino."
@@ -904,6 +936,7 @@
       "group": "home",
       "word": "l'affitto",
       "plural": "gli affitti",
+      "ipa": "afˈfitto",
       "examples": [
         "L'affitto è caro.",
         "Pago l'affitto alla fine del mese."
@@ -932,6 +965,7 @@
       "group": "food",
       "word": "il pane",
       "plural": "i pani",
+      "ipa": "ˈpane",
       "examples": [
         "Il pane è fresco.",
         "Compro il pane al panificio."
@@ -960,6 +994,7 @@
       "group": "food",
       "word": "il formaggio",
       "plural": "i formaggi",
+      "ipa": "forˈmaddʒo",
       "examples": [
         "Il formaggio è buono.",
         "Mangio pane con formaggio."
@@ -988,6 +1023,7 @@
       "group": "food",
       "word": "la mela",
       "plural": "le mele",
+      "ipa": "ˈmɛla",
       "examples": [
         "La mela è rossa.",
         "Mangio una mela ogni giorno."
@@ -1016,6 +1052,7 @@
       "group": "food",
       "word": "la banana",
       "plural": "le banane",
+      "ipa": "baˈnana",
       "examples": [
         "La banana è gialla.",
         "Compro tre banane."
@@ -1044,6 +1081,7 @@
       "group": "food",
       "word": "l'acqua",
       "plural": null,
+      "ipa": "ˈakkwa",
       "note": "usually singular",
       "examples": [
         "L'acqua è fredda.",
@@ -1069,6 +1107,7 @@
       "group": "food",
       "word": "il caffè",
       "plural": null,
+      "ipa": "kafˈfɛ",
       "note": "usually singular",
       "examples": [
         "Il caffè è caldo.",
@@ -1094,6 +1133,7 @@
       "group": "food",
       "word": "il tè",
       "plural": "i tè",
+      "ipa": "tɛ",
       "examples": [
         "Il tè è buono.",
         "Mi piace bere il tè."
@@ -1122,6 +1162,7 @@
       "group": "food",
       "word": "il latte",
       "plural": null,
+      "ipa": "ˈlatte",
       "note": "usually no plural",
       "examples": [
         "Il latte è fresco.",
@@ -1147,6 +1188,7 @@
       "group": "food",
       "word": "l'uovo",
       "plural": "le uova",
+      "ipa": "ˈwɔvo",
       "examples": [
         "L'uovo è sodo.",
         "Mangio due uova a colazione."
@@ -1175,6 +1217,7 @@
       "group": "food",
       "word": "il pesce",
       "plural": "i pesci",
+      "ipa": "ˈpeʃʃe",
       "examples": [
         "Il pesce è delizioso.",
         "Mi piace mangiare il pesce."
@@ -1203,6 +1246,7 @@
       "group": "food",
       "word": "la carne",
       "plural": null,
+      "ipa": "ˈkarne",
       "note": "usually singular",
       "examples": [
         "La carne è cara.",
@@ -1228,6 +1272,7 @@
       "group": "food",
       "word": "l'insalata",
       "plural": "le insalate",
+      "ipa": "insaˈlata",
       "examples": [
         "L'insalata è fresca.",
         "Prendo l'insalata."
@@ -1256,6 +1301,7 @@
       "group": "food",
       "word": "la zuppa",
       "plural": "le zuppe",
+      "ipa": "ˈtsuppa",
       "examples": [
         "La zuppa è calda.",
         "La zuppa è buona."
@@ -1284,6 +1330,7 @@
       "group": "food",
       "word": "la torta",
       "plural": "le torte",
+      "ipa": "ˈtorta",
       "examples": [
         "La torta è dolce.",
         "Preparo una torta."
@@ -1312,6 +1359,7 @@
       "group": "food",
       "word": "il gelato",
       "plural": null,
+      "ipa": "dʒeˈlato",
       "note": "usually singular",
       "examples": [
         "Il gelato è freddo.",
@@ -1337,6 +1385,7 @@
       "group": "food",
       "word": "la frutta",
       "plural": null,
+      "ipa": "ˈfrutta",
       "note": "usually singular",
       "examples": [
         "La frutta è fresca.",
@@ -1362,6 +1411,7 @@
       "group": "food",
       "word": "la verdura",
       "plural": null,
+      "ipa": "verˈdura",
       "note": "usually singular",
       "examples": [
         "La verdura è sana.",
@@ -1387,6 +1437,7 @@
       "group": "food",
       "word": "il succo",
       "plural": "i succhi",
+      "ipa": "ˈsukko",
       "examples": [
         "Il succo è dolce.",
         "Bevo un succo."
@@ -1415,6 +1466,7 @@
       "group": "work",
       "word": "il lavoro",
       "plural": "i lavori",
+      "ipa": "laˈvoro",
       "examples": [
         "Il lavoro mi piace.",
         "Vado al lavoro."
@@ -1443,6 +1495,7 @@
       "group": "work",
       "word": "la professione",
       "plural": "le professioni",
+      "ipa": "profesˈsjone",
       "examples": [
         "Qual è la tua professione?",
         "La mia professione è insegnante."
@@ -1471,6 +1524,7 @@
       "group": "work",
       "word": "l'ufficio",
       "plural": "gli uffici",
+      "ipa": "ufˈfitʃo",
       "examples": [
         "L'ufficio è al terzo piano.",
         "Lavoro in ufficio."
@@ -1499,6 +1553,7 @@
       "group": "work",
       "word": "l'appuntamento",
       "plural": "gli appuntamenti",
+      "ipa": "appuntaˈmento",
       "examples": [
         "Ho un appuntamento alle 10.",
         "L'appuntamento è importante."
@@ -1527,6 +1582,7 @@
       "group": "work",
       "word": "la pausa",
       "plural": "le pause",
+      "ipa": "ˈpauza",
       "examples": [
         "Facciamo una pausa.",
         "La pausa è alle 12."
@@ -1555,6 +1611,7 @@
       "group": "work",
       "word": "il computer",
       "plural": "i computer",
+      "ipa": "komˈpjuter",
       "examples": [
         "Il computer è nuovo.",
         "Lavoro al computer."
@@ -1583,6 +1640,7 @@
       "group": "work",
       "word": "il telefono",
       "plural": "i telefoni",
+      "ipa": "teˈlɛfono",
       "examples": [
         "Il telefono squilla.",
         "Il mio telefono è rotto."
@@ -1611,6 +1669,7 @@
       "group": "work",
       "word": "l'e-mail",
       "plural": "le e-mail",
+      "ipa": "ˈimeil",
       "examples": [
         "Scrivo un'e-mail.",
         "Ho ricevuto un'e-mail."
@@ -1639,6 +1698,7 @@
       "group": "work",
       "word": "il giorno",
       "plural": "i giorni",
+      "ipa": "ˈdʒorno",
       "examples": [
         "Il giorno è bello.",
         "Ho una buona giornata."
@@ -1667,6 +1727,7 @@
       "group": "work",
       "word": "la settimana",
       "plural": "le settimane",
+      "ipa": "settiˈmana",
       "examples": [
         "La settimana è lunga.",
         "Lavoro cinque giorni a settimana."
@@ -1695,6 +1756,7 @@
       "group": "work",
       "word": "il mese",
       "plural": "i mesi",
+      "ipa": "ˈmeze",
       "examples": [
         "Il mese è quasi finito.",
         "Pago l'affitto ogni mese."
@@ -1723,6 +1785,7 @@
       "group": "work",
       "word": "l'anno",
       "plural": "gli anni",
+      "ipa": "ˈanno",
       "examples": [
         "L'anno ha dodici mesi.",
         "Studio il tedesco da un anno."
@@ -1751,6 +1814,7 @@
       "group": "work",
       "word": "l'orologio",
       "plural": "gli orologi",
+      "ipa": "oroˈlɔdʒo",
       "examples": [
         "L'orologio è rotto.",
         "Che ore sono?"
@@ -1779,6 +1843,7 @@
       "group": "work",
       "word": "la mattina",
       "plural": "le mattine",
+      "ipa": "matˈtina",
       "examples": [
         "La mattina è tranquilla.",
         "La mattina bevo il caffè."
@@ -1807,6 +1872,7 @@
       "group": "work",
       "word": "la sera",
       "plural": "le sere",
+      "ipa": "ˈsera",
       "examples": [
         "La sera è bella.",
         "La sera guardo la TV."
@@ -1835,6 +1901,7 @@
       "group": "leisure",
       "word": "lo sport",
       "plural": null,
+      "ipa": "spɔrt",
       "note": "usually singular",
       "examples": [
         "Lo sport fa bene.",
@@ -1860,6 +1927,7 @@
       "group": "leisure",
       "word": "il cinema",
       "plural": "i cinema",
+      "ipa": "ˈtʃinema",
       "examples": [
         "Il cinema è nuovo.",
         "Andiamo al cinema."
@@ -1888,6 +1956,7 @@
       "group": "leisure",
       "word": "la musica",
       "plural": null,
+      "ipa": "ˈmuzika",
       "note": "usually singular",
       "examples": [
         "La musica è alta.",
@@ -1913,6 +1982,7 @@
       "group": "leisure",
       "word": "il parco",
       "plural": "i parchi",
+      "ipa": "ˈparko",
       "examples": [
         "Il parco è grande.",
         "Andiamo al parco."
@@ -1941,6 +2011,7 @@
       "group": "leisure",
       "word": "il tempo",
       "plural": null,
+      "ipa": "ˈtɛmpo",
       "note": "usually singular",
       "examples": [
         "Il tempo è bello.",
@@ -1966,6 +2037,7 @@
       "group": "leisure",
       "word": "il libro",
       "plural": "i libri",
+      "ipa": "ˈlibro",
       "examples": [
         "Il libro è interessante.",
         "Leggo un libro."
@@ -1994,6 +2066,7 @@
       "group": "leisure",
       "word": "il film",
       "plural": "i film",
+      "ipa": "film",
       "examples": [
         "Il film è bello.",
         "Guardo un film."
@@ -2022,6 +2095,7 @@
       "group": "leisure",
       "word": "il gioco",
       "plural": "i giochi",
+      "ipa": "ˈdʒɔko",
       "examples": [
         "Il gioco è divertente.",
         "Facciamo un gioco."
@@ -2050,6 +2124,7 @@
       "group": "leisure",
       "word": "la palla",
       "plural": "le palle",
+      "ipa": "ˈpalla",
       "examples": [
         "La palla è rotonda.",
         "I bambini giocano con la palla."
@@ -2078,6 +2153,7 @@
       "group": "leisure",
       "word": "la bicicletta",
       "plural": "le biciclette",
+      "ipa": "bitʃiˈkletta",
       "examples": [
         "La bicicletta è nuova.",
         "Vado in bicicletta."
@@ -2106,6 +2182,7 @@
       "group": "leisure",
       "word": "il lago",
       "plural": "i laghi",
+      "ipa": "ˈlaɡo",
       "examples": [
         "Il lago è profondo.",
         "Nuotiamo nel lago."
@@ -2134,6 +2211,7 @@
       "group": "leisure",
       "word": "la montagna",
       "plural": "le montagne",
+      "ipa": "monˈtaɲɲa",
       "examples": [
         "La montagna è alta.",
         "Facciamo escursioni in montagna."
@@ -2162,6 +2240,7 @@
       "group": "leisure",
       "word": "la città",
       "plural": "le città",
+      "ipa": "tʃitˈta",
       "examples": [
         "La città è grande.",
         "Abito in una piccola città."
@@ -2190,6 +2269,7 @@
       "group": "leisure",
       "word": "il paese",
       "plural": "i paesi",
+      "ipa": "paˈeze",
       "examples": [
         "Il paese è bello.",
         "Vengo da un paese caldo."
@@ -2218,6 +2298,7 @@
       "group": "leisure",
       "word": "la strada",
       "plural": "le strade",
+      "ipa": "ˈstrada",
       "examples": [
         "La strada è lunga.",
         "Abito in questa strada."

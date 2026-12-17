@@ -7,6 +7,7 @@
       "id": "num_01",
       "group": "numbers",
       "word": "zero",
+      "ipa": "ˈdzɛro",
       "examples": [
         "Ho zero errori.",
         "La temperatura è zero gradi."
@@ -30,6 +31,7 @@
       "id": "num_02",
       "group": "numbers",
       "word": "uno",
+      "ipa": "ˈuno",
       "note": "davanti a un nome: un/uno/una",
       "examples": [
         "Uno, due, tre!",
@@ -54,6 +56,7 @@
       "id": "num_03",
       "group": "numbers",
       "word": "due",
+      "ipa": "ˈdue",
       "examples": [
         "Ho due figli.",
         "Due caffè, per favore."
@@ -77,6 +80,7 @@
       "id": "num_04",
       "group": "numbers",
       "word": "tre",
+      "ipa": "ˈtre",
       "examples": [
         "Siamo tre persone.",
         "Abito nella stanza tre."
@@ -100,6 +104,7 @@
       "id": "num_05",
       "group": "numbers",
       "word": "quattro",
+      "ipa": "ˈkwattro",
       "examples": [
         "Il tavolo ha quattro gambe.",
         "Vengo alle quattro."
@@ -123,6 +128,7 @@
       "id": "num_06",
       "group": "numbers",
       "word": "cinque",
+      "ipa": "ˈtʃinkwe",
       "examples": [
         "Lavoro cinque giorni a settimana.",
         "Costa cinque euro."
@@ -146,6 +152,7 @@
       "id": "num_07",
       "group": "numbers",
       "word": "sei",
+      "ipa": "ˈsɛi",
       "examples": [
         "Mio figlio ha sei anni.",
         "Mi alzo alle sei."
@@ -169,6 +176,7 @@
       "id": "num_08",
       "group": "numbers",
       "word": "sette",
+      "ipa": "ˈsɛtte",
       "examples": [
         "La settimana ha sette giorni.",
         "Mi alzo alle sette."
@@ -192,6 +200,7 @@
       "id": "num_09",
       "group": "numbers",
       "word": "otto",
+      "ipa": "ˈɔtto",
       "examples": [
         "Il corso inizia alle otto.",
         "Lavoro otto ore."
@@ -215,6 +224,7 @@
       "id": "num_10",
       "group": "numbers",
       "word": "nove",
+      "ipa": "ˈnɔve",
       "examples": [
         "Il negozio apre alle nove.",
         "Le nove sono troppo tardi."
@@ -238,6 +248,7 @@
       "id": "num_11",
       "group": "numbers",
       "word": "dieci",
+      "ipa": "ˈdjɛtʃi",
       "examples": [
         "Conto fino a dieci.",
         "Dieci minuti, per favore."
@@ -261,6 +272,7 @@
       "id": "num_12",
       "group": "numbers",
       "word": "undici",
+      "ipa": "ˈunditʃi",
       "examples": [
         "Sono le undici.",
         "Undici bambini sono qui."
@@ -284,6 +296,7 @@
       "id": "num_13",
       "group": "numbers",
       "word": "dodici",
+      "ipa": "ˈdoditʃi",
       "examples": [
         "L'anno ha dodici mesi.",
         "Sono le dodici."
@@ -307,6 +320,7 @@
       "id": "num_14",
       "group": "numbers",
       "word": "tredici",
+      "ipa": "ˈtreditʃi",
       "examples": [
         "Mio figlio ha tredici anni.",
         "Siamo tredici persone."
@@ -330,6 +344,7 @@
       "id": "num_15",
       "group": "numbers",
       "word": "venti",
+      "ipa": "ˈventi",
       "examples": [
         "Costa venti euro.",
         "Ho vent'anni."
@@ -353,6 +368,7 @@
       "id": "num_16",
       "group": "numbers",
       "word": "trenta",
+      "ipa": "ˈtrenta",
       "examples": [
         "Il mese ha trenta giorni.",
         "Ho bisogno di trenta minuti."
@@ -376,6 +392,7 @@
       "id": "num_17",
       "group": "numbers",
       "word": "cento",
+      "ipa": "ˈtʃɛnto",
       "examples": [
         "Costa cento euro.",
         "Conto fino a cento."
@@ -399,6 +416,7 @@
       "id": "num_18",
       "group": "numbers",
       "word": "mille",
+      "ipa": "ˈmille",
       "examples": [
         "Costa mille euro.",
         "Mille grazie!"
@@ -422,6 +440,7 @@
       "id": "num_19",
       "group": "numbers",
       "word": "primo",
+      "ipa": "ˈprimo",
       "note": "ordinale, si declina",
       "examples": [
         "È il mio primo giorno.",
@@ -446,6 +465,7 @@
       "id": "num_20",
       "group": "numbers",
       "word": "secondo",
+      "ipa": "seˈkondo",
       "note": "ordinale, si declina",
       "examples": [
         "Abito al secondo piano.",
@@ -470,6 +490,7 @@
       "id": "time_01",
       "group": "time",
       "word": "Che ore sono?",
+      "ipa": "ke ˈore ˈsono",
       "examples": [
         "Che ore sono?",
         "Che ore sono adesso?"
@@ -493,6 +514,7 @@
       "id": "time_02",
       "group": "time",
       "word": "le otto",
+      "ipa": "le ˈɔtto",
       "examples": [
         "Sono le otto.",
         "Il treno arriva alle otto."
@@ -516,6 +538,7 @@
       "id": "time_03",
       "group": "time",
       "word": "le otto e mezza",
+      "ipa": "le ˈɔtto e ˈmɛddza",
       "note": "= 8:30",
       "examples": [
         "Sono le otto e mezza.",
@@ -540,6 +563,7 @@
       "id": "time_04",
       "group": "time",
       "word": "le otto e un quarto",
+      "ipa": "le ˈɔtto e un ˈkwarto",
       "note": "= 8:15",
       "examples": [
         "Sono le otto e un quarto.",
@@ -564,6 +588,7 @@
       "id": "time_05",
       "group": "time",
       "word": "le nove meno un quarto",
+      "ipa": "le ˈnɔve ˈmeno un ˈkwarto",
       "note": "= 8:45",
       "examples": [
         "Sono le nove meno un quarto.",
@@ -588,6 +613,7 @@
       "id": "time_06",
       "group": "time",
       "word": "le otto in punto",
+      "ipa": "le ˈɔtto in ˈpunto",
       "note": "esattamente 8:00",
       "examples": [
         "L'appuntamento è alle otto in punto.",
@@ -612,6 +638,7 @@
       "id": "time_07",
       "group": "time",
       "word": "poco dopo le otto",
+      "ipa": "ˈpɔko ˈdopo le ˈɔtto",
       "note": "ca. 8:05",
       "examples": [
         "Sono poco dopo le otto.",
@@ -636,6 +663,7 @@
       "id": "time_08",
       "group": "time",
       "word": "poco prima delle otto",
+      "ipa": "ˈpɔko ˈprima delle ˈɔtto",
       "note": "ca. 7:55",
       "examples": [
         "Sono poco prima delle otto.",
@@ -660,6 +688,7 @@
       "id": "time_09",
       "group": "time",
       "word": "mezzogiorno",
+      "ipa": "meddzoˈdʒorno",
       "examples": [
         "È mezzogiorno.",
         "Mangiamo a mezzogiorno."
@@ -683,6 +712,7 @@
       "id": "time_10",
       "group": "time",
       "word": "mezzanotte",
+      "ipa": "meddzaˈnɔtte",
       "examples": [
         "È mezzanotte.",
         "Il treno parte a mezzanotte."
@@ -706,6 +736,7 @@
       "id": "time_11",
       "group": "time",
       "word": "di mattina",
+      "ipa": "di matˈtina",
       "note": "presto",
       "examples": [
         "Mi alzo alle sette di mattina.",
@@ -730,6 +761,7 @@
       "id": "time_12",
       "group": "time",
       "word": "di mattina",
+      "ipa": "di matˈtina",
       "note": "tarda mattinata",
       "examples": [
         "Il corso è di mattina.",
@@ -754,6 +786,7 @@
       "id": "time_13",
       "group": "time",
       "word": "a mezzogiorno",
+      "ipa": "a meddzoˈdʒorno",
       "examples": [
         "Mangiamo a mezzogiorno.",
         "A mezzogiorno la strada è piena."
@@ -777,6 +810,7 @@
       "id": "time_14",
       "group": "time",
       "word": "di pomeriggio",
+      "ipa": "di pomeriˈdʒdʒo",
       "examples": [
         "Di pomeriggio ho tempo.",
         "Studio il tedesco di pomeriggio."
@@ -800,6 +834,7 @@
       "id": "time_15",
       "group": "time",
       "word": "di sera",
+      "ipa": "di ˈsera",
       "note": "inizio serata",
       "examples": [
         "Di sera guardo la TV.",
@@ -824,6 +859,7 @@
       "id": "time_16",
       "group": "time",
       "word": "di notte",
+      "ipa": "di ˈnɔtte",
       "note": "notte fonda",
       "examples": [
         "Di notte è tranquillo.",
@@ -848,6 +884,7 @@
       "id": "time_17",
       "group": "time",
       "word": "presto",
+      "ipa": "ˈprɛsto",
       "examples": [
         "Mi alzo presto.",
         "Di mattina è ancora presto."
@@ -871,6 +908,7 @@
       "id": "time_18",
       "group": "time",
       "word": "tardi",
+      "ipa": "ˈtardi",
       "examples": [
         "È già tardi.",
         "Torno a casa tardi."
@@ -894,6 +932,7 @@
       "id": "weekday_01",
       "group": "days",
       "word": "lunedì",
+      "ipa": "luneˈdi",
       "examples": [
         "Oggi è lunedì.",
         "Lunedì ho un appuntamento."
@@ -917,6 +956,7 @@
       "id": "weekday_02",
       "group": "days",
       "word": "martedì",
+      "ipa": "marteˈdi",
       "examples": [
         "Domani è martedì.",
         "Martedì lavoro."
@@ -940,6 +980,7 @@
       "id": "weekday_03",
       "group": "days",
       "word": "mercoledì",
+      "ipa": "merkoleˈdi",
       "examples": [
         "Oggi è mercoledì.",
         "Mercoledì c'è il corso."
@@ -963,6 +1004,7 @@
       "id": "weekday_04",
       "group": "days",
       "word": "giovedì",
+      "ipa": "dʒoveˈdi",
       "examples": [
         "L'appuntamento è giovedì.",
         "Giovedì vado a nuotare."
@@ -986,6 +1028,7 @@
       "id": "weekday_05",
       "group": "days",
       "word": "venerdì",
+      "ipa": "venerˈdi",
       "examples": [
         "Venerdì ho finito di lavorare.",
         "Venerdì è il mio giorno preferito."
@@ -1009,6 +1052,7 @@
       "id": "weekday_06",
       "group": "days",
       "word": "sabato",
+      "ipa": "ˈsabato",
       "examples": [
         "Sabato faccio la spesa.",
         "Il sabato dormo fino a tardi."
@@ -1032,6 +1076,7 @@
       "id": "weekday_07",
       "group": "days",
       "word": "domenica",
+      "ipa": "doˈmenika",
       "examples": [
         "Domenica visito la mia famiglia.",
         "La domenica è tutto chiuso."
@@ -1055,6 +1100,7 @@
       "id": "weekday_08",
       "group": "days",
       "word": "il fine settimana",
+      "ipa": "il ˈfine settiˈmana",
       "examples": [
         "Nel fine settimana sono libero.",
         "Buon fine settimana!"
@@ -1078,6 +1124,7 @@
       "id": "weekday_09",
       "group": "days",
       "word": "il giorno feriale",
+      "ipa": "il ˈdʒorno feˈrjale",
       "examples": [
         "Nei giorni feriali lavoro.",
         "Nei giorni feriali c'è rumore qui."
@@ -1101,6 +1148,7 @@
       "id": "weekday_10",
       "group": "days",
       "word": "il giorno festivo",
+      "ipa": "il ˈdʒorno feˈstivo",
       "examples": [
         "Oggi è un giorno festivo.",
         "Nel giorno festivo sono libero."
@@ -1124,6 +1172,7 @@
       "id": "weekday_11",
       "group": "days",
       "word": "la vita quotidiana",
+      "ipa": "la ˈvita kwotiˈdjana",
       "examples": [
         "Nella vita quotidiana ho poco tempo.",
         "La vita quotidiana a volte è stressante."
@@ -1147,6 +1196,7 @@
       "id": "month_01",
       "group": "months",
       "word": "gennaio",
+      "ipa": "dʒenˈnajo",
       "examples": [
         "A gennaio fa freddo.",
         "Il mio compleanno è a gennaio."
@@ -1170,6 +1220,7 @@
       "id": "month_02",
       "group": "months",
       "word": "febbraio",
+      "ipa": "febˈbrajo",
       "examples": [
         "A febbraio c'è il carnevale.",
         "Febbraio ha 28 giorni."
@@ -1193,6 +1244,7 @@
       "id": "month_03",
       "group": "months",
       "word": "marzo",
+      "ipa": "ˈmartso",
       "examples": [
         "A marzo inizia la primavera.",
         "Il mio corso inizia a marzo."
@@ -1216,6 +1268,7 @@
       "id": "month_04",
       "group": "months",
       "word": "aprile",
+      "ipa": "aˈprile",
       "examples": [
         "Ad aprile piove spesso.",
         "Pesce d'aprile!"
@@ -1239,6 +1292,7 @@
       "id": "month_05",
       "group": "months",
       "word": "maggio",
+      "ipa": "ˈmaddʒo",
       "examples": [
         "A maggio è bello.",
         "Maggio ha 31 giorni."
@@ -1262,6 +1316,7 @@
       "id": "month_06",
       "group": "months",
       "word": "giugno",
+      "ipa": "ˈdʒuɲɲo",
       "examples": [
         "A giugno arriva l'estate.",
         "Le mie vacanze sono a giugno."
@@ -1285,6 +1340,7 @@
       "id": "month_07",
       "group": "months",
       "word": "luglio",
+      "ipa": "ˈluʎʎo",
       "examples": [
         "A luglio fa caldo.",
         "Le vacanze sono a luglio."
@@ -1308,6 +1364,7 @@
       "id": "month_08",
       "group": "months",
       "word": "agosto",
+      "ipa": "aˈɡosto",
       "examples": [
         "Ad agosto andiamo al mare.",
         "Agosto è caldo."
@@ -1331,6 +1388,7 @@
       "id": "month_09",
       "group": "months",
       "word": "settembre",
+      "ipa": "setˈtɛmbre",
       "examples": [
         "A settembre inizia la scuola.",
         "L'autunno inizia a settembre."
@@ -1354,6 +1412,7 @@
       "id": "month_10",
       "group": "months",
       "word": "ottobre",
+      "ipa": "otˈtobre",
       "examples": [
         "Ad ottobre c'è l'Oktoberfest.",
         "Le foglie cadono ad ottobre."
@@ -1377,6 +1436,7 @@
       "id": "month_11",
       "group": "months",
       "word": "novembre",
+      "ipa": "noˈvɛmbre",
       "examples": [
         "A novembre è grigio.",
         "Novembre è freddo."
@@ -1400,6 +1460,7 @@
       "id": "month_12",
       "group": "months",
       "word": "dicembre",
+      "ipa": "diˈtʃɛmbre",
       "examples": [
         "A dicembre è Natale.",
         "Dicembre è il mio mese preferito."
@@ -1423,6 +1484,7 @@
       "id": "season_01",
       "group": "seasons",
       "word": "la primavera",
+      "ipa": "la primaˈvɛra",
       "examples": [
         "La primavera è arrivata.",
         "In primavera fioriscono i fiori."
@@ -1446,6 +1508,7 @@
       "id": "season_02",
       "group": "seasons",
       "word": "l'estate",
+      "ipa": "leˈstate",
       "examples": [
         "L'estate è calda.",
         "In estate andiamo a nuotare."
@@ -1469,6 +1532,7 @@
       "id": "season_03",
       "group": "seasons",
       "word": "l'autunno",
+      "ipa": "lautˈunno",
       "examples": [
         "L'autunno è colorato.",
         "In autunno piove spesso."
@@ -1492,6 +1556,7 @@
       "id": "season_04",
       "group": "seasons",
       "word": "l'inverno",
+      "ipa": "linˈvɛrno",
       "examples": [
         "L'inverno è freddo.",
         "In inverno nevica."
@@ -1515,6 +1580,7 @@
       "id": "season_05",
       "group": "seasons",
       "word": "in primavera",
+      "ipa": "in primaˈvɛra",
       "note": "in + stagione, senza articolo",
       "examples": [
         "In primavera fa caldo.",
@@ -1539,6 +1605,7 @@
       "id": "season_06",
       "group": "seasons",
       "word": "in estate",
+      "ipa": "in eˈstate",
       "note": "in + stagione, senza articolo",
       "examples": [
         "In estate andiamo al mare.",
@@ -1563,6 +1630,7 @@
       "id": "season_07",
       "group": "seasons",
       "word": "in autunno",
+      "ipa": "in auˈtunno",
       "note": "in + stagione, senza articolo",
       "examples": [
         "In autunno le foglie sono colorate.",
@@ -1587,6 +1655,7 @@
       "id": "season_08",
       "group": "seasons",
       "word": "in inverno",
+      "ipa": "in inˈvɛrno",
       "note": "in + stagione, senza articolo",
       "examples": [
         "In inverno fa buio presto.",
@@ -1611,6 +1680,7 @@
       "id": "color_01",
       "group": "colors",
       "word": "rosso",
+      "ipa": "ˈrosso",
       "note": "aggettivo di colore, si declina",
       "examples": [
         "La rosa è rossa.",
@@ -1635,6 +1705,7 @@
       "id": "color_02",
       "group": "colors",
       "word": "blu",
+      "ipa": "blu",
       "note": "aggettivo di colore, invariabile",
       "examples": [
         "Il cielo è blu.",
@@ -1659,6 +1730,7 @@
       "id": "color_03",
       "group": "colors",
       "word": "giallo",
+      "ipa": "ˈdʒallo",
       "note": "aggettivo di colore, si declina",
       "examples": [
         "Il sole è giallo.",
@@ -1683,6 +1755,7 @@
       "id": "color_04",
       "group": "colors",
       "word": "verde",
+      "ipa": "ˈvɛrde",
       "note": "aggettivo di colore, invariabile",
       "examples": [
         "L'erba è verde.",
@@ -1707,6 +1780,7 @@
       "id": "color_05",
       "group": "colors",
       "word": "nero",
+      "ipa": "ˈnero",
       "note": "aggettivo di colore, si declina",
       "examples": [
         "Il caffè è nero.",
@@ -1731,6 +1805,7 @@
       "id": "color_06",
       "group": "colors",
       "word": "bianco",
+      "ipa": "ˈbjanko",
       "note": "aggettivo di colore, si declina",
       "examples": [
         "La neve è bianca.",
@@ -1755,6 +1830,7 @@
       "id": "color_07",
       "group": "colors",
       "word": "grigio",
+      "ipa": "ˈɡridʒo",
       "note": "aggettivo di colore, si declina",
       "examples": [
         "Il cielo è grigio.",
@@ -1779,6 +1855,7 @@
       "id": "color_08",
       "group": "colors",
       "word": "marrone",
+      "ipa": "marˈrone",
       "note": "aggettivo di colore, si declina",
       "examples": [
         "Il tavolo è marrone.",
@@ -1803,6 +1880,7 @@
       "id": "color_09",
       "group": "colors",
       "word": "arancione",
+      "ipa": "aranˈtʃone",
       "note": "aggettivo di colore, invariabile",
       "examples": [
         "L'arancia è arancione.",
@@ -1827,6 +1905,7 @@
       "id": "color_10",
       "group": "colors",
       "word": "rosa",
+      "ipa": "ˈrɔza",
       "note": "aggettivo di colore, invariabile",
       "examples": [
         "Il vestito è rosa.",
@@ -1851,6 +1930,7 @@
       "id": "color_11",
       "group": "colors",
       "word": "viola",
+      "ipa": "ˈvjɔla",
       "note": "aggettivo di colore, invariabile",
       "examples": [
         "Il fiore è viola.",
@@ -1875,6 +1955,7 @@
       "id": "color_12",
       "group": "colors",
       "word": "il colore",
+      "ipa": "il koˈlore",
       "examples": [
         "Quale colore ti piace?",
         "Il blu è il mio colore preferito."
@@ -1898,6 +1979,7 @@
       "id": "prep_01",
       "group": "prepositions",
       "word": "in",
+      "ipa": "in",
       "note": "luogo all'interno",
       "examples": [
         "Sono a scuola.",
@@ -1922,6 +2004,7 @@
       "id": "prep_02",
       "group": "prepositions",
       "word": "su",
+      "ipa": "su",
       "note": "luogo su superficie verticale",
       "examples": [
         "Il quadro è sul muro.",
@@ -1946,6 +2029,7 @@
       "id": "prep_03",
       "group": "prepositions",
       "word": "su",
+      "ipa": "su",
       "note": "luogo sopra",
       "examples": [
         "Il libro è sul tavolo.",
@@ -1970,6 +2054,7 @@
       "id": "prep_04",
       "group": "prepositions",
       "word": "sotto",
+      "ipa": "ˈsotto",
       "note": "luogo sotto",
       "examples": [
         "Il gatto è sotto il tavolo.",
@@ -1994,6 +2079,7 @@
       "id": "prep_05",
       "group": "prepositions",
       "word": "sopra",
+      "ipa": "ˈsopra",
       "note": "luogo sopra",
       "examples": [
         "La lampada è sopra il tavolo.",
@@ -2018,6 +2104,7 @@
       "id": "prep_06",
       "group": "prepositions",
       "word": "davanti a",
+      "ipa": "daˈvanti a",
       "note": "luogo davanti",
       "examples": [
         "Sto davanti alla porta.",
@@ -2042,6 +2129,7 @@
       "id": "prep_07",
       "group": "prepositions",
       "word": "dietro",
+      "ipa": "ˈdjɛtro",
       "note": "luogo dietro",
       "examples": [
         "Il giardino è dietro la casa.",
@@ -2066,6 +2154,7 @@
       "id": "prep_08",
       "group": "prepositions",
       "word": "accanto a",
+      "ipa": "akˈkanto a",
       "note": "luogo accanto",
       "examples": [
         "La panchina è accanto all'albero.",
@@ -2090,6 +2179,7 @@
       "id": "prep_09",
       "group": "prepositions",
       "word": "tra",
+      "ipa": "tra",
       "note": "luogo tra",
       "examples": [
         "Il libro è tra i CD.",
@@ -2114,6 +2204,7 @@
       "id": "prep_10",
       "group": "prepositions",
       "word": "con",
+      "ipa": "kon",
       "note": "compagnia",
       "examples": [
         "Vado al cinema con il mio amico.",
@@ -2138,6 +2229,7 @@
       "id": "prep_11",
       "group": "prepositions",
       "word": "senza",
+      "ipa": "ˈsɛntsa",
       "note": "assenza",
       "examples": [
         "Bevo il caffè senza zucchero.",
@@ -2162,6 +2254,7 @@
       "id": "prep_12",
       "group": "prepositions",
       "word": "da",
+      "ipa": "da",
       "note": "da qualcuno / in un'azienda",
       "examples": [
         "Abito dai miei genitori.",
@@ -2186,6 +2279,7 @@
       "id": "prep_13",
       "group": "prepositions",
       "word": "a",
+      "ipa": "a",
       "note": "direzione",
       "examples": [
         "Vado a piedi.",
@@ -2210,6 +2304,7 @@
       "id": "prep_14",
       "group": "prepositions",
       "word": "da",
+      "ipa": "da",
       "note": "origine",
       "examples": [
         "Vengo dal lavoro.",
@@ -2234,6 +2329,7 @@
       "id": "prep_15",
       "group": "prepositions",
       "word": "a / dopo",
+      "ipa": "a / ˈdopo",
       "note": "a (città/paesi), dopo (tempo)",
       "examples": [
         "Viaggio a Berlino.",
@@ -2258,6 +2354,7 @@
       "id": "prep_16",
       "group": "prepositions",
       "word": "da",
+      "ipa": "da",
       "note": "origine",
       "examples": [
         "Vengo dalla Spagna.",
@@ -2282,6 +2379,7 @@
       "id": "prep_17",
       "group": "prepositions",
       "word": "da",
+      "ipa": "da",
       "note": "da + durata",
       "examples": [
         "Studio il tedesco da un anno.",
@@ -2306,6 +2404,7 @@
       "id": "prep_18",
       "group": "prepositions",
       "word": "per",
+      "ipa": "per",
       "note": "scopo / beneficio",
       "examples": [
         "Il regalo è per te.",
@@ -2330,6 +2429,7 @@
       "id": "qword_01",
       "group": "question_words",
       "word": "chi",
+      "ipa": "ki",
       "note": "persone",
       "examples": [
         "Chi è?",
@@ -2354,6 +2454,7 @@
       "id": "qword_02",
       "group": "question_words",
       "word": "che cosa",
+      "ipa": "ke ˈkɔza",
       "note": "cose",
       "examples": [
         "Che cosa è?",
@@ -2378,6 +2479,7 @@
       "id": "qword_03",
       "group": "question_words",
       "word": "dove",
+      "ipa": "ˈdove",
       "note": "luogo",
       "examples": [
         "Dove abiti?",
@@ -2402,6 +2504,7 @@
       "id": "qword_04",
       "group": "question_words",
       "word": "quando",
+      "ipa": "ˈkwando",
       "note": "tempo",
       "examples": [
         "Quando vieni?",
@@ -2426,6 +2529,7 @@
       "id": "qword_05",
       "group": "question_words",
       "word": "come",
+      "ipa": "ˈkome",
       "note": "modo",
       "examples": [
         "Come stai?",
@@ -2450,6 +2554,7 @@
       "id": "qword_06",
       "group": "question_words",
       "word": "perché",
+      "ipa": "perˈke",
       "note": "motivo",
       "examples": [
         "Perché studi il tedesco?",
@@ -2474,6 +2579,7 @@
       "id": "qword_07",
       "group": "question_words",
       "word": "da dove",
+      "ipa": "da ˈdove",
       "note": "origine",
       "examples": [
         "Da dove vieni?",
@@ -2498,6 +2604,7 @@
       "id": "qword_08",
       "group": "question_words",
       "word": "dove",
+      "ipa": "ˈdove",
       "note": "destinazione (con verbo di movimento)",
       "examples": [
         "Dove vai?",
@@ -2522,6 +2629,7 @@
       "id": "qword_09",
       "group": "question_words",
       "word": "quanto",
+      "ipa": "ˈkwanto",
       "note": "quantità (singolare)",
       "examples": [
         "Quanto costa?",
@@ -2546,6 +2654,7 @@
       "id": "qword_10",
       "group": "question_words",
       "word": "quanti",
+      "ipa": "ˈkwanti",
       "note": "quantità (plurale)",
       "examples": [
         "Quanti figli hai?",
@@ -2570,6 +2679,7 @@
       "id": "qword_11",
       "group": "question_words",
       "word": "quale",
+      "ipa": "ˈkwale",
       "note": "scelta",
       "examples": [
         "Quale treno va a Berlino?",
@@ -2594,6 +2704,7 @@
       "id": "qword_12",
       "group": "question_words",
       "word": "quanto tempo",
+      "ipa": "ˈkwanto ˈtɛmpo",
       "note": "durata",
       "examples": [
         "Da quanto tempo studi il tedesco?",
@@ -2618,6 +2729,7 @@
       "id": "qword_13",
       "group": "question_words",
       "word": "quanto spesso",
+      "ipa": "ˈkwanto ˈspesso",
       "note": "frequenza",
       "examples": [
         "Quanto spesso vai al cinema?",
@@ -2642,6 +2754,7 @@
       "id": "qword_14",
       "group": "question_words",
       "word": "quanti anni",
+      "ipa": "ˈkwanti ˈanni",
       "note": "età",
       "examples": [
         "Quanti anni hai?",
@@ -2666,6 +2779,7 @@
       "id": "poss_01",
       "group": "possessives",
       "word": "mio",
+      "ipa": "ˈmio",
       "note": "io → mio (masc. sg.)",
       "examples": [
         "Questo è mio fratello.",
@@ -2690,6 +2804,7 @@
       "id": "poss_02",
       "group": "possessives",
       "word": "tuo",
+      "ipa": "ˈtuo",
       "note": "tu → tuo (masc. sg.)",
       "examples": [
         "È tuo questo libro?",
@@ -2714,6 +2829,7 @@
       "id": "poss_03",
       "group": "possessives",
       "word": "suo",
+      "ipa": "ˈsuo",
       "note": "lui → suo (masc. sg.)",
       "examples": [
         "Questo è suo padre.",
@@ -2738,6 +2854,7 @@
       "id": "poss_04",
       "group": "possessives",
       "word": "suo",
+      "ipa": "ˈsuo",
       "note": "lei → suo (masc. sg.)",
       "examples": [
         "Questo è suo fratello.",
@@ -2762,6 +2879,7 @@
       "id": "poss_05",
       "group": "possessives",
       "word": "nostro",
+      "ipa": "ˈnɔstro",
       "note": "noi → nostro",
       "examples": [
         "Questa è la nostra casa.",
@@ -2786,6 +2904,7 @@
       "id": "poss_06",
       "group": "possessives",
       "word": "vostro",
+      "ipa": "ˈvɔstro",
       "note": "voi → vostro",
       "examples": [
         "È vostro questo cane?",
@@ -2810,6 +2929,7 @@
       "id": "poss_07",
       "group": "possessives",
       "word": "loro",
+      "ipa": "ˈlɔro",
       "note": "loro → loro (invariabile)",
       "examples": [
         "Questa è la loro casa.",
@@ -2834,6 +2954,7 @@
       "id": "poss_08",
       "group": "possessives",
       "word": "Suo",
+      "ipa": "ˈsuo",
       "note": "Lei (formale) → Suo",
       "examples": [
         "È Suo questo cappotto?",
@@ -2858,6 +2979,7 @@
       "id": "poss_09",
       "group": "possessives",
       "word": "mia",
+      "ipa": "ˈmia",
       "note": "io → mia (femm. sg.)",
       "examples": [
         "Mia madre è medico.",
@@ -2882,6 +3004,7 @@
       "id": "poss_10",
       "group": "possessives",
       "word": "tua",
+      "ipa": "ˈtua",
       "note": "tu → tua (femm. sg.)",
       "examples": [
         "La tua borsa è bella.",
@@ -2906,6 +3029,7 @@
       "id": "poss_11",
       "group": "possessives",
       "word": "sua",
+      "ipa": "ˈsua",
       "note": "lui → sua (femm. sg.)",
       "examples": [
         "Sua sorella è simpatica.",
@@ -2930,6 +3054,7 @@
       "id": "poss_12",
       "group": "possessives",
       "word": "sua",
+      "ipa": "ˈsua",
       "note": "femm./plur. : sua/sue + nome",
       "examples": [
         "Sua figlia va a scuola.",
