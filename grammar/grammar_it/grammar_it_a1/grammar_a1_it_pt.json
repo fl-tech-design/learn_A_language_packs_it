@@ -1,0 +1,1794 @@
+{
+ "schema_version": "2.0.0",
+ "content_version": "0.1.0",
+ "generated": "2026-12-19",
+ "framework": "CEFR",
+ "direction": {
+  "l1": "it",
+  "l2": "pt"
+ },
+ "ui_languages": [
+  "it"
+ ],
+ "l1_variant": "it-IT",
+ "l2_variant": "pt-PT",
+ "content_status": "draft",
+ "review": {
+  "status": "draft",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "sources": [
+   "CEFR A1 descriptors",
+   "CIPLE (Certificado Inicial de Português Língua Estrangeira)",
+   "Quadro de Referência para o Ensino Português no Estrangeiro"
+  ]
+ },
+ "field_docs": {
+  "id": "stabil, eindeutig, nie wiederverwenden. Empfehlung: L2-Präfix, z. B. gr_a1_pt_syn_001 (Fortschritts-Schlüssel)",
+  "level": "CEFR-Stufe, z. B. A1",
+  "category": "ID einer Kategorie aus categories",
+  "order": "Sortierung innerhalb der Kategorie, in 10er-Schritten",
+  "title": "UI-Titel, keyed by ui_languages",
+  "summary": "Ein Satz für die Listenansicht, keyed by ui_languages",
+  "explanation": "Ausführliche Erklärung, keyed by ui_languages",
+  "contrast": "Kernunterschied L1 - L2, keyed by ui_languages",
+  "examples": "Liste aus {l1, l2, hint?}; hint keyed by ui_languages",
+  "pitfall": "{wrong, correct, why}; wrong/correct in L2, why keyed by ui_languages",
+  "quick_check": "{task (ui_languages), solution (L2), accepted (L2, optional)}",
+  "prerequisites": "optional, IDs von Blöcken, die vorher gelesen sein sollten",
+  "exam_focus": "optional, Prüfungshinweis, keyed by ui_languages",
+  "tags": "freie Schlagworte für Filter/Suche"
+ },
+ "levels": [
+  "A1"
+ ],
+ "levels_info": [
+  {
+   "level": "A1",
+   "title": {
+    "it": "Primi passi",
+    "pt": "Primeiros passos"
+   },
+   "can_do": {
+    "it": "Comprendere e costruire frasi semplici su di sé e sulla vita quotidiana.",
+    "pt": "Compreender e construir frases simples sobre si próprio e a vida quotidiana."
+   },
+   "exams": [
+    "CIPLE",
+    "CEFR A1"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": "sentence_structure",
+   "order": 1,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Struttura della frase e ordine delle parole",
+    "pt": "Estrutura da frase e ordem das palavras"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "verbs_tenses",
+   "order": 2,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Verbi e tempi",
+    "pt": "Verbos e tempos"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "be_and_have",
+   "order": 3,
+   "scope": "pt",
+   "parent": "verbs_tenses",
+   "title": {
+    "it": "ser, estar e ter",
+    "pt": "ser, estar e ter"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "modal_verbs",
+   "order": 4,
+   "scope": "shared",
+   "parent": "verbs_tenses",
+   "title": {
+    "it": "Verbi modali",
+    "pt": "Verbos modais"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "questions_negation",
+   "order": 5,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Domande e negazione",
+    "pt": "Perguntas e negação"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "nouns_articles",
+   "order": 6,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Sostantivi e articoli",
+    "pt": "Substantivos e artigos"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "determiners_quantifiers",
+   "order": 7,
+   "scope": "shared",
+   "parent": "nouns_articles",
+   "title": {
+    "it": "Determinativi e quantificatori",
+    "pt": "Determinantes e quantificadores"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "pronouns",
+   "order": 8,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Pronomi",
+    "pt": "Pronomes"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "adjectives_adverbs",
+   "order": 9,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Aggettivi, avverbi e comparativi",
+    "pt": "Adjetivos, advérbios e comparativos"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "prepositions",
+   "order": 10,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Preposizioni",
+    "pt": "Preposições"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "conjunctions",
+   "order": 11,
+   "scope": "shared",
+   "parent": "sentence_structure",
+   "title": {
+    "it": "Congiunzioni",
+    "pt": "Conjunções"
+   },
+   "levels": [
+    "A1"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "gr_a1_pt_syn_001",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 10,
+   "title": {
+    "it": "Pronomenstellung: Enklise im Portugiesischen",
+    "pt": "Colocação pronominal: ênclise em português"
+   },
+   "summary": {
+    "it": "Italienisch setzt das Pronomen vor das Verb, Portugiesisch oft dahinter.",
+    "pt": "O italiano coloca o pronome antes do verbo, o português muitas vezes coloca-o depois."
+   },
+   "explanation": {
+    "it": "Im Italienischen stehen unbetonte Objektpronomen meist vor dem konjugierten Verb: 'Lo vedo'. Im europäischen Portugiesisch ist die Grundstellung die Enklise, das Pronomen wird mit einem Bindestrich an das Verb angehängt: 'Vejo-o'. Das gilt für normale Aussagesätze am Satzanfang oder nach Kommas.",
+    "pt": "Em italiano, os pronomes átonos ficam geralmente antes do verbo conjugado: 'Lo vedo'. No português europeu, a posição padrão é a ênclise, em que o pronome se liga ao verbo por um hífen: 'Vejo-o'. Isto aplica-se a frases afirmativas normais no início da frase ou após vírgulas."
+   },
+   "contrast": {
+    "it": "Italienisch: Pronomen vor dem Verb (Lo vedo). Portugiesisch: Pronomen nach dem Verb mit Bindestrich (Vejo-o).",
+    "pt": "Italiano: pronome antes do verbo (Lo vedo). Português: pronome depois do verbo com hífen (Vejo-o)."
+   },
+   "examples": [
+    {
+     "l1": "Lo vedo.",
+     "l2": "Vejo-o.",
+     "hint": {
+      "it": "Pronomen vor dem Verb",
+      "pt": "pronome depois do verbo"
+     }
+    },
+    {
+     "l1": "Mi chiamo Marco.",
+     "l2": "Chamo-me Marco.",
+     "hint": {
+      "it": "Reflexivpronomen",
+      "pt": "pronome reflexo"
+     }
+    },
+    {
+     "l1": "Ti amo.",
+     "l2": "Amo-te.",
+     "hint": {
+      "it": "Direktes Objekt",
+      "pt": "objeto direto"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Eu o vejo.",
+    "correct": "Vejo-o.",
+    "why": {
+     "it": "Im europäischen Portugiesisch darf ein Satz nicht mit einem unbetonten Pronomen beginnen. Das Verb muss zuerst kommen.",
+     "pt": "No português europeu, uma frase não pode começar com um pronome átono. O verbo tem de vir primeiro."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Übersetze: 'Ich höre dich.'",
+     "pt": "Traduz: 'Ich höre dich.'"
+    },
+    "solution": "Ouço-te.",
+    "accepted": [
+     "Eu ouço-te."
+    ]
+   },
+   "tags": [
+    "word_order",
+    "clitics",
+    "enclisis"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_syn_002",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 20,
+   "title": {
+    "it": "Es gibt: 'haver' statt 'esserci'",
+    "pt": "Haver: o verbo impessoal"
+   },
+   "summary": {
+    "it": "Für 'es gibt' nutzt Portugiesisch 'haver' in der 3. Person Singular.",
+    "pt": "Para 'es gibt', o português usa 'haver' na 3.ª pessoa do singular."
+   },
+   "explanation": {
+    "it": "Das Italienische verwendet 'esserci' (c'è, ci sono), das sich in der Zahl anpasst. Das Portugiesische nutzt für 'es gibt' das Verb 'haver'. Wichtig: 'haver' in dieser Bedeutung ist unpersönlich und bleibt immer in der 3. Person Singular, auch wenn das folgende Nomen im Plural steht.",
+    "pt": "O italiano usa 'esserci' (c'è, ci sono), que concorda em número. O português usa o verbo 'haver' para 'es gibt'. Importante: 'haver' neste sentido é impessoal e fica sempre na 3.ª pessoa do singular, mesmo que o substantivo seguinte esteja no plural."
+   },
+   "contrast": {
+    "it": "Italienisch: c'è / ci sono (Singular/Plural). Portugiesisch: immer 'há' (unpersönlich, Singular).",
+    "pt": "Italiano: c'è / ci sono (singular/plural). Português: sempre 'há' (impessoal, singular)."
+   },
+   "examples": [
+    {
+     "l1": "C'è un libro.",
+     "l2": "Há um livro."
+    },
+    {
+     "l1": "Ci sono due macchine.",
+     "l2": "Há dois carros.",
+     "hint": {
+      "it": "Pluralobjekt, aber 'há'",
+      "pt": "objeto no plural, mas 'há'"
+     }
+    },
+    {
+     "l1": "C'è molta gente.",
+     "l2": "Há muita gente."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Hão due macchine.",
+    "correct": "Há dois carros.",
+    "why": {
+     "it": "'haver' im Sinne von 'es gibt' wird nie in den Plural gesetzt. Man sagt nicht 'hão'.",
+     "pt": "'haver' no sentido de 'existir' nunca vai para o plural. Não se diz 'hão'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Übersetze: 'Es gibt drei Katzen.'",
+     "pt": "Traduz: 'Es gibt drei Katzen.'"
+    },
+    "solution": "Há três gatos."
+   },
+   "prerequisites": [
+    "gr_a1_pt_syn_001"
+   ],
+   "tags": [
+    "existential",
+    "haver",
+    "impersonal"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_syn_003",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 30,
+   "title": {
+    "it": "Imperativ: Verneinung mit Konjunktiv",
+    "pt": "Imperativo: negação com conjuntivo"
+   },
+   "summary": {
+    "it": "Der bejahte Imperativ ist ähnlich, aber der verneinte nutzt den Konjunktiv.",
+    "pt": "O imperativo afirmativo é semelhante, mas o negativo usa o conjuntivo."
+   },
+   "explanation": {
+    "it": "Der bejahte Imperativ für 'tu' wird im Portugiesischen aus der 3. Person Singular Präsens gebildet: 'fala' (parla). Doch Achtung bei der Verneinung: Während das Italienische den Infinitiv nutzt ('Non parlare!'), verlangt das Portugiesische den Konjunktiv Präsens ('Não fales!').",
+    "pt": "O imperativo afirmativo para 'tu' forma-se a partir da 3.ª pessoa do singular do presente: 'fala' (parla). Mas atenção na negação: enquanto o italiano usa o infinitivo ('Non parlare!'), o português exige o presente do conjuntivo ('Não fales!')."
+   },
+   "contrast": {
+    "it": "Italienisch: Non parlare! (Infinitiv). Portugiesisch: Não fales! (Konjunktiv).",
+    "pt": "Italiano: Non parlare! (Infinitivo). Português: Não fales! (Conjuntivo)."
+   },
+   "examples": [
+    {
+     "l1": "Parla!",
+     "l2": "Fala!"
+    },
+    {
+     "l1": "Non parlare!",
+     "l2": "Não fales!",
+     "hint": {
+      "it": "Verneinung mit Konjunktiv",
+      "pt": "negação com conjuntivo"
+     }
+    },
+    {
+     "l1": "Non mangiare!",
+     "l2": "Não comas!"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Não falar!",
+    "correct": "Não fales!",
+    "why": {
+     "it": "Der verneinte Imperativ für 'tu' benutzt nicht den Infinitiv, sondern die Konjunktivform auf '-es' (bei -ar Verben).",
+     "pt": "O imperativo negativo para 'tu' não usa o infinitivo, mas sim a forma do conjuntivo em '-es' (nos verbos em -ar)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Übersetze: 'Trink nicht!' (tu)",
+     "pt": "Traduz: 'Trink nicht!' (tu)"
+    },
+    "solution": "Não bebas!"
+   },
+   "tags": [
+    "imperative",
+    "subjunctive",
+    "negation"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_con_001",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 10,
+   "title": {
+    "it": "e, mas, ou, porque: Wortstellung bleibt",
+    "pt": "e, mas, ou, porque: a ordem mantém-se"
+   },
+   "summary": {
+    "it": "Die wichtigsten Konjunktionen sind fast identisch, 'porque' ändert die Wortstellung nicht.",
+    "pt": "As conjunções principais são quase idênticas, 'porque' não altera a ordem das palavras."
+   },
+   "explanation": {
+    "it": "Die Verbindungswörter 'e' (und), 'mas' (aber), 'ou' (oder) und 'porque' (weil) sehen dem Italienischen sehr ähnlich ('e', 'ma', 'o', 'perché'). Genau wie im Italienischen ändert 'porque' die normale Subjekt-Verb-Objekt-Reihenfolge nicht. Das Verb steht nicht am Ende.",
+    "pt": "As palavras de ligação 'e', 'mas', 'ou' e 'porque' são muito parecidas com o italiano ('e', 'ma', 'o', 'perché'). Tal como em italiano, 'porque' não altera a ordem normal de sujeito-verbo-objeto. O verbo não vai para o fim."
+   },
+   "contrast": {
+    "it": "Italienisch/Portugiesisch: perché / porque + normaler Satz (kein Verb am Ende).",
+    "pt": "Italiano/Português: perché / porque + frase normal (verbo não vai para o fim)."
+   },
+   "examples": [
+    {
+     "l1": "Sono stanco ma felice.",
+     "l2": "Estou cansado mas feliz."
+    },
+    {
+     "l1": "Studio perché mi piace.",
+     "l2": "Estudo porque gosto."
+    },
+    {
+     "l1": "Mangio una mela o una pera.",
+     "l2": "Como uma maçã ou uma pera."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Estudo porque gosto di.",
+    "correct": "Estudo porque gosto.",
+    "why": {
+     "it": "Das italienische 'perché di' wird nicht übertragen. 'porque' verbindet direkt ganze Sätze.",
+     "pt": "O italiano 'perché di' não se traduz assim. 'porque' liga diretamente orações."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Übersetze: 'Ich bleibe zu Hause, weil es regnet.'",
+     "pt": "Traduz: 'Ich bleibe zu Hause, weil es regnet.'"
+    },
+    "solution": "Fico em casa porque chove."
+   },
+   "tags": [
+    "conjunctions",
+    "word_order",
+    "porque"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_vrb_001",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 10,
+   "title": {
+    "it": "Presente: -ar, -er, -ir statt -are, -ere, -ire",
+    "pt": "Presente: -ar, -er, -ir"
+   },
+   "summary": {
+    "it": "Die Endungen sind dem Italienischen sehr ähnlich, aber das 'e' am Ende fällt weg.",
+    "pt": "As terminações são muito parecidas com o italiano, mas o 'e' final cai."
+   },
+   "explanation": {
+    "it": "Das portugiesische Präsens funktioniert wie das italienische Presente. Die Infinitive enden jedoch auf -ar, -er, -ir (ohne das italienische 'e' am Ende: parlare -> falar). Die Konjugation für 'eu' endet oft auf -o, für 'tu' auf -s. Achtung: Das 'c' und 'g' verändern sich vor 'e' und 'i' wie im Italienischen (ficar -> fico).",
+    "pt": "O presente do indicativo português funciona como o presente italiano. Os infinitivos terminam em -ar, -er, -ir (sem o 'e' final do italiano: parlare -> falar). A conjugação para 'eu' termina geralmente em -o, para 'tu' em -s. Atenção: o 'c' e o 'g' alteram-se antes de 'e' e 'i' como em italiano (ficar -> fico)."
+   },
+   "contrast": {
+    "it": "Italienisch: parlare, io parlo. Portugiesisch: falar, eu falo.",
+    "pt": "Italiano: parlare, io parlo. Português: falar, eu falo."
+   },
+   "examples": [
+    {
+     "l1": "Io parlo.",
+     "l2": "Eu falo."
+    },
+    {
+     "l1": "Tu mangi.",
+     "l2": "Tu comes.",
+     "hint": {
+      "it": "tu-Form mit -s",
+      "pt": "forma 'tu' com -s"
+     }
+    },
+    {
+     "l1": "Lui parte.",
+     "l2": "Ele parte."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Eu parlare.",
+    "correct": "Eu falo.",
+    "why": {
+     "it": "Das italienische 'e' am Ende des Infinitivs existiert im Portugiesischen nicht. Der Infinitiv ist 'falar'.",
+     "pt": "O 'e' final do infinitivo italiano não existe em português. O infinitivo é 'falar'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Konjugiere 'cantare' für 'eu':",
+     "pt": "Conjuga 'cantare' para 'eu':"
+    },
+    "solution": "canto",
+    "accepted": [
+     "Eu canto"
+    ]
+   },
+   "tags": [
+    "present_simple",
+    "infinitive",
+    "conjugation"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_vrb_002",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 20,
+   "title": {
+    "it": "Pretérito Perfeito statt Passato Prossimo",
+    "pt": "Pretérito Perfeito em vez de Passato Prossimo"
+   },
+   "summary": {
+    "it": "Für die Vergangenheit nutzt Portugiesisch meist eine einfache Form, keine Hilfsverben.",
+    "pt": "Para o passado, o português usa geralmente uma forma simples, sem verbos auxiliares."
+   },
+   "explanation": {
+    "it": "Das Italienische bildet die Vergangenheit mit 'avere' oder 'essere' + Partizip (Passato Prossimo: 'Ho parlato'). Das Portugiesische nutzt für abgeschlossene Handlungen in der Vergangenheit das Pretérito Perfeito, eine einfache Zeitform ohne Hilfsverb: 'Falei'. Das Partizip wird hier nicht benötigt.",
+    "pt": "O italiano forma o passado com 'avere' ou 'essere' + particípio (Passato Prossimo: 'Ho parlato'). O português usa, para ações concluídas no passado, o Pretérito Perfeito, um tempo simples sem verbo auxiliar: 'Falei'. O particípio não é necessário aqui."
+   },
+   "contrast": {
+    "it": "Italienisch: ho parlato (Hilfsverb + Partizip). Portugiesisch: falei (einfache Form).",
+    "pt": "Italiano: ho parlato (auxiliar + particípio). Português: falei (forma simples)."
+   },
+   "examples": [
+    {
+     "l1": "Ho mangiato.",
+     "l2": "Comi."
+    },
+    {
+     "l1": "Sono andato.",
+     "l2": "Fui.",
+     "hint": {
+      "it": "auch 'ser/ir' im Pretérito Perfeito",
+      "pt": "também 'ser/ir' no Pretérito Perfeito"
+     }
+    },
+    {
+     "l1": "Ho comprato un libro.",
+     "l2": "Comprei um libro."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Tenho parlato.",
+    "correct": "Falei.",
+    "why": {
+     "it": "Das Passato Prossimo wird nicht mit 'ter' + Partizip übersetzt. 'Tenho falado' bedeutet 'ich habe (in letzter Zeit wiederholt) gesprochen'.",
+     "pt": "O Passato Prossimo não se traduz com 'ter' + particípio. 'Tenho falado' significa uma ação repetida até ao presente."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Übersetze: 'Ich habe gestern ein Auto gekauft.'",
+     "pt": "Traduz: 'Ich habe gestern ein Auto gekauft.'"
+    },
+    "solution": "Comprei um carro ontem."
+   },
+   "prerequisites": [
+    "gr_a1_pt_vrb_001"
+   ],
+   "tags": [
+    "past_tense",
+    "preterito_perfeito",
+    "simple_past"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_vrb_003",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 30,
+   "title": {
+    "it": "Verlaufsform: estar a + Infinitiv",
+    "pt": "Aspeto progressivo: estar a + infinitivo"
+   },
+   "summary": {
+    "it": "'Sto mangiando' wird zu 'Estou a comer' (PT-PT), nicht mit dem Gerundium.",
+    "pt": "'Sto mangiando' traduz-se por 'Estou a comer' (PT-PT), não com o gerúndio."
+   },
+   "explanation": {
+    "it": "Um ein Geschehen auszudrücken, das genau jetzt passiert, nutzt das Italienische 'stare' + Gerundium ('Sto mangiando'). Im europäischen Portugiesisch verwendet man dafür 'estar a' + Infinitiv: 'Estou a comer'. (In Brasilien nutzt man das Gerundium: 'Estou comendo', aber für PT-PT ist 'a + Infinitiv' Standard).",
+    "pt": "Para expressar uma ação que está a acontecer agora, o italiano usa 'stare' + gerúndio ('Sto mangiando'). No português europeu, usa-se 'estar a' + infinitivo: 'Estou a comer'. (No Brasil usa-se o gerúndio, mas em PT-PT o padrão é 'a + infinitivo')."
+   },
+   "contrast": {
+    "it": "Italienisch: stare + Gerundium (sto mangiando). Portugiesisch (PT-PT): estar a + Infinitiv (estou a comer).",
+    "pt": "Italiano: stare + gerúndio (sto mangiando). Português (PT-PT): estar a + infinitivo (estou a comer)."
+   },
+   "examples": [
+    {
+     "l1": "Sto leggendo.",
+     "l2": "Estou a ler."
+    },
+    {
+     "l1": "Cosa stai facendo?",
+     "l2": "O que estás a fazer?"
+    },
+    {
+     "l1": "Stanno dormendo.",
+     "l2": "Estão a dormir."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Sto mangiando.",
+    "correct": "Estou a comer.",
+    "why": {
+     "it": "Das italienische Gerundium auf '-ando/-endo' wird im PT-PT nicht direkt für die Verlaufsform genutzt. Man braucht die Präposition 'a'.",
+     "pt": "O gerúndio italiano em '-ando/-endo' não se usa diretamente no PT-PT para o progressivo. Precisa-se da preposição 'a'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Übersetze: 'Ich lerne gerade.'",
+     "pt": "Traduz: 'Ich lerne gerade.'"
+    },
+    "solution": "Estou a estudar."
+   },
+   "prerequisites": [
+    "gr_a1_pt_vrb_001",
+    "gr_a1_pt_bhv_001"
+   ],
+   "tags": [
+    "present_progressive",
+    "estar_a",
+    "gerund"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_vrb_004",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 40,
+   "title": {
+    "it": "Reflexive Verben: Klitika-Position",
+    "pt": "Verbos reflexos: colocação pronominal"
+   },
+   "summary": {
+    "it": "Reflexivpronomen verhalten sich wie andere Objektpronomen (Enklise im PT-PT).",
+    "pt": "Os pronomes reflexos comportam-se como outros pronomes (ênclise no PT-PT)."
+   },
+   "explanation": {
+    "it": "Reflexive Verben werden im Italienischen mit vorangestelltem Pronomen gebildet ('Mi sveglio'). Im europäischen Portugiesisch gilt die Enklise-Regel: Das Pronomen wird an das Verb angehängt ('Levanto-me'). In der Verneinung rückt das Pronomen wieder vor das Verb ('Não me levanto').",
+    "pt": "Os verbos reflexos em italiano formam-se com o pronome antes do verbo ('Mi sveglio'). No português europeu aplica-se a regra da ênclise: o pronome liga-se ao verbo ('Levanto-me'). Na negação, o pronome volta para antes do verbo ('Não me levanto')."
+   },
+   "contrast": {
+    "it": "Italienisch: Mi lavo. Portugiesisch: Lavo-me. / Não me lavo.",
+    "pt": "Italiano: Mi lavo. Português: Lavo-me. / Não me lavo."
+   },
+   "examples": [
+    {
+     "l1": "Mi chiamo Anna.",
+     "l2": "Chamo-me Anna."
+    },
+    {
+     "l1": "Ti alzi presto.",
+     "l2": "Levantas-te cedo."
+    },
+    {
+     "l1": "Non mi siedo.",
+     "l2": "Não me sento.",
+     "hint": {
+      "it": "Verneinung: Proklise",
+      "pt": "negação: próclise"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Mi lavo.",
+    "correct": "Lavo-me.",
+    "why": {
+     "it": "Im bejahten Hauptsatz darf das Reflexivpronomen im PT-PT nicht am Satzanfang stehen. Es muss als Enklise an das Verb.",
+     "pt": "Na frase afirmativa principal, o pronome reflexo não pode iniciar a frase em PT-PT. Tem de ser ênclitico."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Übersetze: 'Ich setze mich.'",
+     "pt": "Traduz: 'Ich setze mich.'"
+    },
+    "solution": "Sento-me."
+   },
+   "prerequisites": [
+    "gr_a1_pt_syn_001"
+   ],
+   "tags": [
+    "reflexive_verbs",
+    "clitics",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_bhv_001",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 10,
+   "title": {
+    "it": "ser vs. estar: zwei Verben für 'essere'",
+    "pt": "ser vs. estar: dois verbos para 'essere'"
+   },
+   "summary": {
+    "it": "Portugiesisch trennt dauerhafte Eigenschaften (ser) und vorübergehende Zustände (estar).",
+    "pt": "O português separa características permanentes (ser) de estados temporários (estar)."
+   },
+   "explanation": {
+    "it": "Das Italienische nutzt nur 'essere' für alles ('Sono stanco', 'Sono italiano'). Das Portugiesische hat zwei Verben: 'ser' für Identität, Herkunft und dauerhafte Eigenschaften ('Sou italiano') und 'estar' für Orte, Gefühle und vorübergehende Zustände ('Estou cansado').",
+    "pt": "O italiano usa apenas 'essere' para tudo ('Sono stanco', 'Sono italiano'). O português tem dois verbos: 'ser' para identidade, origem e características permanentes ('Sou italiano') e 'estar' para locais, sentimentos e estados temporários ('Estou cansado')."
+   },
+   "contrast": {
+    "it": "Italienisch: essere (Sono stanco / Sono italiano). Portugiesisch: estar (Estou cansado) / ser (Sou italiano).",
+    "pt": "Italiano: essere (Sono stanco / Sono italiano). Português: estar (Estou cansado) / ser (Sou italiano)."
+   },
+   "examples": [
+    {
+     "l1": "Sono felice (in questo momento).",
+     "l2": "Estou feliz.",
+     "hint": {
+      "it": "Zustand: estar",
+      "pt": "estado: estar"
+     }
+    },
+    {
+     "l1": "Sono alto.",
+     "l2": "Sou alto.",
+     "hint": {
+      "it": "Eigenschaft: ser",
+      "pt": "característica: ser"
+     }
+    },
+    {
+     "l1": "Sono a Roma.",
+     "l2": "Estou em Roma."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Sou cansado.",
+    "correct": "Estou cansado.",
+    "why": {
+     "it": "Müdigkeit ist ein vorübergehender Zustand, deshalb muss man 'estar' verwenden. 'Sou cansado' würde bedeuten, dass man generell eine anstrengende Person ist.",
+     "pt": "O cansaço é um estado temporário, por isso usa-se 'estar'. 'Sou cansado' significaria que se é uma pessoa cansativa por natureza."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Übersetze: 'Ich bin krank.'",
+     "pt": "Traduz: 'Ich bin krank.'"
+    },
+    "solution": "Estou doente."
+   },
+   "tags": [
+    "be",
+    "ser_estar",
+    "states"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_bhv_002",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 20,
+   "title": {
+    "it": "Zustände mit 'ter' statt 'avere'",
+    "pt": "Estados com 'ter'"
+   },
+   "summary": {
+    "it": "Hunger, Durst und Alter werden wie im Italienischen mit 'haben' (ter) ausgedrückt.",
+    "pt": "A fome, a sede e a idade exprimem-se com 'ter', tal como em italiano."
+   },
+   "explanation": {
+    "it": "Genau wie im Italienischen ('Ho fame', 'Ho vent'anni') nutzt das Portugiesische das Verb 'ter' (haben) für viele Zustände: 'Tenho fome' (Ich habe Hunger), 'Tenho sede' (Ich habe Durst), 'Tenho 20 anos' (Ich bin 20 Jahre alt). Das Alter wird im Portugiesischen mit 'ter' gebildet, nicht mit 'ser' oder 'estar'.",
+    "pt": "Tal como em italiano ('Ho fame', 'Ho vent'anni'), o português usa o verbo 'ter' para muitos estados: 'Tenho fome', 'Tenho sede', 'Tenho 20 anos'. A idade em português forma-se com 'ter', não com 'ser' ou 'estar'."
+   },
+   "contrast": {
+    "it": "Italienisch: Ho fame / Ho 20 anni. Portugiesisch: Tenho fome / Tenho 20 anos.",
+    "pt": "Italiano: Ho fame / Ho 20 anni. Português: Tenho fome / Tenho 20 anos."
+   },
+   "examples": [
+    {
+     "l1": "Ho fame.",
+     "l2": "Tenho fome."
+    },
+    {
+     "l1": "Ho vent'anni.",
+     "l2": "Tenho vinte anos.",
+     "hint": {
+      "it": "Alter mit ter",
+      "pt": "idade com ter"
+     }
+    },
+    {
+     "l1": "Ho paura.",
+     "l2": "Tenho medo."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Sou 20 anni.",
+    "correct": "Tenho 20 anos.",
+    "why": {
+     "it": "Das Alter wird im Portugiesischen immer mit 'ter' (haben) ausgedrückt, nie mit 'ser' (sein).",
+     "pt": "A idade em português exprime-se sempre com 'ter', nunca com 'ser'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Übersetze: 'Ich habe Durst.'",
+     "pt": "Traduz: 'Ich habe Durst.'"
+    },
+    "solution": "Tenho sede."
+   },
+   "prerequisites": [
+    "gr_a1_pt_bhv_001"
+   ],
+   "tags": [
+    "have",
+    "ter",
+    "states"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_mdl_001",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 10,
+   "title": {
+    "it": "Modalverben: poder, dever, ter de",
+    "pt": "Verbos modais: poder, dever, ter de"
+   },
+   "summary": {
+    "it": "Die Modalverben ähneln sich, aber 'müssen' ist oft 'ter de'.",
+    "pt": "Os verbos modais são parecidos, mas 'müssen' é muitas vezes 'ter de'."
+   },
+   "explanation": {
+    "it": "Die Modalverben 'potere' und 'dovere' entsprechen dem portugiesischen 'poder' (können/dürfen) und 'dever' (sollen/müssen). Im Alltag wird für 'müssen' (Notwendigkeit) im Portugiesischen jedoch sehr oft 'ter de' + Infinitiv verwendet: 'Tenho de andare' -> 'Tenho de ir'. 'Devo andare' ist formeller.",
+    "pt": "Os verbos modais 'potere' e 'dovere' correspondem a 'poder' e 'dever'. No dia a dia, para 'müssen' (necessidade), o português usa frequentemente 'ter de' + infinitivo: 'Tenho de andare' -> 'Tenho de ir'. 'Devo ir' é mais formal."
+   },
+   "contrast": {
+    "it": "Italienisch: devo andare. Portugiesisch: tenho de ir (Alltag) / devo ir (formell).",
+    "pt": "Italiano: devo andare. Português: tenho de ir (dia a dia) / devo ir (formal)."
+   },
+   "examples": [
+    {
+     "l1": "Posso entrare?",
+     "l2": "Posso entrar?"
+    },
+    {
+     "l1": "Devo andare.",
+     "l2": "Tenho de ir.",
+     "hint": {
+      "it": "Alltag: ter de",
+      "pt": "dia a dia: ter de"
+     }
+    },
+    {
+     "l1": "Non puoi fumare.",
+     "l2": "Não podes fumar."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ho di andare.",
+    "correct": "Tenho de ir.",
+    "why": {
+     "it": "'avere' wird nicht mit 'di' kombiniert, um 'müssen' auszudrücken. Man nutzt 'ter de'.",
+     "pt": "'avere' não se combina com 'di' para exprimir obrigação. Usa-se 'ter de'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Übersetze: 'Ich muss arbeiten.'",
+     "pt": "Traduz: 'Ich muss arbeiten.'"
+    },
+    "solution": "Tenho de trabalhar."
+   },
+   "tags": [
+    "modal_verbs",
+    "ter_de",
+    "obrigação"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_qst_001",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 10,
+   "title": {
+    "it": "W-Fragen: Fragewörter am Satzanfang",
+    "pt": "Perguntas com palavras interrogativas"
+   },
+   "summary": {
+    "it": "Die Fragewörter sind ähnlich (onde, quando, come), aber die Wortstellung bleibt SVO.",
+    "pt": "As palavras interrogativas são parecidas (onde, quando, como), mas a ordem mantém-se."
+   },
+   "explanation": {
+    "it": "Fragewörter wie 'dove' (onde), 'quando' (quando), 'come' (como) und 'cosa' (o que) stehen wie im Italienischen am Satzanfang. Im Portugiesischen folgt danach direkt das Verb oder das Subjekt. Eine Umstellung wie im Deutschen ist nicht nötig.",
+    "pt": "Palavras como 'dove' (onde), 'quando' (quando), 'come' (como) e 'cosa' (o que) colocam-se no início da frase, tal como em italiano. Em português, segue-se o verbo ou o sujeito. Não é necessária a inversão."
+   },
+   "contrast": {
+    "it": "Italienisch: Dove vai? Portugiesisch: Onde vais?",
+    "pt": "Italiano: Dove vai? Português: Onde vais?"
+   },
+   "examples": [
+    {
+     "l1": "Dove abiti?",
+     "l2": "Onde moras?"
+    },
+    {
+     "l1": "Quando parti?",
+     "l2": "Quando partes?"
+    },
+    {
+     "l1": "Come stai?",
+     "l2": "Como estás?"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Che fai?",
+    "correct": "O que fazes?",
+    "why": {
+     "it": "'Cosa' wird im Portugiesischen oft zu 'o que' oder 'o que é que'. Nur 'che' allein ist bei Fragen unüblich.",
+     "pt": "'Cosa' traduz-se por 'o que' ou 'o que é que'. Apenas 'che' no início da frase é incomum."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Übersetze: 'Was machst du?'",
+     "pt": "Traduz: 'Was machst du?'"
+    },
+    "solution": "O que fazes?"
+   },
+   "tags": [
+    "wh_questions",
+    "interrogatives"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_qst_002",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 20,
+   "title": {
+    "it": "Verneinung mit 'não'",
+    "pt": "Negação com 'não'"
+   },
+   "summary": {
+    "it": "'Non' wird zu 'não' und steht direkt vor dem Verb.",
+    "pt": "'Non' passa a 'não' e coloca-se imediatamente antes do verbo."
+   },
+   "explanation": {
+    "it": "Die Verneinung ist sehr einfach: Das italienische 'non' wird im Portugiesischen zu 'não'. Es steht direkt vor dem konjugierten Verb. Im Gegensatz zum Französischen braucht man kein zweites Wort am Satzende.",
+    "pt": "A negação é muito simples: o 'non' italiano passa a 'não'. Coloca-se imediatamente antes do verbo conjugado. Ao contrário do francês, não é necessária uma segunda palavra no fim da frase."
+   },
+   "contrast": {
+    "it": "Italienisch: Non mangio. Portugiesisch: Não como.",
+    "pt": "Italiano: Non mangio. Português: Não como."
+   },
+   "examples": [
+    {
+     "l1": "Non parlo portoghese.",
+     "l2": "Não falo português."
+    },
+    {
+     "l1": "Non ho tempo.",
+     "l2": "Não tenho tempo."
+    },
+    {
+     "l1": "Non sono stanco.",
+     "l2": "Não estou cansado."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Non como.",
+    "correct": "Não como.",
+    "why": {
+     "it": "Das italienische 'non' existiert im Portugiesischen nicht, es heisst immer 'não' mit der Tilde (~).",
+     "pt": "O 'non' italiano não existe em português, diz-se sempre 'não' com o til (~)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Übersetze: 'Ich spreche nicht.'",
+     "pt": "Traduz: 'Ich spreche nicht.'"
+    },
+    "solution": "Não falo."
+   },
+   "tags": [
+    "negation",
+    "nao",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_nou_001",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 10,
+   "title": {
+    "it": "Artikel und Genus: fast gleich, aber Ausnahmen",
+    "pt": "Artigos e género: quase iguais, mas com exceções"
+   },
+   "summary": {
+    "it": "Meist ist das Genus identisch, aber einige Alltagswörter wechseln das Geschlecht.",
+    "pt": "Geralmente o género é idêntico, mas algumas palavras do dia a dia mudam."
+   },
+   "explanation": {
+    "it": "Die meisten Substantive haben im Italienischen und Portugiesischen das gleiche Genus (il libro / o livro, la casa / a casa). Es gibt jedoch wichtige Ausnahmen, die man auswendig lernen muss: 'il naso' (m) ist 'o nariz' (m), aber 'il colore' (m) ist 'a cor' (f). Auch 'il fiore' (m) wird zu 'a flor' (f).",
+    "pt": "A maioria dos substantivos tem o mesmo género em italiano e português (il libro / o livro, la casa / a casa). No entanto, há exceções importantes para decorar: 'il naso' (m) é 'o nariz' (m), mas 'il colore' (m) é 'a cor' (f). Também 'il fiore' (m) passa a 'a flor' (f)."
+   },
+   "contrast": {
+    "it": "Italienisch: il colore (m), il fiore (m). Portugiesisch: a cor (f), a flor (f).",
+    "pt": "Italiano: il colore (m), il fiore (m). Português: a cor (f), a flor (f)."
+   },
+   "examples": [
+    {
+     "l1": "Il libro è buono.",
+     "l2": "O livro é bom."
+    },
+    {
+     "l1": "Il colore rosso.",
+     "l2": "A cor vermelha.",
+     "hint": {
+      "it": "Farbwechsel: m -> f",
+      "pt": "mudança de género: m -> f"
+     }
+    },
+    {
+     "l1": "Un fiore bello.",
+     "l2": "Uma flor bonita."
+    }
+   ],
+   "pitfall": {
+    "wrong": "O cor.",
+    "correct": "A cor.",
+    "why": {
+     "it": "Wörter auf -ore sind im Italienischen männlich, aber im Portugiesischen (wie im Spanischen) oft weiblich: a cor, a dor.",
+     "pt": "Palavras terminadas em -or são masculinas em italiano, mas em português (e espanhol) são frequentemente femininas: a cor, a dor."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Übersetze mit Artikel: 'Die Blume'",
+     "pt": "Traduz com artigo: 'Die Blume'"
+    },
+    "solution": "A flor"
+   },
+   "tags": [
+    "gender",
+    "articles",
+    "exceptions"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_nou_002",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 20,
+   "title": {
+    "it": "Plural: -s statt Vokalwechsel",
+    "pt": "Plural: -s em vez de mudança de vogal"
+   },
+   "summary": {
+    "it": "Der italienische Vokalwechsel (-o/-e -> -i) wird durch ein einfaches -s ersetzt.",
+    "pt": "A mudança de vogal italiana (-o/-e -> -i) substitui-se por um simples -s."
+   },
+   "explanation": {
+    "it": "Im Italienischen bildet man den Plural durch Vokalwechsel (il ragazzo -> i ragazzi, il cane -> i cani). Im Portugiesischen hängt man einfach ein -s an den Singular an, wie im Deutschen oder Englischen: 'o rapaz' -> 'os rapazes', 'o cão' -> 'os cães'. Endet das Wort auf -r, -l oder -z, wird ein -es angehängt (o mar -> os mares).",
+    "pt": "Em italiano, o plural faz-se pela mudança de vogal (il ragazzo -> i ragazzi, il cane -> i cani). Em português, acrescenta-se simplesmente um -s ao singular: 'o rapaz' -> 'os rapazes', 'o cão' -> 'os cães'. Se a palavra terminar em -r, -l ou -z, junta-se -es (o mar -> os mares)."
+   },
+   "contrast": {
+    "it": "Italienisch: Vokalwechsel (cane -> cani). Portugiesisch: Anhängen von -s oder -es (cão -> cães, mar -> mares).",
+    "pt": "Italiano: mudança de vogal (cane -> cani). Português: adição de -s ou -es (cão -> cães, mar -> mares)."
+   },
+   "examples": [
+    {
+     "l1": "Un libro - due libri",
+     "l2": "Um livro - dois livros"
+    },
+    {
+     "l1": "Un cane - tre cani",
+     "l2": "Um cão - três cães"
+    },
+    {
+     "l1": "Il mare - i mari",
+     "l2": "O mar - os mares",
+     "hint": {
+      "it": "-r bekommt -es",
+      "pt": "-r leva -es"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Os cani.",
+    "correct": "Os cães.",
+    "why": {
+     "it": "Das italienische Plural-i wird im Portugiesischen nicht verwendet. Man nutzt immer das -s (hier mit Nasalvokal: cães).",
+     "pt": "O -i do plural italiano não se usa em português. Usa-se sempre o -s (aqui com vogal nasal: cães)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Bilde den Plural: 'o animal'",
+     "pt": "Forma o plural: 'o animal'"
+    },
+    "solution": "os animais"
+   },
+   "tags": [
+    "plurals",
+    "morphology",
+    "countability"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_nou_003",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 30,
+   "title": {
+    "it": "Diminutiv: -inho statt -ino",
+    "pt": "Diminutivo: -inho em vez de -ino"
+   },
+   "summary": {
+    "it": "Der italienische Diminutiv auf '-ino' wird im Portugiesischen zu '-inho' (mit Nasalvokal).",
+    "pt": "O diminutivo italiano em '-ino' passa a '-inho' (com vogal nasal) em português."
+   },
+   "explanation": {
+    "it": "Das Italienische nutzt '-ino' für Verkleinerungsformen ('un gattino'). Im Portugiesischen hängt man '-inho' an das Substantiv, wobei der Vokal davor nasal ausgesprochen wird: 'um gatinho'. Das '-nh-' wird wie das italienische 'gn' ausgesprochen. Bei weiblichen Wörtern wird es zu '-inha' ('una casetta' -> 'uma casinha').",
+    "pt": "O italiano usa '-ino' para formas de diminutivo ('un gattino'). Em português, acrescenta-se '-inho' ao substantivo, e a vogal anterior torna-se nasal: 'um gatinho'. O '-nh-' pronuncia-se como o 'gn' italiano. No feminino, passa a '-inha' ('una casetta' -> 'uma casinha')."
+   },
+   "contrast": {
+    "it": "Italienisch: un pochino, un gattino. Portugiesisch: um pouquinho, um gatinho.",
+    "pt": "Italiano: un pochino, un gattino. Português: um pouquinho, um gatinho."
+   },
+   "examples": [
+    {
+     "l1": "Un caffè piccolo.",
+     "l2": "Um cafezinho.",
+     "hint": {
+      "it": "-inho am Ende",
+      "pt": "-inho no fim"
+     }
+    },
+    {
+     "l1": "Un momento.",
+     "l2": "Um momentinho."
+    },
+    {
+     "l1": "Una birra piccola.",
+     "l2": "Uma cervejinha."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Um gatino.",
+    "correct": "Um gatinho.",
+    "why": {
+     "it": "Das 'n' im portugiesischen '-inho' ist ein Nasalindikator, kein Konsonant. Man schreibt 'nh'.",
+     "pt": "O 'n' em '-inho' indica nasalidade, não é uma consoante normal. Escreve-se 'nh'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Bilde den Diminutiv: 'o livro'",
+     "pt": "Forma o diminutivo: 'o livro'"
+    },
+    "solution": "o livrinho"
+   },
+   "tags": [
+    "diminutives",
+    "morphology",
+    "nh"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_det_001",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 10,
+   "title": {
+    "it": "qualche / un po' vs. algum / um pouco",
+    "pt": "algum / um pouco"
+   },
+   "summary": {
+    "it": "'Qualche' verlangt den Singular, 'algum' richtet sich nach dem Substantiv.",
+    "pt": "'Qualche' exige o singular, 'algum' concorda com o substantivo."
+   },
+   "explanation": {
+    "it": "Das italienische 'qualche' ist speziell: Es bedeutet 'einige', steht aber immer mit einem Singular-Substantiv ('qualche libro'). Das portugiesische 'algum' verhält sich normal und passt sich in Zahl und Genus an: 'algum livro' (Singular), 'alguns livros' (Plural). Für unbestimmte Mengen nutzt man 'um pouco de' (un po' di).",
+    "pt": "O 'qualche' italiano é especial: significa 'alguns', mas usa-se sempre com um substantivo no singular ('qualche libro'). O 'algum' português é regular e concorda em número e género: 'algum livro' (singular), 'alguns livros' (plural). Para quantidades indefinidas usa-se 'um pouco de' (un po' di)."
+   },
+   "contrast": {
+    "it": "Italienisch: qualche libro (Singular). Portugiesisch: alguns livros (Plural).",
+    "pt": "Italiano: qualche libro (singular). Português: alguns livros (plural)."
+   },
+   "examples": [
+    {
+     "l1": "Ho qualche amico.",
+     "l2": "Tenho alguns amigos.",
+     "hint": {
+      "it": "Plural im Portugiesischen",
+      "pt": "plural em português"
+     }
+    },
+    {
+     "l1": "Vuoi un po' d'acqua?",
+     "l2": "Queres um pouco de água?"
+    },
+    {
+     "l1": "Qualche giorno.",
+     "l2": "Alguns dias."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Algum livro.",
+    "correct": "Alguns livros.",
+    "why": {
+     "it": "Wenn du 'einige Bücher' meinst, musst du im Portugiesischen den Plural 'alguns livros' nutzen. 'Algum livro' heisst 'irgendein Buch'.",
+     "pt": "Se queres dizer 'alguns livros', tens de usar o plural 'alguns livros'. 'Algum livro' significa 'un qualsiasi libro'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Übersetze: 'Ich habe einige Ideen.'",
+     "pt": "Traduz: 'Ich habe einige Ideen.'"
+    },
+    "solution": "Tenho algumas ideias."
+   },
+   "tags": [
+    "quantifiers",
+    "algum",
+    "agreement"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_pro_001",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 10,
+   "title": {
+    "it": "tu und Lei vs. tu und você",
+    "pt": "tu e você"
+   },
+   "summary": {
+    "it": "Die Höflichkeitsform 'Lei' gibt es nicht; man nutzt 'você' oder lässt das Subjekt weg.",
+    "pt": "A forma de tratamento 'Lei' não existe; usa-se 'você' ou omite-se o sujeito."
+   },
+   "explanation": {
+    "it": "Im Italienischen nutzt man 'tu' für Freunde und 'Lei' für Fremde. Im Portugiesischen gibt es das Pronomen 'você'. In Portugal wird 'você' jedoch oft weggelassen, und man konjugiert das Verb einfach in der 3. Person Singular, um höflich zu sein. 'Tu' wird nur für enge Freunde und Familie verwendet.",
+    "pt": "Em italiano usa-se 'tu' para amigos e 'Lei' para desconhecidos. Em português existe o pronome 'você'. Em Portugal, porém, omite-se muitas vezes o 'você' e conjuga-se o verbo na 3.ª pessoa do singular para ser educado. O 'tu' usa-se apenas com amigos íntimos e família."
+   },
+   "contrast": {
+    "it": "Italienisch: tu / Lei. Portugiesisch: tu / (você - oft weggelassen, 3. Pers. Sg.).",
+    "pt": "Italiano: tu / Lei. Português: tu / (você - muitas vezes omitido, 3.ª pess. sing.)."
+   },
+   "examples": [
+    {
+     "l1": "Come stai? (tu)",
+     "l2": "Como estás? (tu)"
+    },
+    {
+     "l1": "Come sta? (Lei)",
+     "l2": "Como está? (você)",
+     "hint": {
+      "it": "3. Person für Höflichkeit",
+      "pt": "3.ª pessoa para respeito"
+     }
+    },
+    {
+     "l1": "Cosa vuole, Signore?",
+     "l2": "O que quer, senhor?"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Come está você?",
+    "correct": "Como está?",
+    "why": {
+     "it": "In Portugal klingt die direkte Nennung von 'você' oft unhöflich oder distanziert. Man lässt es einfach weg.",
+     "pt": "Em Portugal, dizer 'você' diretamente pode soar mal-educado. É melhor omitir o pronome."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Übersetze höflich: 'Sprechen Sie Portugiesisch?'",
+     "pt": "Traduz com educação: 'Sprechen Sie Portugiesisch?'"
+    },
+    "solution": "Fala português?"
+   },
+   "tags": [
+    "personal_pronouns",
+    "politeness",
+    "voce"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_pro_002",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 20,
+   "title": {
+    "it": "Possessivpronomen: immer mit Artikel",
+    "pt": "Pronomes possessivos: sempre com artigo"
+   },
+   "summary": {
+    "it": "Wie im Italienischen steht vor dem Possessiv meist der bestimmte Artikel.",
+    "pt": "Tal como em italiano, o pronome possessivo é geralmente precedido do artigo definido."
+   },
+   "explanation": {
+    "it": "Sowohl im Italienischen als auch im Portugiesischen stehen Possessivpronomen fast immer mit dem bestimmten Artikel: 'il mio libro' -> 'o meu livro'. Die Formen ähneln sich stark (mio/meu, tuo/teu, suo/seu). Achtung: Das italienische 'loro' (ihre) steht im Portugiesischen als 'deles/delas' meist nach dem Substantiv.",
+    "pt": "Tanto em italiano como em português, os pronomes possessivos são quase sempre acompanhados do artigo definido: 'il mio libro' -> 'o meu livro'. As formas são muito parecidas (mio/meu, tuo/teu, suo/seu). Atenção: o 'loro' italiano traduz-se por 'deles/delas' e coloca-se geralmente depois do substantivo."
+   },
+   "contrast": {
+    "it": "Italienisch: il mio libro / il loro libro. Portugiesisch: o meu livro / o livro deles.",
+    "pt": "Italiano: il mio libro / il loro libro. Português: o meu livro / o livro deles."
+   },
+   "examples": [
+    {
+     "l1": "La mia casa.",
+     "l2": "A minha casa."
+    },
+    {
+     "l1": "Il tuo cane.",
+     "l2": "O teu cão."
+    },
+    {
+     "l1": "I loro amici.",
+     "l2": "Os amigos deles.",
+     "hint": {
+      "it": "Nachgestellt bei Pluralbesitzern",
+      "pt": "Posposto no caso de plural"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "A loro macchina.",
+    "correct": "O carro deles.",
+    "why": {
+     "it": "Das italienische 'loro' wird im Portugiesischen durch 'dele/dela/delles/delas' ersetzt, das sich nach Genus und Zahl des Besitzers richtet und nachgestellt wird.",
+     "pt": "O 'loro' italiano substitui-se por 'dele/dela/deles/delas', que concorda com o possuidor e coloca-se depois do substantivo."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Übersetze: 'Das Auto von ihnen (Pl.)'",
+     "pt": "Traduz: 'Das Auto von ihnen (Pl.)'"
+    },
+    "solution": "O carro deles."
+   },
+   "tags": [
+    "possessives",
+    "dele_dela",
+    "articles"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_pro_003",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 30,
+   "title": {
+    "it": "Demonstrativpronomen: drei Stufen der Distanz",
+    "pt": "Pronomes demonstrativos: três graus de distância"
+   },
+   "summary": {
+    "it": "Portugiesisch unterscheidet drei Distanzen (dieses, jenes bei dir, jenes dort), Italienisch nur zwei.",
+    "pt": "O português distingue três distâncias, o italiano apenas duas."
+   },
+   "explanation": {
+    "it": "Das Italienische nutzt 'questo' (hier bei mir) und 'quello' (dort drüben). Das Portugiesische hat drei Stufen: 'este' (hier bei mir), 'esse' (dort bei dir) und 'aquele' (dort drüben bei einer dritten Person). Im Alltag werden 'este' und 'esse' in Brasilien oft vermischt, in Portugal aber streng getrennt.",
+    "pt": "O italiano usa 'questo' (aqui perto de mim) e 'quello' (ali longe). O português tem três graus: 'este' (aqui ao pé de mim), 'esse' (aí ao pé de ti) e 'aquele' (ali longe). No dia a dia do Brasil, 'este' e 'esse' confundem-se, mas em Portugal a distinção é rigorosa."
+   },
+   "contrast": {
+    "it": "Italienisch: questo (hier) / quello (dort). Portugiesisch: este (hier) / esse (bei dir) / aquele (dort).",
+    "pt": "Italiano: questo (aqui) / quello (ali). Português: este (aqui) / esse (aí) / aquele (ali)."
+   },
+   "examples": [
+    {
+     "l1": "Questo libro.",
+     "l2": "Este livro.",
+     "hint": {
+      "it": "bei mir",
+      "pt": "ao pé de mim"
+     }
+    },
+    {
+     "l1": "Quello libro (da te).",
+     "l2": "Esse livro.",
+     "hint": {
+      "it": "bei dir",
+      "pt": "ao pé de ti"
+     }
+    },
+    {
+     "l1": "Quello libro (laggiù).",
+     "l2": "Aquele livro.",
+     "hint": {
+      "it": "weit weg",
+      "pt": "longe"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Aquele livro.",
+    "correct": "Esse livro.",
+    "why": {
+     "it": "Wenn sich das Objekt in der Nähe des Zuhörers befindet, nutzt man 'esse', nicht 'aquele'. 'Aquele' ist für weite Distanzen.",
+     "pt": "Se o objeto está perto do ouvinte, usa-se 'esse', não 'aquele'. 'Aquele' é para distâncias longas."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Übersetze: 'Dieses Auto' (hier bei mir)",
+     "pt": "Traduz: 'Dieses Auto' (aqui ao pé de mim)"
+    },
+    "solution": "Este carro."
+   },
+   "tags": [
+    "demonstratives",
+    "este_aquele",
+    "distance"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_adj_001",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 10,
+   "title": {
+    "it": "Adjektivstellung: meist nachgestellt",
+    "pt": "Posição do adjetivo: geralmente posposto"
+   },
+   "summary": {
+    "it": "Wie im Italienischen stehen beschreibende Adjektive meist nach dem Nomen.",
+    "pt": "Tal como em italiano, os adjetivos descritivos colocam-se geralmente depois do substantivo."
+   },
+   "explanation": {
+    "it": "Farben, Nationalitäten und objektive Eigenschaften stehen wie im Italienischen nach dem Substantiv: 'una macchina rossa' -> 'um carro vermelho'. Einige Adjektive wie 'grande' oder 'bello' können davor stehen, um eine subjektive oder figurliche Bedeutung zu betonen ('un grande uomo' -> 'um grande homem').",
+    "pt": "Cores, nacionalidades e características objetivas colocam-se depois do substantivo, tal como em italiano: 'una macchina rossa' -> 'um carro vermelho'. Alguns adjetivos como 'grande' ou 'bom' podem colocar-se antes para dar um sentido subjetivo ('un grande uomo' -> 'um grande homem')."
+   },
+   "contrast": {
+    "it": "Italienisch: una casa bella / una bella casa. Portugiesisch: uma casa bonita / uma bela casa.",
+    "pt": "Italiano: una casa bella / una bella casa. Português: uma casa bonita / uma bela casa."
+   },
+   "examples": [
+    {
+     "l1": "Una macchina nuova.",
+     "l2": "Um carro novo."
+    },
+    {
+     "l1": "Un ragazzo italiano.",
+     "l2": "Um rapaz italiano."
+    },
+    {
+     "l1": "Un grande problema.",
+     "l2": "Um grande problema.",
+     "hint": {
+      "it": "Subjektiv: vor dem Nomen",
+      "pt": "Subjetivo: antes do substantivo"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Um novo carro.",
+    "correct": "Um carro novo.",
+    "why": {
+     "it": "'Novo' vor dem Nomen bedeutet 'neu für mich/neu erworben'. Wenn das Auto an sich neu ist (Gegenteil von alt), steht es nach dem Nomen.",
+     "pt": "'Novo' antes do substantivo significa 'recém-adquirido'. Se o carro for novo de fábrica (oposto de velho), vai depois do substantivo."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Übersetze: 'Ein roter Apfel' (die Farbe)",
+     "pt": "Traduz: 'Ein roter Apfel' (a cor)"
+    },
+    "solution": "Uma maçã vermelha."
+   },
+   "tags": [
+    "adjective_placement",
+    "word_order",
+    "objectivity"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_adj_002",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 20,
+   "title": {
+    "it": "Komparation: mais ... (do) que",
+    "pt": "Comparativo: mais ... (do) que"
+   },
+   "summary": {
+    "it": "Für 'più ... di/che' nutzt Portugiesisch 'mais ... (do) que'.",
+    "pt": "Para 'più ... di/che', o português usa 'mais ... (do) que'."
+   },
+   "explanation": {
+    "it": "Der Komparativ wird mit 'mais' (più) gebildet. Beim Vergleich von zwei Substantiven oder Verben nutzt man 'do que' oder einfach 'que': 'Il mio cane è più grande del tuo' -> 'O meu cão é maior do que o teu'. Einige Adjektive haben unregelmässige Formen: 'buono' -> 'migliore' wird zu 'bom' -> 'melhor'.",
+    "pt": "O comparativo forma-se com 'mais'. Na comparação entre dois substantivos ou verbos usa-se 'do que' ou apenas 'que': 'Il mio cane è più grande del tuo' -> 'O meu cão é maior do que o teu'. Alguns adjetivos são irregulares: 'buono' -> 'migliore' passa a 'bom' -> 'melhor'."
+   },
+   "contrast": {
+    "it": "Italienisch: più grande del tuo. Portugiesisch: maior do que o teu.",
+    "pt": "Italiano: più grande del tuo. Português: maior do que o teu."
+   },
+   "examples": [
+    {
+     "l1": "Lui è più alto di me.",
+     "l2": "Ele é mais alto do que eu."
+    },
+    {
+     "l1": "Questo libro è migliore.",
+     "l2": "Este livro é melhor.",
+     "hint": {
+      "it": "Unregelmässig: melhor",
+      "pt": "Irregular: melhor"
+     }
+    },
+    {
+     "l1": "Ho più tempo di te.",
+     "l2": "Tenho mais tempo do que tu."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Mais grande.",
+    "correct": "Maior.",
+    "why": {
+     "it": "'grande' hat im Portugiesischen eine unregelmässige Steigerungsform: 'maior' (grösser), nicht 'mais grande'.",
+     "pt": "'grande' tem um comparativo irregular em português: 'maior' (mais grande), e não 'mais grande'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Übersetze: 'Das Auto ist schneller.'",
+     "pt": "Traduz: 'Das Auto ist schneller.'"
+    },
+    "solution": "O carro é mais rápido."
+   },
+   "tags": [
+    "comparatives",
+    "superlatives",
+    "irregulars"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_prp_001",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 10,
+   "title": {
+    "it": "Ort: em + Artikel (no/na) statt 'in/a'",
+    "pt": "Lugar: em + artigo (no/na)"
+   },
+   "summary": {
+    "it": "Für 'in' oder 'a' nutzt Portugiesisch 'em', verschmolzen mit dem Artikel (no, na).",
+    "pt": "Para 'in' ou 'a', o português usa 'em', contraído com o artigo (no, na)."
+   },
+   "explanation": {
+    "it": "Das Italienische nutzt 'in' für Länder ('in Italia') und 'a' für Städte ('a Roma'). Das Portugiesische nutzt fast immer die Präposition 'em'. Da Substantive meist einen Artikel haben, verschmilzt 'em' mit 'o' zu 'no' und mit 'a' zu 'na': 'Sono in macchina' -> 'Estou no carro', 'Sono a Roma' -> 'Estou em Roma' (Städte oft ohne Artikel).",
+    "pt": "O italiano usa 'in' para países ('in Italia') e 'a' para cidades ('a Roma'). O português usa quase sempre a preposição 'em'. Como os substantivos geralmente têm artigo, 'em' contrai-se com 'o' para 'no' e com 'a' para 'na': 'Sono in macchina' -> 'Estou no carro', 'Sono a Roma' -> 'Estou em Roma' (cidades muitas vezes sem artigo)."
+   },
+   "contrast": {
+    "it": "Italienisch: in Italia / a Roma. Portugiesisch: em Portugal (no país) / em Roma.",
+    "pt": "Italiano: in Italia / a Roma. Português: em Portugal (no país) / em Roma."
+   },
+   "examples": [
+    {
+     "l1": "Sono in cucina.",
+     "l2": "Estou na cozinha.",
+     "hint": {
+      "it": "em + a = na",
+      "pt": "em + a = na"
+     }
+    },
+    {
+     "l1": "Vivo in Svizzera.",
+     "l2": "Moro na Suíça."
+    },
+    {
+     "l1": "Sono a Lisbona.",
+     "l2": "Estou em Lisboa."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Estou a Roma.",
+    "correct": "Estou em Roma.",
+    "why": {
+     "it": "Die Präposition 'a' wird für feste Orte im Portugiesischen kaum genutzt (ausser bei Richtungen). Für den Aufenthaltsort nutzt man 'em'.",
+     "pt": "A preposição 'a' para locais fixos não se usa muito em português (exceto para direção). Para localização usa-se 'em'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Übersetze: 'Ich bin im Supermarkt.'",
+     "pt": "Traduz: 'Ich bin im Supermarkt.'"
+    },
+    "solution": "Estou no supermercado."
+   },
+   "tags": [
+    "prepositions",
+    "contractions",
+    "location"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_prp_002",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 20,
+   "title": {
+    "it": "Richtung: para / a",
+    "pt": "Direção: para / a"
+   },
+   "summary": {
+    "it": "Für Bewegungen nutzt man 'para' (nach) oder 'a' (zu).",
+    "pt": "Para movimentos usa-se 'para' ou 'a'."
+   },
+   "explanation": {
+    "it": "Wenn du ein Ziel ansteuert, nutzt das Italienische 'a' oder 'in' ('Vado a Roma'). Das Portugiesische nutzt 'para' für Endziele und 'a' für kürzere Wege oder Routen: 'Vou para Roma' (Ich reise nach Rom und bleibe dort), 'Vou à praia' (Ich gehe zum Strand). 'para' verschmilzt mit dem Artikel zu 'para o' (pro) oder 'para a' (pra).",
+    "pt": "Quando nos dirigimos a um destino, o italiano usa 'a' ou 'in' ('Vado a Roma'). O português usa 'para' para destinos finais e 'a' para percursos curtos: 'Vou para Roma' (viajo para Roma e fico lá), 'Vou à praia' (vou até à praia). 'para' contrai-se com o artigo para 'para o' ou 'para a'."
+   },
+   "contrast": {
+    "it": "Italienisch: Vado a Roma. Portugiesisch: Vou para Roma.",
+    "pt": "Italiano: Vado a Roma. Português: Vou para Roma."
+   },
+   "examples": [
+    {
+     "l1": "Vado a casa.",
+     "l2": "Vou para casa."
+    },
+    {
+     "l1": "Vado in banca.",
+     "l2": "Vou ao banco.",
+     "hint": {
+      "it": "a + o = ao",
+      "pt": "a + o = ao"
+     }
+    },
+    {
+     "l1": "Parto per Lisbona.",
+     "l2": "Parto para Lisboa."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Vou em Portugal.",
+    "correct": "Vou para Portugal.",
+    "why": {
+     "it": "Für Länder als Ziel nutzt man im Portugiesischen 'para', nicht 'em' (wie beim Ort).",
+     "pt": "Para países como destino usa-se 'para', não 'em' (que se usa para localização)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Übersetze: 'Ich fliege nach Brasilien.'",
+     "pt": "Traduz: 'Ich fliege nach Brasilien.'"
+    },
+    "solution": "Vou para o Brasil."
+   },
+   "tags": [
+    "prepositions",
+    "direction",
+    "para"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_prp_003",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 30,
+   "title": {
+    "it": "Zeitangaben: de / a / em",
+    "pt": "Expressões de tempo: de / a / em"
+   },
+   "summary": {
+    "it": "Tageszeiten und Wochentage nutzen oft 'de' oder 'a', Monate 'em'.",
+    "pt": "Partes do dia e dias da semana usam 'de' ou 'a', meses usam 'em'."
+   },
+   "explanation": {
+    "it": "Für Tageszeiten nutzt das Portugiesische 'de' ('di mattina' -> 'de manhã', 'di sera' -> 'de noite'). Wochentage stehen oft mit 'a' oder 'à' ('a lunedì' -> 'à segunda-feira'). Monate und Jahre nutzen wie im Italienischen 'em' ('in maggio' -> 'em maio').",
+    "pt": "Para partes do dia, o português usa 'de' ('di mattina' -> 'de manhã', 'di sera' -> 'de noite'). Os dias da semana levam muitas vezes 'a' ou 'à' ('a lunedì' -> 'à segunda-feira'). Meses e anos usam 'em' ('in maggio' -> 'em maio'), tal como em italiano."
+   },
+   "contrast": {
+    "it": "Italienisch: di mattina / a lunedì. Portugiesisch: de manhã / à segunda-feira.",
+    "pt": "Italiano: di mattina / a lunedì. Português: de manhã / à segunda-feira."
+   },
+   "examples": [
+    {
+     "l1": "Di pomeriggio.",
+     "l2": "À tarde.",
+     "hint": {
+      "it": "a + a = à",
+      "pt": "a + a = à"
+     }
+    },
+    {
+     "l1": "A Natale.",
+     "l2": "No Natal.",
+     "hint": {
+      "it": "em + o = no",
+      "pt": "em + o = no"
+     }
+    },
+    {
+     "l1": "In maggio.",
+     "l2": "Em maio."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Di mattina.",
+    "correct": "De manhã.",
+    "why": {
+     "it": "Das italienische 'di' für Tageszeiten wird im Portugiesischen zu 'de'. Man sagt nicht 'di manhã'.",
+     "pt": "O 'di' italiano para partes do dia passa a 'de' em português. Não se diz 'di manhã'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Übersetze: 'Im Mai'",
+     "pt": "Traduz: 'Im Mai'"
+    },
+    "solution": "Em maio."
+   },
+   "tags": [
+    "prepositions",
+    "time_expressions",
+    "contractions"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_syn_004",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 40,
+   "title": {
+    "it": "Fragen ohne Umstellung",
+    "pt": "Perguntas sem inversão"
+   },
+   "summary": {
+    "it": "Ja/Nein-Fragen werden nur durch Intonation gebildet, keine Wortumstellung.",
+    "pt": "Perguntas de sim/não fazem-se apenas por entoação, sem inversão."
+   },
+   "explanation": {
+    "it": "Im Italienischen kann man Fragen durch Umstellung bilden ('Vieni tu?'). Im Portugiesischen ist das sehr unüblich. Man behält die normale Aussagesatz-Reihenfolge bei und ändert nur die Intonation am Ende: 'Tu vens?' (Kommst du?). Alternativ nutzt man Fragewörter oder Tags wie 'não é?'.",
+    "pt": "Em italiano, as perguntas podem fazer-se por inversão ('Vieni tu?'). Em português, isso é muito invulgar. Mantém-se a ordem normal da frase afirmativa e muda-se apenas a entoação no fim: 'Tu vens?'. Em alternativa, usam-se palavras interrogativas ou tags como 'não é?'."
+   },
+   "contrast": {
+    "it": "Italienisch: Vieni? / Vieni tu? Portugiesisch: Vens? / Tu vens?",
+    "pt": "Italiano: Vieni? / Vieni tu? Português: Vens? / Tu vens?"
+   },
+   "examples": [
+    {
+     "l1": "Sei pronto?",
+     "l2": "Estás pronto?"
+    },
+    {
+     "l1": "Parli inglese?",
+     "l2": "Falas inglês?"
+    },
+    {
+     "l1": "Hai fame?",
+     "l2": "Tens fome?"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Vens tu?",
+    "correct": "Tu vens?",
+    "why": {
+     "it": "Die Inversion von Subjekt und Verb klingt im Alltagssprache extrem literarisch oder altmodisch. Man lässt das Subjekt einfach weg oder setzt es vor das Verb.",
+     "pt": "A inversão do sujeito com o verbo soa muito literária na língua do dia a dia. É melhor omitir o sujeito ou colocá-lo antes do verbo."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Übersetze als Frage: 'Du hast einen Bruder.'",
+     "pt": "Traduz como pergunta: 'Du hast einen Bruder.'"
+    },
+    "solution": "Tens um irmão?"
+   },
+   "tags": [
+    "questions",
+    "intonation",
+    "word_order"
+   ]
+  }
+ ]
+}

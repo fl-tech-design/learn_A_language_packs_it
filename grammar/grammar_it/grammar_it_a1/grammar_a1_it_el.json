@@ -1,0 +1,1795 @@
+{
+ "schema_version": "2.0.0",
+ "content_version": "0.1.0",
+ "generated": "2026-12-19",
+ "framework": "CEFR",
+ "direction": {
+  "l1": "it",
+  "l2": "el"
+ },
+ "ui_languages": [
+  "it"
+ ],
+ "l1_variant": "it-IT",
+ "l2_variant": "el-GR",
+ "content_status": "draft",
+ "review": {
+  "status": "draft",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "sources": [
+   "CEFR A1 descriptors",
+   "Ellinomatheia A1",
+   "Ministry of Education Greece A1"
+  ]
+ },
+ "field_docs": {
+  "id": "stabile, univoco, mai riutilizzare. Raccomandazione: prefisso L2, es. gr_a1_el_syn_001",
+  "level": "Livello CEFR, es. A1",
+  "category": "ID di una categoria da categories",
+  "order": "Ordinamento all'interno della categoria, a passi di 10",
+  "title": "Titolo UI, keyed by ui_languages",
+  "summary": "Una frase per la vista elenco, keyed by ui_languages",
+  "explanation": "Spiegazione dettagliata, keyed by ui_languages",
+  "contrast": "Differenza chiave L1 - L2, keyed by ui_languages",
+  "examples": "Lista di {l1, l2, hint?}; hint keyed by ui_languages",
+  "pitfall": "{wrong, correct, why}; wrong/correct in L2, why keyed by ui_languages",
+  "quick_check": "{task (ui_languages), solution (L2), accepted (L2, opzionale)}",
+  "prerequisites": "opzionale, ID di blocchi da leggere prima",
+  "exam_focus": "opzionale, nota per l'esame, keyed by ui_languages",
+  "tags": "parole chiave libere per filtri/ricerca"
+ },
+ "levels": [
+  "A1"
+ ],
+ "levels_info": [
+  {
+   "level": "A1",
+   "title": {
+    "it": "Primi passi",
+    "el": "Αρχάριοι"
+   },
+   "can_do": {
+    "it": "Formare e comprendere frasi semplici su di sé e sulla vita quotidiana.",
+    "el": "Κατανόηση και δημιουργία απλών προτάσεων για τον εαυτό σας και την καθημερινότητα."
+   },
+   "exams": [
+    "Ellinomatheia A1",
+    "Ministry of Education Greece A1"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": "sentence_structure",
+   "order": 1,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Struttura della frase e ordine delle parole",
+    "el": "Δομή πρότασης και σειρά λέξεων"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "verbs_tenses",
+   "order": 2,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Verbi e tempi",
+    "el": "Ρήματα και χρόνοι"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "be_and_have",
+   "order": 3,
+   "scope": "shared",
+   "parent": "verbs_tenses",
+   "title": {
+    "it": "essere e avere",
+    "el": "είμαι e έχω"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "modal_verbs",
+   "order": 4,
+   "scope": "shared",
+   "parent": "verbs_tenses",
+   "title": {
+    "it": "Verbi modali",
+    "el": "Τροπικά ρήματα (Μπορώ, Πρέπει)"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "questions_negation",
+   "order": 5,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Domande e negazione",
+    "el": "Ερωτήσεις και άρνηση"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "nouns_articles",
+   "order": 6,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Sostantivi e articoli",
+    "el": "Ουσιαστικά και άρθρα"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "determiners_quantifiers",
+   "order": 7,
+   "scope": "shared",
+   "parent": "nouns_articles",
+   "title": {
+    "it": "Determinativi e quantificatori",
+    "el": "Προσδιοριστές και ποσοτικοί"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "pronouns",
+   "order": 8,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Pronomi",
+    "el": "Αντωνυμίες"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "adjectives_adverbs",
+   "order": 9,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Aggettivi, avverbi, comparativi",
+    "el": "Επίθετα, επιρρήματα, σύγκριση"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "prepositions",
+   "order": 10,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Preposizioni",
+    "el": "Προθέσεις"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "conjunctions",
+   "order": 11,
+   "scope": "shared",
+   "parent": "sentence_structure",
+   "title": {
+    "it": "Congiunzioni",
+    "el": "Σύνδεσμοι"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "cases",
+   "order": 12,
+   "scope": "el",
+   "parent": null,
+   "title": {
+    "it": "Casi grammaticali (Greco)",
+    "el": "Πτώσεις"
+   },
+   "levels": [
+    "A1"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "gr_a1_el_syn_001",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 10,
+   "title": {
+    "it": "Ordine delle parole: Soggetto - Verbo - Oggetto",
+    "el": "Σειρά λέξεων: Υποκείμενο - Ρήμα - Αντικείμενο"
+   },
+   "summary": {
+    "it": "L'italiano è abbastanza rigido (SVO), il greco è molto flessibile e omette spesso il pronome soggetto.",
+    "el": "Τα ιταλικά είναι αρκετά αυστηρά (SVO), τα ελληνικά είναι πολύ ευέλικτα και συχνά παραλείπουν την αντωνυμία του υποκειμένου."
+   },
+   "explanation": {
+    "it": "In italiano, l'ordine standard è Soggetto-Verbo-Oggetto, anche se il soggetto può essere omesso. In greco, l'ordine è altrettanto SVO, ma la desinenza del verbo indica già la persona, rendendo il pronome soggetto (εγώ, εσύ) necessario solo per dare forte enfasi. Inoltre, il greco permette facilmente l'inversione (Verbo-Soggetto-Oggetto) per questioni di stile o enfasi, cosa meno comune in italiano.",
+    "el": "Στα ιταλικά, η βασική σειρά είναι Υποκείμενο-Ρήμα-Αντικείμενο, αν και το υποκείμενο συχνά παραλείπεται. Στα ελληνικά, η σειρά είναι επίσης SVO, αλλά η κατάληξη του ρήματος δείχνει ήδη το πρόσωπο, κάνοντας την αντωνυμία (εγώ, εσύ) απαραίτητη μόνο για έμφαση. Επιπλέον, τα ελληνικά επιτρέπουν εύκολα την αντιστροφή (Ρήμα-Υποκείμενο) για λόγους ύφους."
+   },
+   "contrast": {
+    "it": "Italiano: SVO rigido, soggetto omesso ma sottinteso. Greco: SVO flessibile, soggetto quasi sempre omesso, desinenze verbali chiare.",
+    "el": "Ιταλικά: αυστηρό SVO, υποκείμενο που παραλείπεται. Ελληνικά: ευέλικτο SVO, υποκείμενο σχεδόν πάντα παραλείπεται, σαφείς καταλήξεις."
+   },
+   "examples": [
+    {
+     "l1": "Io leggo un libro.",
+     "l2": "Διαβάζω ένα βιβλίο.",
+     "hint": {
+      "it": "soggetto omesso in entrambe",
+      "el": "παράλειψη υποκειμένου και στα δύο"
+     }
+    },
+    {
+     "l1": "Oggi leggo un libro.",
+     "l2": "Σήμερα διαβάζω ένα βιβλίο.",
+     "hint": {
+      "it": "l'avverbio di tempo può stare all'inizio",
+      "el": "το επίρρημα χρόνου μπορεί να μπει στην αρχή"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Εγώ διαβάζω ένα βιβλίο κάθε μέρα.",
+    "correct": "Διαβάζω ένα βιβλίο κάθε μέρα.",
+    "why": {
+     "it": "Usare 'Εγώ' (Io) senza motivo di enfasi suona innaturale in greco. Il verbo 'διαβάζω' contiene già l'informazione 'io'.",
+     "el": "Η χρήση του 'Εγώ' χωρίς έμφαση ακούγεται αφύσικη. Το ρήμα 'διαβάζω' περιέχει ήδη την πληροφορία 'εγώ'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Bevo il caffè ogni mattina.'",
+     "el": "Μετάφρασε: 'Bevo il caffè ogni mattina.'"
+    },
+    "solution": "Πίνω καφέ κάθε πρωί.",
+    "accepted": []
+   },
+   "tags": [
+    "word_order",
+    "svo",
+    "subject_drop"
+   ]
+  },
+  {
+   "id": "gr_a1_el_syn_002",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 20,
+   "title": {
+    "it": "C'è / Ci sono invece di 'È'",
+    "el": "Υπάρχει / Υπάρχουν αντί για 'Είναι'"
+   },
+   "summary": {
+    "it": "Il greco usa 'υπάρχει' per l'esistenza, mai il verbo essere 'είναι'.",
+    "el": "Τα ελληνικά χρησιμοποιούν το 'υπάρχει' για ύπαρξη, ποτέ το ρήμα 'είναι'."
+   },
+   "explanation": {
+    "it": "In italiano usi 'c'è' o 'ci sono' per indicare che qualcosa esiste o si trova in un luogo. In greco, il verbo corrispondente è 'υπάρχει' (singolare) e 'υπάρχουν' (plurale). Un errore comune è tradurre letteralmente 'c'è' con 'είναι' (è), che in greco si usa solo per identità o stati, non per l'esistenza.",
+    "el": "Στα ιταλικά χρησιμοποιείτε 'c'è' ή 'ci sono' για να δείξετε ότι κάτι υπάρχει. Στα ελληνικά, το αντίστοιχο ρήμα είναι το 'υπάρχει' (ενικός) και 'υπάρχουν' (πληθυντικός). Συχνό λάθος είναι η μετάφραση με το 'είναι', το οποίο χρησιμοποιείται μόνο για ταυτότητα ή κατάσταση."
+   },
+   "contrast": {
+    "it": "Italiano: c'è / ci sono. Greco: υπάρχει / υπάρχουν. Mai usare 'είναι' per 'c'è'.",
+    "el": "Ιταλικά: c'è / ci sono. Ελληνικά: υπάρχει / υπάρχουν. Ποτέ 'είναι' για το 'c'è'."
+   },
+   "examples": [
+    {
+     "l1": "C'è un parco qui vicino.",
+     "l2": "Υπάρχει ένα πάρκο εδώ κοντά."
+    },
+    {
+     "l1": "Ci sono due bagni in casa.",
+     "l2": "Υπάρχουν δύο μπάνια στο σπίτι."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Είναι ένα πάρκο εδώ κοντά.",
+    "correct": "Υπάρχει ένα πάρκο εδώ κοντά.",
+    "why": {
+     "it": "'Είναι' significa 'è' (identità/stato). Per l'esistenza ('c'è') si deve usare 'υπάρχει'.",
+     "el": "Το 'Είναι' σημαίνει ταυτότητα/κατάσταση. Για ύπαρξη ('c'è') πρέπει να χρησιμοποιηθεί το 'υπάρχει'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'C'è un problema.'",
+     "el": "Μετάφρασε: 'C'è un problema.'"
+    },
+    "solution": "Υπάρχει ένα πρόβλημα.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_el_syn_001"
+   ],
+   "tags": [
+    "existential",
+    "iparhei",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_el_syn_003",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 30,
+   "title": {
+    "it": "Imperativo: verbo all'inizio, negazione con 'μη(ν)'",
+    "el": "Προστακτική: ρήμα στην αρχή, άρνηση με 'μη(ν)'"
+   },
+   "summary": {
+    "it": "L'imperativo greco usa forme specifiche e 'μη(ν)' per il divieto, mai 'όχι'.",
+    "el": "Η ελληνική προστακτική χρησιμοποιεί ειδικούς τύπους και το 'μη(ν)' για απαγόρευση, ποτέ το 'όχι'."
+   },
+   "explanation": {
+    "it": "L'imperativo affermativo in greco si forma con desinenze specifiche (es. διάβαζε, έλα). Per la forma negativa (non fare!), il greco non usa l'avverbio di negazione standard 'όχι' (no), bensì la particella 'μη' o 'μην' (davanti a vocale) seguita dal verbo. L'italiano usa semplicemente 'non' + imperativo/infinito.",
+    "el": "Η καταφατική προστακτική στα ελληνικά σχηματίζεται με ειδικές καταλήξεις. Για την αρνητική (μη κάνεις!), τα ελληνικά δεν χρησιμοποιούν το 'όχι', αλλά το μόριο 'μη' ή 'μην' πριν από το ρήμα. Στα ιταλικά χρησιμοποιείται απλώς το 'non'."
+   },
+   "contrast": {
+    "it": "Italiano: 'Non fare!' (non + infinito). Greco: 'Μην κάνεις!' (μη + congiuntivo/prost.).",
+    "el": "Ιταλικά: 'Non fare!'. Ελληνικά: 'Μην κάνεις!' (μη + ρήμα)."
+   },
+   "examples": [
+    {
+     "l1": "Apri la porta!",
+     "l2": "Άνοιξε την πόρτα!"
+    },
+    {
+     "l1": "Non aprire la porta!",
+     "l2": "Μην ανοίξεις την πόρτα!",
+     "hint": {
+      "it": "negazione con μην",
+      "el": "άρνηση με μην"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Όχι άνοιξε την πόρτα.",
+    "correct": "Μην ανοίξεις την πόρτα.",
+    "why": {
+     "it": "'Όχι' si usa solo per rispondere 'no' o negare un sostantivo. Per negare un verbo all'imperativo serve 'μη(ν)'.",
+     "el": "Το 'Όχι' χρησιμοποιείται για απάντηση ή άρνηση ουσιαστικού. Για άρνηση ρήματος στην προστακτική χρειάζεται το 'μη(ν)'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Non parlare!'",
+     "el": "Μετάφρασε: 'Non parlare!'"
+    },
+    "solution": "Μην μιλάς!",
+    "accepted": [
+     "Μην μιλήσεις!"
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_el_syn_001"
+   ],
+   "tags": [
+    "imperative",
+    "negation",
+    "min"
+   ]
+  },
+  {
+   "id": "gr_a1_el_con_001",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 10,
+   "title": {
+    "it": "e, ma, o, perché: collegamenti senza inversione",
+    "el": "και, αλλά, ή, επειδή: σύνδεση χωρίς αλλαγή σειράς"
+   },
+   "summary": {
+    "it": "Le congiunzioni greche mantengono l'ordine SVO, come in italiano.",
+    "el": "Οι ελληνικοί σύνδεσμοι διατηρούν τη σειρά SVO, όπως στα ιταλικά."
+   },
+   "explanation": {
+    "it": "Le congiunzioni più comuni sono 'και' (e), 'αλλά' (ma), 'ή' (o) ed 'επειδή' (perché). A differenza del tedesco, in greco (come in italiano) queste parole non cambiano l'ordine delle parole nella frase che introducono. Dopo 'επειδή' segue normalmente Soggetto-Verbo-Oggetto.",
+    "el": "Οι πιο συχνοί σύνδεσμοι είναι 'και', 'αλλά', 'ή' και 'επειδή'. Όπως και στα ιταλικά, αυτοί οι σύνδεσμοι δεν αλλάζουν τη σειρά των λέξεων στην πρόταση που εισάγουν. Μετά το 'επειδή' ακολουθεί κανονικά Υποκείμενο-Ρήμα-Αντικείμενο."
+   },
+   "contrast": {
+    "it": "Italiano e Greco: la congiunzione non sposta il verbo alla fine.",
+    "el": "Ιταλικά και Ελληνικά: ο σύνδεσμος δεν στέλνει το ρήμα στο τέλος."
+   },
+   "examples": [
+    {
+     "l1": "Sono stanco ma felice.",
+     "l2": "Είμαι κουρασμένος αλλά χαρούμενος."
+    },
+    {
+     "l1": "Imparo il greco perché mi piace.",
+     "l2": "Μαθαίνω ελληνικά επειδή μου αρέσει.",
+     "hint": {
+      "it": "ordine normale dopo επειδή",
+      "el": "κανονική σειρά μετά το επειδή"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Μαθαίνω ελληνικά επειδή αρέσει μου.",
+    "correct": "Μαθαίνω ελληνικά επειδή μου αρέσει.",
+    "why": {
+     "it": "In greco i pronomi deboli (μου) precedono il verbo, anche dopo una congiunzione.",
+     "el": "Στα ελληνικά οι αδύναμες αντωνυμίες (μου) precedούν το ρήμα, ακόμα και μετά από σύνδεσμο."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Resto a casa perché piove.'",
+     "el": "Μετάφρασε: 'Resto a casa perché piove.'"
+    },
+    "solution": "Μένω σπίτι επειδή βρέχει.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_el_syn_001"
+   ],
+   "tags": [
+    "conjunctions",
+    "epeidi",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_el_vrb_001",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 10,
+   "title": {
+    "it": "Presente: abitudini e azioni in corso",
+    "el": "Ενεστώτας: συνήθειες και τρέχουσες πράξεις"
+   },
+   "summary": {
+    "it": "Un solo presente in greco copre sia 'io faccio' che 'sto facendo'.",
+    "el": "Ένας μόνος Ενεστώτας στα ελληνικά καλύπτει και το 'κάνω' και το 'κάνω τώρα'."
+   },
+   "explanation": {
+    "it": "L'italiano usa il presente semplice per le abitudini e 'stare + gerundio' per le azioni in corso. Il greco non ha una forma progressiva equivalente: il presente (Ενεστώτας) si usa per entrambi i casi. Il contesto o parole come 'τώρα' (adesso) chiariscono se l'azione è in corso.",
+    "el": "Τα ιταλικά χρησιμοποιούν τον Ενεστώτα για συνήθειες και το 'stare + γερούνδιο' για τρέχουσες πράξεις. Τα ελληνικά δεν έχουν αντίστοιχο συνεχή τύπο: ο Ενεστώτας χρησιμοποιείται και για τις δύο περιπτώσεις."
+   },
+   "contrast": {
+    "it": "Italiano: due forme (faccio / sto facendo). Greco: una sola forma (κάνω).",
+    "el": "Ιταλικά: δύο τύποι. Ελληνικά: ένας τύπος (κάνω)."
+   },
+   "examples": [
+    {
+     "l1": "Bevo il caffè ogni mattina.",
+     "l2": "Πίνω καφέ κάθε πρωί."
+    },
+    {
+     "l1": "Sto lavorando adesso.",
+     "l2": "Δουλεύω τώρα.",
+     "hint": {
+      "it": "nessun gerundio in greco",
+      "el": "χωρίς γερούνδιο στα ελληνικά"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Είμαι δουλεύοντας τώρα.",
+    "correct": "Δουλεύω τώρα.",
+    "why": {
+     "it": "Il greco non traduce 'stare + gerundio'. Si usa semplicemente il presente.",
+     "el": "Τα ελληνικά δεν μεταφράζουν το 'stare + gerundio'. Χρησιμοποιείται απλώς ο Ενεστώτας."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Cosa stai facendo?'",
+     "el": "Μετάφρασε: 'Cosa stai facendo?'"
+    },
+    "solution": "Τι κάνεις;",
+    "accepted": [
+     "Τι κάνεις τώρα;"
+    ]
+   },
+   "tags": [
+    "present_simple",
+    "continuous",
+    "habits"
+   ]
+  },
+  {
+   "id": "gr_a1_el_vrb_002",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 20,
+   "title": {
+    "it": "Passato prossimo vs. Αόριστος (Passato semplice)",
+    "el": "Passato prossimo vs. Αόριστος (Απλός παρελθοντικός χρόνος)"
+   },
+   "summary": {
+    "it": "L'italiano usa ausiliare + participio; il greco usa un tema verbale specifico con desinenze.",
+    "el": "Τα ιταλικά χρησιμοποιούν βοηθητικό + μετοχή. Τα ελληνικά χρησιμοποιούν ειδικό θέμα με καταλήξεις."
+   },
+   "explanation": {
+    "it": "Per esprimere un'azione conclusa nel passato, l'italiano usa il passato prossimo (ho mangiato). Il greco utilizza l'Αόριστος (έφαγα), che si forma aggiungendo una desinenza passata a un tema verbale spesso modificato (con augmento 'ε-' all'inizio). Non ci sono ausiliari come 'avere' o 'essere'.",
+    "el": "Για να εκφράσετε μια ολοκληρωμένη πράξη στο παρελθόν, τα ιταλικά χρησιμοποιούν τον Passato prossimo. Τα ελληνικά χρησιμοποιούν τον Αόριστο (έφαγα), ο οποίος σχηματίζεται με ειδική κατάληξη και συχνά με την αύξηση 'ε-' στην αρχή. Δεν υπάρχουν βοηθητικά ρήματα."
+   },
+   "contrast": {
+    "it": "Italiano: ho comprato (ausiliare + participio). Greco: αγόρασα (tema + desinenza).",
+    "el": "Ιταλικά: ho comprato. Ελληνικά: αγόρασα."
+   },
+   "examples": [
+    {
+     "l1": "Ho comprato un libro.",
+     "l2": "Αγόρασα ένα βιβλίο."
+    },
+    {
+     "l1": "Siamo andati al cinema.",
+     "l2": "Πήγαμε στον κινηματογράφο.",
+     "hint": {
+      "it": "nessun ausiliare 'essere'",
+      "el": "χωρίς βοηθητικό 'essere'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Έχω αγοράσει ένα βιβλίο χθες.",
+    "correct": "Αγόρασα ένα βιβλίο χθες.",
+    "why": {
+     "it": "'Έχω αγοράσει' è il passato prossimo greco (Parakeimenos), usato per azioni con effetto sul presente. Per 'ieri' serve l'Aoristo.",
+     "el": "Το 'Έχω αγοράσει' είναι Παρακείμενος. Για πράξεις στο παρελθόν (χθες) χρειάζεται ο Αόριστος."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Ho visto Maria.'",
+     "el": "Μετάφρασε: 'Ho visto Maria.'"
+    },
+    "solution": "Είδα τη Μαρία.",
+    "accepted": [
+     "Είδα την Μαρία."
+    ]
+   },
+   "tags": [
+    "aorist",
+    "past_tense",
+    "no_auxiliary"
+   ]
+  },
+  {
+   "id": "gr_a1_el_vrb_003",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 30,
+   "title": {
+    "it": "Futuro: la particella 'θα'",
+    "el": "Μέλλοντας: το μόριο 'θα'"
+   },
+   "summary": {
+    "it": "Il futuro greco si forma semplicemente con 'θα' + verbo, senza desinenze speciali.",
+    "el": "Ο ελληνικός μέλλοντας σχηματίζεται απλά με 'θα' + ρήμα."
+   },
+   "explanation": {
+    "it": "Mentre l'italiano ha desinenze specifiche per il futuro (mangerò, partirò), il greco utilizza la particella invariabile 'θα' posta prima del verbo. Il verbo che segue 'θα' ha una forma specifica (spesso simile all'Aoristo o al Presente, a seconda se l'azione è puntuale o continua), ma non cambia per persona.",
+    "el": "Ενώ τα ιταλικά έχουν ειδικές καταλήξεις για τον μέλλοντα, τα ελληνικά χρησιμοποιούν το άκλιτο μόριο 'θα' πριν από το ρήμα. Το ρήμα που ακολουθεί δεν αλλάζει κατά πρόσωπο."
+   },
+   "contrast": {
+    "it": "Italiano: desinenze (-ò, -ai). Greco: particella 'θα' + verbo.",
+    "el": "Ιταλικά: καταλήξεις. Ελληνικά: μόριο 'θα' + ρήμα."
+   },
+   "examples": [
+    {
+     "l1": "Domani partirò.",
+     "l2": "Αύριο θα φύγω."
+    },
+    {
+     "l1": "Cosa farai?",
+     "l2": "Τι θα κάνεις;",
+     "hint": {
+      "it": "θα prima del verbo",
+      "el": "θα πριν από το ρήμα"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Αύριο φύγω.",
+    "correct": "Αύριο θα φύγω.",
+    "why": {
+     "it": "Senza 'θα', il verbo è interpretato come presente o congiuntivo. 'θα' è obbligatorio per il futuro.",
+     "el": "Χωρίς το 'θα', το ρήμα εκλαμβάνεται ως Ενεστώτας ή Υποτακτική. Το 'θα' είναι υποχρεωτικό."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Lavorerò molto.'",
+     "el": "Μετάφρασε: 'Lavorerò molto.'"
+    },
+    "solution": "Θα δουλέψω πολύ.",
+    "accepted": []
+   },
+   "tags": [
+    "future",
+    "tha",
+    "particles"
+   ]
+  },
+  {
+   "id": "gr_a1_el_vrb_004",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 40,
+   "title": {
+    "it": "Mi piace: costruzione inversa con 'μου αρέσει'",
+    "el": "Μου αρέσει: αντίστροφη δομή"
+   },
+   "summary": {
+    "it": "In italiano 'mi piace il caffè' (il caffè è soggetto). In greco 'μου αρέσει ο καφές'.",
+    "el": "Στα ιταλικά 'mi piace il caffè'. Στα ελληνικά 'μου αρέσει ο καφές'."
+   },
+   "explanation": {
+    "it": "Il verbo 'piacere' in italiano richiede un pronome indiretto (mi, ti, gli). In greco si usa 'αρέσει' (piace) preceduto dal pronome debole al genitivo (μου, σου, του). La cosa che piace è il soggetto della frase e va all'articolo determinativo e al caso nominativo.",
+    "el": "Το ρήμα 'αρέσει' στα ελληνικά προηγείται από την αδύναμη αντωνυμία στη γενική (μου, σου, του). Αυτό που αρέσει είναι το υποκείμενο της πρότασης και μπαίνει σε ονομαστική πτώση."
+   },
+   "contrast": {
+    "it": "Italiano: Mi (a me) piace la musica. Greco: Μου (di me) αρέσει η μουσική.",
+    "el": "Ιταλικά: Mi piace la musica. Ελληνικά: Μου αρέσει η μουσική."
+   },
+   "examples": [
+    {
+     "l1": "Mi piace il caffè.",
+     "l2": "Μου αρέσει ο καφές."
+    },
+    {
+     "l1": "Ti piace la Grecia?",
+     "l2": "Σου αρέσει η Ελλάδα;",
+     "hint": {
+      "it": "soggetto al nominativo",
+      "el": "υποκείμενο σε ονομαστική"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Μου αρέσει τον καφέ.",
+    "correct": "Μου αρέσει ο καφές.",
+    "why": {
+     "it": "La cosa che piace è il soggetto, quindi deve essere al Nominativo (ο καφές), non all'Accusativo.",
+     "el": "Αυτό που αρέσει είναι το υποκείμενο, άρα πρέπει να είναι σε Ονομαστική (ο καφές), όχι σε Αιτιατική."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Mi piacciono le mele.'",
+     "el": "Μετάφρασε: 'Mi piacciono le mele.'"
+    },
+    "solution": "Μου αρέσουν τα μήλα.",
+    "accepted": []
+   },
+   "tags": [
+    "likes",
+    "genitive",
+    "subject"
+   ]
+  },
+  {
+   "id": "gr_a1_el_bhv_001",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 10,
+   "title": {
+    "it": "am / is / are: 'essere' mai omesso",
+    "el": "am / is / are: το 'essere' δεν παραλείπεται ποτέ"
+   },
+   "summary": {
+    "it": "L'italiano a volte omette il verbo; il greco richiede sempre 'είμαι/είσαι/είναι'.",
+    "el": "Τα ιταλικά μερικές φορές παραλείπουν το ρήμα. Τα ελληνικά απαιτούν πάντα το 'είμαι'."
+   },
+   "explanation": {
+    "it": "In greco, come in italiano, ogni frase descrittiva necessita del verbo essere (είμαι, είσαι, είναι, είμαστε, είστε, είναι). A differenza di alcune lingue slave o orientali, il greco non permette frasi senza verbo come 'Io stanco'. Inoltre, per il meteo, il greco usa spesso 'έχει' (ha) o 'κάνει' (fa) invece di 'είναι'.",
+    "el": "Στα ελληνικά, κάθε περιγραφική πρόταση χρειάζεται το ρήμα 'είμαι'. Δεν επιτρέπονται προτάσεις χωρίς ρήμα όπως 'Εγώ κουρασμένος'. Επίσης, για τον καιρό, τα ελληνικά χρησιμοποιούν συχνά το 'έχει' ή 'κάνει' αντί για το 'είναι'."
+   },
+   "contrast": {
+    "it": "Italiano: (Io) sono stanco. Greco: Είμαι κουρασμένος. Meteo: Fa freddo = Έχει κρύο.",
+    "el": "Ιταλικά: sono stanco. Ελληνικά: Είμαι κουρασμένος. Καιρός: Fa freddo = Έχει κρύο."
+   },
+   "examples": [
+    {
+     "l1": "Sono italiano.",
+     "l2": "Είμαι Ιταλός."
+    },
+    {
+     "l1": "Oggi fa freddo.",
+     "l2": "Σήμερα έχει κρύο.",
+     "hint": {
+      "it": "meteo con 'avere' (έχει)",
+      "el": "καιρός με 'έχω' (έχει)"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Είναι κρύο σήμερα.",
+    "correct": "Έχει κρύο σήμερα.",
+    "why": {
+     "it": "Per le sensazioni atmosferiche (freddo, caldo), il greco usa 'έχει' (letteralmente: ha freddo), non 'είναι' (è).",
+     "el": "Για τον καιρό (κρύο, ζέστη), τα ελληνικά χρησιμοποιούν το 'έχει', όχι το 'είναι'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Siamo pronti.'",
+     "el": "Μετάφρασε: 'Siamo pronti.'"
+    },
+    "solution": "Είμαστε έτοιμοι.",
+    "accepted": []
+   },
+   "tags": [
+    "be",
+    "eimai",
+    "weather"
+   ]
+  },
+  {
+   "id": "gr_a1_el_bhv_002",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 20,
+   "title": {
+    "it": "Avere stati fisici: 'ho fame' vs 'πεινάω'",
+    "el": "Έχω για καταστάσεις: 'ho fame' vs 'πεινάω'"
+   },
+   "summary": {
+    "it": "L'italiano usa 'avere' per fame/sete; il greco usa verbi specifici.",
+    "el": "Τα ιταλικά χρησιμοποιούν το 'avere' για πείνα/δίψα. Τα ελληνικά χρησιμοποιούν ειδικά ρήματα."
+   },
+   "explanation": {
+    "it": "In italiano si dice 'ho fame', 'ho sete', 'ho sonno' usando il verbo avere. Il greco non traduce questi stati con 'έχω' (avere), ma utilizza verbi propri: 'πεινάω' (ho fame), 'διψάω' (ho sete), 'νυστάζω' (ho sonno). 'Έχω' si usa solo per il possesso reale o relazioni.",
+    "el": "Στα ιταλικά λέμε 'ho fame', 'ho sete' με το ρήμα avere. Τα ελληνικά δεν χρησιμοποιούν το 'έχω' για αυτές τις καταστάσεις, αλλά ειδικά ρήματα: 'πεινάω', 'διψάω', 'νυστάζω'. Το 'έχω' χρησιμοποιείται μόνο για πραγματική κατοχή."
+   },
+   "contrast": {
+    "it": "Italiano: ho fame (avere + sostantivo). Greco: πεινάω (verbo).",
+    "el": "Ιταλικά: ho fame. Ελληνικά: πεινάω."
+   },
+   "examples": [
+    {
+     "l1": "Ho fame.",
+     "l2": "Πεινάω."
+    },
+    {
+     "l1": "Ho un fratello.",
+     "l2": "Έχω έναν αδερφό.",
+     "hint": {
+      "it": "possesso reale: usare 'έχω'",
+      "el": "πραγματική κατοχή: χρήση του 'έχω'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Έχω πείνα.",
+    "correct": "Πεινάω.",
+    "why": {
+     "it": "Tradurre letteralmente 'avere fame' con 'έχω πείνα' è un errore comune. Si deve usare il verbo 'πεινάω'.",
+     "el": "Η κατά λέξη μετάφραση 'έχω πείνα' είναι λάθος. Πρέπει να χρησιμοποιηθεί το ρήμα 'πεινάω'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Ho sete.'",
+     "el": "Μετάφρασε: 'Ho sete.'"
+    },
+    "solution": "Διψάω.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_el_bhv_001"
+   ],
+   "tags": [
+    "have",
+    "states",
+    "peinao"
+   ]
+  },
+  {
+   "id": "gr_a1_el_mdl_001",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 10,
+   "title": {
+    "it": "Verbi modali: 'μπορώ' e 'πρέπει' + να",
+    "el": "Μπορώ και Πρέπει: χρήση με το 'να'"
+   },
+   "summary": {
+    "it": "Il greco non ha l'infinito; dopo i modali si usa 'να' + congiuntivo.",
+    "el": "Τα ελληνικά δεν έχουν απαρέμφατο. Μετά τα modali χρησιμοποιείται το 'να'."
+   },
+   "explanation": {
+    "it": "In italiano, i verbi modali (potere, dovere, volere) sono seguiti dall'infinito ('posso andare'). Il greco moderno ha perso l'infinito. Per esprimere 'posso andare' o 'devo partire', si usa il verbo modale (μπορώ, πρέπει) seguito dalla particella 'να' e dal verbo al congiuntivo (che ha le stesse desinenze del presente o dell'aoristo).",
+    "el": "Στα ιταλικά, τα τροπικά ρήματα ακολουθούνται από απαρέμφατο. Τα νέα ελληνικά δεν έχουν απαρέμφατο. Για να πείτε 'posso andare', χρησιμοποιείτε το τροπικό ρήμα (μπορώ, πρέπει) ακολουθούμενο από το μόριο 'να' και το ρήμα σε υποτακτική."
+   },
+   "contrast": {
+    "it": "Italiano: posso nuotare (infinito). Greco: μπορώ να κολυμπήσω (να + verbo).",
+    "el": "Ιταλικά: posso nuotare. Ελληνικά: μπορώ να κολυμπήσω."
+   },
+   "examples": [
+    {
+     "l1": "Posso nuotare.",
+     "l2": "Μπορώ να κολυμπήσω."
+    },
+    {
+     "l1": "Devo andare a casa.",
+     "l2": "Πρέπει να πάω σπίτι.",
+     "hint": {
+      "it": "να + verbo",
+      "el": "να + ρήμα"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Μπορώ κολυμπήσω.",
+    "correct": "Μπορώ να κολυμπήσω.",
+    "why": {
+     "it": "La particella 'να' è obbligatoria per introdurre il secondo verbo. Senza 'να', la frase è agrammaticale.",
+     "el": "Το μόριο 'να' είναι υποχρεωτικό για την εισαγωγή του δεύτερου ρήματος. Χωρίς 'να', η πρόταση είναι αγράμματη."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Devo dormire.'",
+     "el": "Μετάφρασε: 'Devo dormire.'"
+    },
+    "solution": "Πρέπει να κοιμηθώ.",
+    "accepted": [
+     "Πρέπει να κοιμάμαι."
+    ]
+   },
+   "tags": [
+    "modal_verbs",
+    "na",
+    "subunctive"
+   ]
+  },
+  {
+   "id": "gr_a1_el_qst_001",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 10,
+   "title": {
+    "it": "Domande W: accenti obbligatori su 'Πού' e 'Πότε'",
+    "el": "Ερωτήσεις W: υποχρεωτικοί τόνοι στο 'Πού' e 'Πότε'"
+   },
+   "summary": {
+    "it": "Le parole interrogative greche richiedono l'accento tonico per non confondersi con i pronomi relativi.",
+    "el": "Οι ελληνικές ερωτηματικές λέξεις χρειάζονται τόνο για να μην μπερδεύονται με τις αναφορικές."
+   },
+   "explanation": {
+    "it": "In greco, le parole come 'dove' (πού) e 'quando' (πότε) devono sempre avere l'accento scritto. Senza accento, 'που' e 'ποτε' diventano pronomi relativi o avverbi di tempo ('che', 'mai'). Altre parole come 'τι' (cosa) e 'ποιος' (chi) mantengono la loro forma. L'ordine delle parole rimane SVO o VSO.",
+    "el": "Στα ελληνικά, λέξεις όπως το 'πού' και το 'πότε' πρέπει πάντα να τονίζονται γραπτώς. Χωρίς τόνο, γίνονται αναφορικές αντωνυμίες ή επιρρήματα. Άλλες λέξεις όπως το 'τι' και το 'ποιος' διατηρούν τη μορφή τους."
+   },
+   "contrast": {
+    "it": "Italiano: Dove abiti? Greco: Πού μένεις; (l'accento è vitale).",
+    "el": "Ιταλικά: Dove abiti? Ελληνικά: Πού μένεις; (ο τόνος είναι ζωτικός)."
+   },
+   "examples": [
+    {
+     "l1": "Dove abiti?",
+     "l2": "Πού μένεις;"
+    },
+    {
+     "l1": "Quando parti?",
+     "l2": "Πότε φεύγεις;",
+     "hint": {
+      "it": "accento acuto sulla prima sillaba",
+      "el": "οξύτονο ή παροξύτονο ανάλογα τη λέξη"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Που μένεις;",
+    "correct": "Πού μένεις;",
+    "why": {
+     "it": "'Που' senza accento significa 'che/quale' (relativo). Per la domanda 'dove', l'accento 'Πού' è obbligatorio.",
+     "el": "Το 'Που' χωρίς τόνο σημαίνει 'che' (αναφορικό). Για την ερώτηση 'dove', ο τόνος 'Πού' είναι υποχρεωτικός."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Cosa leggi?'",
+     "el": "Μετάφρασε: 'Cosa leggi?'"
+    },
+    "solution": "Τι διαβάζεις;",
+    "accepted": []
+   },
+   "tags": [
+    "wh_questions",
+    "accents",
+    "pou"
+   ]
+  },
+  {
+   "id": "gr_a1_el_qst_002",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 20,
+   "title": {
+    "it": "Negazione: 'δεν' per l'indicativo",
+    "el": "Άρνηση: 'δεν' για την οριστική"
+   },
+   "summary": {
+    "it": "L'italiano usa 'non'; il greco usa 'δεν' davanti ai verbi all'indicativo.",
+    "el": "Τα ιταλικά χρησιμοποιούν το 'non'. Τα ελληνικά χρησιμοποιούν το 'δεν' πριν την οριστική."
+   },
+   "explanation": {
+    "it": "Per negare una frase dichiarativa (presente, passato, futuro), il greco pospone la particella 'δεν' direttamente prima del verbo (o prima di 'θα' e 'θα'). Non si usa mai 'όχι' (no) per negare un verbo. 'Όχι' si usa solo come risposta breve o per negare un sostantivo.",
+    "el": "Για να αρνήσετε μια δηλωτική πρόταση, τα ελληνικά χρησιμοποιούν το μόριο 'δεν' ακριβώς πριν από το ρήμα. Δεν χρησιμοποιείται ποτέ το 'όχι' για άρνηση ρήματος. Το 'όχι' χρησιμοποιείται μόνο ως σύντομη απάντηση."
+   },
+   "contrast": {
+    "it": "Italiano: Non capisco. Greco: Δεν καταλαβαίνω.",
+    "el": "Ιταλικά: Non capisco. Ελληνικά: Δεν καταλαβαίνω."
+   },
+   "examples": [
+    {
+     "l1": "Non capisco.",
+     "l2": "Δεν καταλαβαίνω."
+    },
+    {
+     "l1": "Non andrò al cinema.",
+     "l2": "Δεν θα πάω στον κινηματογράφο.",
+     "hint": {
+      "it": "δεν prima di θα",
+      "el": "δεν πριν από το θα"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Όχι καταλαβαίνω.",
+    "correct": "Δεν καταλαβαίνω.",
+    "why": {
+     "it": "'Όχι' significa 'no'. Per negare l'azione del verbo serve la particella 'δεν'.",
+     "el": "Το 'Όχι' σημαίνει 'no'. Για την άρνηση της πράξης χρειάζεται το μόριο 'δεν'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Non ho tempo.'",
+     "el": "Μετάφρασε: 'Non ho tempo.'"
+    },
+    "solution": "Δεν έχω χρόνο.",
+    "accepted": []
+   },
+   "tags": [
+    "negation",
+    "den",
+    "indicative"
+   ]
+  },
+  {
+   "id": "gr_a1_el_qst_003",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 30,
+   "title": {
+    "it": "Risposte brevi: Ναι (Sì) e Όχι (No)",
+    "el": "Σύντομες απαντήσεις: Ναι e Όχι"
+   },
+   "summary": {
+    "it": "'Ναι' significa Sì, 'Όχι' significa No. Attenzione alla pronuncia!",
+    "el": "Το 'Ναι' σημαίνει Sì, το 'Όχι' σημαίνει No."
+   },
+   "explanation": {
+    "it": "Le parole per affermare e negare in greco sono 'Ναι' (Sì) e 'Όχι' (No). Per un italofono, 'Ναι' può suonare simile al napoletano 'nè' o ad altre interiezioni, ma significa inequivocabilmente 'Sì'. Nelle risposte brevi, i greci spesso ripetono il verbo o usano solo 'Ναι/Όχι'.",
+    "el": "Οι λέξεις για κατάφαση και άρνηση στα ελληνικά είναι 'Ναι' και 'Όχι'. Στις σύντομες απαντήσεις, οι Έλληνες συχνά επαναλαμβάνουν το ρήμα ή χρησιμοποιούν απλώς το 'Ναι' ή το 'Όχι'."
+   },
+   "contrast": {
+    "it": "Italiano: Sì / No. Greco: Ναι / Όχι.",
+    "el": "Ιταλικά: Sì / No. Ελληνικά: Ναι / Όχι."
+   },
+   "examples": [
+    {
+     "l1": "Ti piace il caffè? - Sì.",
+     "l2": "Σου αρέσει ο καφές; - Ναι."
+    },
+    {
+     "l1": "Sei italiano? - No.",
+     "l2": "Είσαι Ιταλός; - Όχι.",
+     "hint": {
+      "it": "Όχι per negare",
+      "el": "Όχι για άρνηση"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ναι (pensando che significhi No).",
+    "correct": "Όχι (per dire No).",
+    "why": {
+     "it": "Confondere 'Ναι' con 'No' è un classico falso amico per chi inizia. Ricorda: Ναι = Sì.",
+     "el": "Η σύγχυση του 'Ναι' με το 'No' είναι συχνή. Θυμηθείτε: Ναι = Sì."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Come dici 'Sì, lo voglio' in greco?",
+     "el": "Πώς λέτε 'Sì, lo voglio' στα ελληνικά;"
+    },
+    "solution": "Ναι, το θέλω.",
+    "accepted": []
+   },
+   "tags": [
+    "short_answers",
+    "ne",
+    "ochi"
+   ]
+  },
+  {
+   "id": "gr_a1_el_nou_001",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 10,
+   "title": {
+    "it": "Tre generi: maschile, femminile e neutro",
+    "el": "Τρία γένη: αρσενικό, θηλυκό και ουδέτερο"
+   },
+   "summary": {
+    "it": "Il greco ha il genere neutro (το), che l'italiano non possiede.",
+    "el": "Τα ελληνικά έχουν το ουδέτερο γένος (το), που δεν υπάρχει στα ιταλικά."
+   },
+   "explanation": {
+    "it": "Mentre l'italiano ha solo maschile e femminile, il greco mantiene l'antico genere neutro. Molti oggetti inanimati e concetti sono neutri (es. το βιβλίο - il libro, το σπίτι - la casa, το νερό - l'acqua). Gli articoli determinativi sono: ο (m), η (f), το (n).",
+    "el": "Ενώ τα ιταλικά έχουν μόνο αρσενικό και θηλυκό, τα ελληνικά διατηρούν το ουδέτερο γένος. Πολλά άψυχα αντικείμενα είναι ουδέτερα (π.χ. το βιβλίο, το σπίτι). Τα οριστικά άρθρα είναι: ο, η, το."
+   },
+   "contrast": {
+    "it": "Italiano: il libro (m), la casa (f). Greco: το βιβλίο (n), το σπίτι (n).",
+    "el": "Ιταλικά: il libro, la casa. Ελληνικά: το βιβλίο, το σπίτι."
+   },
+   "examples": [
+    {
+     "l1": "Il libro è buono.",
+     "l2": "Το βιβλίο είναι καλό."
+    },
+    {
+     "l1": "L'acqua è fredda.",
+     "l2": "Το νερό είναι κρύο.",
+     "hint": {
+      "it": "acqua è neutro in greco",
+      "el": "το νερό είναι ουδέτερο"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ο βιβλίο.",
+    "correct": "Το βιβλίο.",
+    "why": {
+     "it": "Non dare per scontato il genere italiano. 'Libro' è maschile in italiano, ma neutro (το) in greco.",
+     "el": "Μην υποθέτετε το γένος με βάση τα ιταλικά. Το 'βιβλίο' είναι ουδέτερο."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Quale articolo usi per 'το παιδί' (il bambino)?",
+     "el": "Ποιο άρθρο χρησιμοποιείτε για το 'το παιδί';"
+    },
+    "solution": "το",
+    "accepted": []
+   },
+   "tags": [
+    "articles",
+    "gender",
+    "neuter"
+   ]
+  },
+  {
+   "id": "gr_a1_el_nou_002",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 20,
+   "title": {
+    "it": "Plurali: desinenze in -ες, -α, -οι",
+    "el": "Πληθυντικοί: καταλήξεις σε -ες, -α, -οι"
+   },
+   "summary": {
+    "it": "Il greco forma il plurale cambiando la desinenza, mai aggiungendo una 's'.",
+    "el": "Τα ελληνικά σχηματίζουν τον πληθυντικό αλλάζοντας την κατάληξη."
+   },
+   "explanation": {
+    "it": "In italiano, il plurale si forma cambiando la vocale finale (-o -> -i, -a -> -e). In greco, le desinenze del plurale sono tipicamente -ες per i femminili e molti maschili, -οι per i maschili in -ος, e -α per i neutri. L'articolo cambia di conseguenza (τα, οι).",
+    "el": "Στα ιταλικά, ο πληθυντικός σχηματίζεται με αλλαγή του φωνήεντος. Στα ελληνικά, οι καταλήξεις πληθυντικού είναι συνήθως -ες, -οι και -α. Το άρθρο αλλάζει ανάλογα (τα, οι)."
+   },
+   "contrast": {
+    "it": "Italiano: i libri, le donne. Greco: τα βιβλία, οι γυναίκες.",
+    "el": "Ιταλικά: i libri, le donne. Ελληνικά: τα βιβλία, οι γυναίκες."
+   },
+   "examples": [
+    {
+     "l1": "I libri",
+     "l2": "Τα βιβλία"
+    },
+    {
+     "l1": "Le donne",
+     "l2": "Οι γυναίκες",
+     "hint": {
+      "it": "femminile plurale: -ες",
+      "el": "θηλυκό πληθυντικός: -ες"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Τα βιβλί.",
+    "correct": "Τα βιβλία.",
+    "why": {
+     "it": "Il plurale di 'το βιβλίο' è irregolare e diventa 'τα βιβλία'. Non si lascia invariato.",
+     "el": "Ο πληθυντικός του 'το βιβλίο' είναι 'τα βιβλία'. Δεν μένει απαράλλακτος."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci al plurale: 'L'amico' (Ο φίλος).",
+     "el": "Μεταφράστε στον πληθυντικό: 'L'amico' (Ο φίλος)."
+    },
+    "solution": "Οι φίλοι",
+    "accepted": []
+   },
+   "tags": [
+    "plurals",
+    "endings",
+    "nouns"
+   ]
+  },
+  {
+   "id": "gr_a1_el_det_001",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 10,
+   "title": {
+    "it": "Molto / Poco: accordo con il sostantivo",
+    "el": "Πολύ / Λίγο: συμφωνία με το ουσιαστικό"
+   },
+   "summary": {
+    "it": "'Πολύ' per non numerabili, 'πολλοί/πολλές/πολλά' per plurali numerabili.",
+    "el": "'Πολύ' για μη μετρήσιμα, 'πολλοί/πολλές/πολλά' για πληθυντικούς."
+   },
+   "explanation": {
+    "it": "In italiano, 'molto' può essere invariabile come avverbio o accordarsi come aggettivo. In greco, se usato come avverbio ('lavoro molto') è invariabile: 'πολύ'. Se usato come aggettivo con sostantivi plurali ('molti libri'), deve accordarsi in genere, numero e caso: 'πολλά βιβλία' (neutro pl.), 'πολλοί φίλοι' (masc. pl.).",
+    "el": "Στα ιταλικά, το 'molto' άλλοτε είναι άκλιτο και άλλοτε κλίνεται. Στα ελληνικά, ως επίρρημα είναι άκλιτο ('πολύ'). Ως επίθετο με πληθυντικά ουσιαστικά, κλίνεται: 'πολλά βιβλία', 'πολλοί φίλοι'."
+   },
+   "contrast": {
+    "it": "Italiano: molto tempo, molti libri. Greco: πολύ χρόνο, πολλά βιβλία.",
+    "el": "Ιταλικά: molto tempo, molti libri. Ελληνικά: πολύ χρόνο, πολλά βιβλία."
+   },
+   "examples": [
+    {
+     "l1": "Ho molto tempo.",
+     "l2": "Έχω πολύ χρόνο."
+    },
+    {
+     "l1": "Ho molti libri.",
+     "l2": "Έχω πολλά βιβλία.",
+     "hint": {
+      "it": "accordo al neutro plurale",
+      "el": "συμφωνία σε ουδέτερο πληθυντικό"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Έχω πολύ βιβλία.",
+    "correct": "Έχω πολλά βιβλία.",
+    "why": {
+     "it": "'Βιβλία' è plurale, quindi l'aggettivo deve essere flesso: 'πολλά'. 'Πολύ' va bene solo per singolari non numerabili o come avverbio.",
+     "el": "Το 'βιβλία' είναι πληθυντικός, άρα το επίθετο κλίνεται: 'πολλά'. Το 'πολύ' χρησιμοποιείται για μη μετρήσιμα ή ως επίρρημα."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Molte donne' (Le donne = οι γυναίκες).",
+     "el": "Μεταφράστε: 'Molte donne'."
+    },
+    "solution": "Πολλές γυναίκες",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_el_nou_001"
+   ],
+   "tags": [
+    "quantifiers",
+    "agreement",
+    "poly"
+   ]
+  },
+  {
+   "id": "gr_a1_el_pro_001",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 10,
+   "title": {
+    "it": "Pronomi personali: forme deboli e forti",
+    "el": "Προσωπικές αντωνυμίες: αδύναμοι και δυνατοί τύποι"
+   },
+   "summary": {
+    "it": "Il greco distingue tra pronomi tonici (εμένα) e atoni (με) posizionati prima del verbo.",
+    "el": "Τα ελληνικά διακρίνουν τους δυνατούς (εμένα) και αδύναμους (με) τύπους."
+   },
+   "explanation": {
+    "it": "Come l'italiano (me / mi), il greco ha forme forti (εμένα, εσένα) e forme deboli (με, σε). Le forme deboli si usano come oggetti diretti e si piazzano immediatamente prima del verbo: 'Τον βλέπω' (Lo vedo). Le forme forti si usano dopo preposizioni o per forte enfasi.",
+    "el": "Όπως στα ιταλικά, τα ελληνικά έχουν δυνατούς (εμένα) και αδύναμους (με) τύπους. Οι αδύναμοι τύποι χρησιμοποιούνται ως αντικείμενα και μπαίνουν ακριβώς πριν από το ρήμα: 'Τον βλέπω'. Οι δυνατοί τύποι χρησιμοποιούνται μετά από προθέσεις ή για έμφαση."
+   },
+   "contrast": {
+    "it": "Italiano: Vedo te / Ti vedo. Greco: Βλέπω εσένα / Σε βλέπω.",
+    "el": "Ιταλικά: Vedo te / Ti vedo. Ελληνικά: Βλέπω εσένα / Σε βλέπω."
+   },
+   "examples": [
+    {
+     "l1": "Ti vedo.",
+     "l2": "Σε βλέπω."
+    },
+    {
+     "l1": "Vengo con te.",
+     "l2": "Έρχομαι με εσένα.",
+     "hint": {
+      "it": "dopo preposizione: forma forte",
+      "el": "μετά από πρόθεση: δυνατός τύπος"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Βλέπω σε.",
+    "correct": "Σε βλέπω.",
+    "why": {
+     "it": "I pronomi atoni in greco precedono sempre il verbo, non lo seguono come talvolta in italiano o spagnolo.",
+     "el": "Οι αδύναμες αντωνυμίες στα ελληνικά προηγούνται πάντα του ρήματος, δεν το ακολουθούν."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Mi aiuta.'",
+     "el": "Μετάφρασε: 'Mi aiuta.'"
+    },
+    "solution": "Με βοηθάει.",
+    "accepted": []
+   },
+   "tags": [
+    "personal_pronouns",
+    "clitics",
+    "object_forms"
+   ]
+  },
+  {
+   "id": "gr_a1_el_pro_002",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 20,
+   "title": {
+    "it": "Possessivi: posposti al sostantivo (μου, σου)",
+    "el": "Κτητικές: ακολουθούν το ουσιαστικό (μου, σου)"
+   },
+   "summary": {
+    "it": "I possessivi grechi seguono il sostantivo e non cambiano per genere del possessore.",
+    "el": "Οι κτητικές στα ελληνικά ακολουθούν το ουσιαστικό."
+   },
+   "explanation": {
+    "it": "In italiano, l'aggettivo possessivo precede il nome e si accorda con l'oggetto (il mio libro, la mia casa). In greco, i possessivi atoni (μου, σου, του, της) seguono il sostantivo e sono invariabili, derivando dal caso genitivo dei pronomi. L'articolo determinativo precede il sostantivo.",
+    "el": "Στα ιταλικά, το κτητικό επίθετο προηγείται του ουσιαστικού και συμφωνεί με αυτό. Στα ελληνικά, οι άκλιτες κτητικές αντωνυμίες (μου, σου, του) ακολουθούν το ουσιαστικό. Το οριστικό άρθρο μπαίνει πριν το ουσιαστικό."
+   },
+   "contrast": {
+    "it": "Italiano: il mio libro. Greco: το βιβλίο μου (letteralmente: il libro di-me).",
+    "el": "Ιταλικά: il mio libro. Ελληνικά: το βιβλίο μου."
+   },
+   "examples": [
+    {
+     "l1": "Il mio libro",
+     "l2": "Το βιβλίο μου"
+    },
+    {
+     "l1": "La tua casa",
+     "l2": "Το σπίτι σου",
+     "hint": {
+      "it": "casa è neutro: το σπίτι",
+      "el": "το σπίτι είναι ουδέτερο"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Το μου βιβλίο.",
+    "correct": "Το βιβλίο μου.",
+    "why": {
+     "it": "Il possessivo atono non può stare tra l'articolo e il sostantivo. Deve seguire il sostantivo.",
+     "el": "Η άκλιτη κτητική δεν μπορεί να μπει μεταξύ άρθρου και ουσιαστικού. Πρέπει να ακολουθεί το ουσιαστικό."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Mio fratello' (Il fratello = ο αδερφός).",
+     "el": "Μετάφρασε: 'Mio fratello'."
+    },
+    "solution": "Ο αδερφός μου",
+    "accepted": []
+   },
+   "tags": [
+    "possessives",
+    "genitive",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_el_pro_003",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 30,
+   "title": {
+    "it": "Dimostrativi: questo (αυτός) e quello (εκείνος)",
+    "el": "Δεικτικές: αυτός (questo) e εκείνος (quello)"
+   },
+   "summary": {
+    "it": "I dimostrativi greci si usano con l'articolo determinativo e precedono il sostantivo.",
+    "el": "Οι δεικτικές αντωνυμίες στα ελληνικά χρησιμοποιούνται με το άρθρο."
+   },
+   "explanation": {
+    "it": "In italiano dici 'questo libro' o 'quella casa'. In greco, i dimostrativi (αυτός, αυτό, αυτή per 'questo'; εκείνος, εκείνο, εκείνη per 'quello') richiedono obbligatoriamente l'articolo determinativo prima di essi quando modificano un sostantivo: 'αυτός ο άντρας' (questo uomo), 'αυτό το βιβλίο' (questo libro).",
+    "el": "Στα ιταλικά λέτε 'questo libro'. Στα ελληνικά, οι δεικτικές αντωνυμίες (αυτός, εκείνος) απαιτούν υποχρεωτικά το οριστικό άρθρο όταν προσδιορίζουν ουσιαστικό: 'αυτός ο άντρας', 'αυτό το βιβλίο'."
+   },
+   "contrast": {
+    "it": "Italiano: questo libro. Greco: αυτό το βιβλίο (questo il libro).",
+    "el": "Ιταλικά: questo libro. Ελληνικά: αυτό το βιβλίο."
+   },
+   "examples": [
+    {
+     "l1": "Questo libro è buono.",
+     "l2": "Αυτό το βιβλίο είναι καλό."
+    },
+    {
+     "l1": "Quella donna",
+     "l2": "Εκείνη η γυναίκα",
+     "hint": {
+      "it": "articolo obbligatorio",
+      "el": "υποχρεωτικό άρθρο"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Αυτός βιβλίο.",
+    "correct": "Αυτό το βιβλίο.",
+    "why": {
+     "it": "Manca l'articolo e l'accordo di genere. 'Libro' è neutro, quindi 'αυτό το βιβλίο'.",
+     "el": "Λείπει το άρθρο και η συμφωνία γένους. Το 'βιβλίο' είναι ουδέτερο: 'αυτό το βιβλίο'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Questi amici' (Gli amici = οι φίλοι).",
+     "el": "Μεταφράστε: 'Questi amici'."
+    },
+    "solution": "Αυτοί οι φίλοι",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_el_nou_001"
+   ],
+   "tags": [
+    "demonstratives",
+    "aftos",
+    "articles"
+   ]
+  },
+  {
+   "id": "gr_a1_el_adj_001",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 10,
+   "title": {
+    "it": "Accordo dell'aggettivo: genere, numero e caso",
+    "el": "Συμφωνία επιθέτου: γένος, αριθμός και πτώση"
+   },
+   "summary": {
+    "it": "Gli aggettivi greci cambiano desinenza anche in base al caso (Nominativo/Accusativo).",
+    "el": "Τα ελληνικά επίθετα αλλάζουν κατάληξη και ανάλογα με την πτώση."
+   },
+   "explanation": {
+    "it": "In italiano, l'aggettivo si accorda per genere e numero (il ragazzo bravo / la ragazza brava). In greco, l'aggettivo deve accordarsi anche per CASO. Se il sostantivo è all'Accusativo (oggetto), l'aggettivo deve prendere la desinenza dell'Accusativo. Es: Ο καλός φίλος (Nom.) -> Βλέπω τον καλό φίλο (Acc.).",
+    "el": "Στα ιταλικά, το επίθετο συμφωνεί σε γένος και αριθμό. Στα ελληνικά, το επίθετο πρέπει να συμφωνεί και σε ΠΤΩΣΗ. Αν το ουσιαστικό είναι σε Αιτιατική, το επίθετο παίρνει την κατάληξη της Αιτιατικής. Π.χ. Ο καλός φίλος -> Βλέπω τον καλό φίλο."
+   },
+   "contrast": {
+    "it": "Italiano: Vedo il bravo ragazzo (invariato). Greco: Βλέπω τον καλό φίλο (cambia desinenza).",
+    "el": "Ιταλικά: Vedo il bravo ragazzo. Ελληνικά: Βλέπω τον καλό φίλο."
+   },
+   "examples": [
+    {
+     "l1": "Il bravo ragazzo (soggetto)",
+     "l2": "Ο καλός φίλος"
+    },
+    {
+     "l1": "Vedo il bravo ragazzo (oggetto)",
+     "l2": "Βλέπω τον καλό φίλο.",
+     "hint": {
+      "it": "Accusativo maschile: -ο",
+      "el": "Αιτιατική αρσενικού: -ο"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Βλέπω τον καλός φίλο.",
+    "correct": "Βλέπω τον καλό φίλο.",
+    "why": {
+     "it": "L'aggettivo deve seguire il caso del sostantivo. 'Καλός' è Nominativo, qui serve l'Accusativo 'καλό'.",
+     "el": "Το επίθετο πρέπει να ακολουθεί την πτώση. Το 'καλός' είναι Ονομαστική, εδώ χρειάζεται Αιτιατική 'καλό'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Vedo la bella donna' (Η όμορφη γυναίκα).",
+     "el": "Μεταφράστε: 'Vedo la bella donna'."
+    },
+    "solution": "Βλέπω την όμορφη γυναίκα.",
+    "accepted": []
+   },
+   "tags": [
+    "adjective_endings",
+    "cases",
+    "agreement"
+   ]
+  },
+  {
+   "id": "gr_a1_el_adj_002",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 20,
+   "title": {
+    "it": "Comparativi: 'πιο' + 'από'",
+    "el": "Συγκριτικά: 'πιο' + 'από'"
+   },
+   "summary": {
+    "it": "Il comparativo di maggioranza si forma con 'πιο' + aggettivo + 'από'.",
+    "el": "Ο συγκριτικός βαθμός σχηματίζεται με 'πιο' + επίθετο + 'από'."
+   },
+   "explanation": {
+    "it": "In italiano usi 'più... di' o 'più... che'. In greco, il modo più comune e semplice per il comparativo di maggioranza è usare la parola invariabile 'πιο' (più) prima dell'aggettivo, seguita dalla preposizione 'από' (di) e dall'oggetto del confronto all'Accusativo.",
+    "el": "Στα ιταλικά χρησιμοποιείτε 'più... di'. Στα ελληνικά, ο πιο κοινός τρόπος για τον συγκριτικό είναι η άκλιτη λέξη 'πιο' πριν το επίθετο, ακολουθούμενη από την πρόθεση 'από' και το δεύτερο μέλος σύγκρισης σε Αιτιατική."
+   },
+   "contrast": {
+    "it": "Italiano: più grande di te. Greco: πιο μεγάλος από σένα.",
+    "el": "Ιταλικά: più grande di te. Ελληνικά: πιο μεγάλος από σένα."
+   },
+   "examples": [
+    {
+     "l1": "Zurigo è più grande di Berna.",
+     "l2": "Η Ζυρίχη είναι πιο μεγάλη από τη Βέρνη."
+    },
+    {
+     "l1": "Questo hotel è più costoso.",
+     "l2": "Αυτό το ξενοδοχείο είναι πιο ακριβό.",
+     "hint": {
+      "it": "nessun 'από' se non c'è confronto diretto",
+      "el": "χωρίς 'από' αν δεν υπάρχει άμεση σύγκριση"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Πιο μεγάλος που εσύ.",
+    "correct": "Πιο μεγάλος από σένα.",
+    "why": {
+     "it": "Non tradurre 'che' o 'di' con 'που' o 'di'. Per confrontare due sostantivi, il greco usa sempre 'από'.",
+     "el": "Μην μεταφράζετε το 'di' με 'που'. Για σύγκριση ουσιαστικών, τα ελληνικά χρησιμοποιούν πάντα το 'από'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Il caffè è più buono del tè.'",
+     "el": "Μεταφράστε: 'Il caffè è più buono del tè.'"
+    },
+    "solution": "Ο καφές είναι πιο καλός από το τσάι.",
+    "accepted": [
+     "Ο καφές είναι πιο νόστιμος από το τσάι."
+    ]
+   },
+   "tags": [
+    "comparatives",
+    "pio",
+    "apo"
+   ]
+  },
+  {
+   "id": "gr_a1_el_adj_003",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 30,
+   "title": {
+    "it": "Avverbi di frequenza: πάντα, ποτέ",
+    "el": "Επιρρήματα συχνότητας: πάντα, ποτέ"
+   },
+   "summary": {
+    "it": "Gli avverbi come 'sempre' e 'mai' si posizionano tipicamente dopo il verbo.",
+    "el": "Επιρρήματα όπως 'πάντα' και 'ποτέ' μπαίνουν συνήθως μετά το ρήμα."
+   },
+   "explanation": {
+    "it": "In italiano, gli avverbi di frequenza possono stare tra ausiliare e verbo o alla fine. In greco, 'πάντα' (sempre), 'συχνά' (spesso), 'μερικές φορές' (a volte) e 'ποτέ' (mai) si posizionano generalmente subito dopo il verbo o alla fine della frase. 'Ποτέ' da solo ha già valore negativo e richiede 'δεν'.",
+    "el": "Στα ιταλικά, τα επιρρήματα συχνότητας μπορούν να μπουν μεταξύ βοηθητικού και ρήματος. Στα ελληνικά, το 'πάντα', το 'συχνά' και το 'ποτέ' μπαίνουν συνήθως αμέσως μετά το ρήμα ή στο τέλος της πρότασης. Το 'ποτέ' απαιτεί το 'δεν'."
+   },
+   "contrast": {
+    "it": "Italiano: Bevo sempre il caffè. Greco: Πίνω πάντα καφέ.",
+    "el": "Ιταλικά: Bevo sempre il caffè. Ελληνικά: Πίνω πάντα καφέ."
+   },
+   "examples": [
+    {
+     "l1": "Bevo sempre il caffè.",
+     "l2": "Πίνω πάντα καφέ."
+    },
+    {
+     "l1": "Non vado mai al cinema.",
+     "l2": "Δεν πηγαίνω ποτέ στον κινηματογράφο.",
+     "hint": {
+      "it": "δεν + ποτέ (doppia negazione logica)",
+      "el": "δεν + ποτέ"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ποτέ πηγαίνω στον κινηματογράφο.",
+    "correct": "Δεν πηγαίνω ποτέ στον κινηματογράφο.",
+    "why": {
+     "it": "In greco, 'ποτέ' (mai) richiede la particella negativa 'δεν' prima del verbo. Non basta 'ποτέ' da solo.",
+     "el": "Στα ελληνικά, το 'ποτέ' απαιτεί το αρνητικό μόριο 'δεν' πριν το ρήμα."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Leggo spesso libri.'",
+     "el": "Μεταφράστε: 'Leggo spesso libri.'"
+    },
+    "solution": "Διαβάζω συχνά βιβλία.",
+    "accepted": []
+   },
+   "tags": [
+    "adverbs_frequency",
+    "panta",
+    "pote"
+   ]
+  },
+  {
+   "id": "gr_a1_el_prp_001",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 10,
+   "title": {
+    "it": "Preposizioni di luogo: 'σε' e contrazioni",
+    "el": "Προθέσεις τόπου: 'σε' και συμφύσεις"
+   },
+   "summary": {
+    "it": "La preposizione 'σε' (a, in, su) si fonde con gli articoli determinativi.",
+    "el": "Η πρόθεση 'σε' (a, in, su) ενώνεται με τα οριστικά άρθρα."
+   },
+   "explanation": {
+    "it": "Il greco usa la preposizione 'σε' per indicare stato in luogo e moto a luogo generici (a, in, su). Quando 'σε' è seguita da un articolo determinativo, si fonde con esso creando forme contratte obbligatorie: σε + το = στο, σε + την = στη(ν), σε + τον = στον, σε + τα = στα.",
+    "el": "Τα ελληνικά χρησιμοποιούν την πρόθεση 'σε' για τόπο. Όταν το 'σε' ακολουθείται από οριστικό άρθρο, ενώνεται μαζί του δημιουργώντας υποχρεωτικές συμφύσεις: σε + το = στο, σε + την = στη(ν), σε + τον = στον."
+   },
+   "contrast": {
+    "it": "Italiano: a casa, sul tavolo. Greco: στο σπίτι, πάνω στο τραπέζι.",
+    "el": "Ιταλικά: a casa, sul tavolo. Ελληνικά: στο σπίτι, πάνω στο τραπέζι."
+   },
+   "examples": [
+    {
+     "l1": "Sono a casa.",
+     "l2": "Είμαι στο σπίτι."
+    },
+    {
+     "l1": "Vado al mercato.",
+     "l2": "Πηγαίνω στην αγορά.",
+     "hint": {
+      "it": "σε + την = στην",
+      "el": "σε + την = στην"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Είμαι σε το σπίτι.",
+    "correct": "Είμαι στο σπίτι.",
+    "why": {
+     "it": "Non lasciare 'σε' e l'articolo separati. La contrazione 'στο' è grammaticalmente obbligatoria.",
+     "el": "Μην αφήνετε το 'σε' και το άρθρο χωριστά. Η σύμφυξη 'στο' είναι υποχρεωτική."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Vado al cinema' (Il cinema = ο κινηματογράφος).",
+     "el": "Μεταφράστε: 'Vado al cinema'."
+    },
+    "solution": "Πηγαίνω στον κινηματογράφο.",
+    "accepted": []
+   },
+   "tags": [
+    "prepositions",
+    "place",
+    "contractions"
+   ]
+  },
+  {
+   "id": "gr_a1_el_prp_002",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 20,
+   "title": {
+    "it": "Moto da luogo e origine: la preposizione 'από'",
+    "el": "Κατεύθυνση και προέλευση: η πρόθεση 'από'"
+   },
+   "summary": {
+    "it": "'Από' si usa per 'da', 'dal' e per l'origine, fondendosi con gli articoli.",
+    "el": "Το 'Από' χρησιμοποιείται για το 'da' και την προέλευση."
+   },
+   "explanation": {
+    "it": "Per indicare il moto da luogo o la provenienza, l'italiano usa 'da' o 'di'. Il greco utilizza la preposizione 'από'. Anche 'από' si fonde con gli articoli: από + το = από το (o απ' το), από + την = από την (o απ' την). L'oggetto di 'από' va sempre all'Accusativo.",
+    "el": "Για να δηλώσετε κίνηση από κάπου ή προέλευση, τα ελληνικά χρησιμοποιούν την πρόθεση 'από'. Το 'από' επίσης ενώνεται με τα άρθρα: από + το = από το. Το ουσιαστικό μετά το 'από' μπαίνει πάντα σε Αιτιατική."
+   },
+   "contrast": {
+    "it": "Italiano: Vengo dall'Italia. Greco: Έρχομαι από την Ιταλία.",
+    "el": "Ιταλικά: Vengo dall'Italia. Ελληνικά: Έρχομαι από την Ιταλία."
+   },
+   "examples": [
+    {
+     "l1": "Vengo dall'Italia.",
+     "l2": "Έρχομαι από την Ιταλία."
+    },
+    {
+     "l1": "Esco dal negozio.",
+     "l2": "Βγαίνω από το μαγαζί.",
+     "hint": {
+      "it": "από + accusativo",
+      "el": "από + αιτιατική"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Έρχομαι σε την Ιταλία.",
+    "correct": "Έρχομαι από την Ιταλία.",
+    "why": {
+     "it": "'Σε' indica moto a luogo o stato. Per provenienza (da) si deve usare 'από'.",
+     "el": "Το 'Σε' δηλώνει κατεύθυνση προς ή τόπο. Για προέλευση (da) χρησιμοποιείται το 'από'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Torno da scuola' (La scuola = το σχολείο).",
+     "el": "Μεταφράστε: 'Torno da scuola'."
+    },
+    "solution": "Γυρίζω από το σχολείο.",
+    "accepted": [
+     "Επιστρέφω από το σχολείο."
+    ]
+   },
+   "tags": [
+    "prepositions",
+    "direction",
+    "apo"
+   ]
+  },
+  {
+   "id": "gr_a1_el_cas_001",
+   "level": "A1",
+   "category": "cases",
+   "order": 10,
+   "title": {
+    "it": "Casi: Nominativo (soggetto) vs Accusativo (oggetto)",
+    "el": "Πτώσεις: Ονομαστική (υποκείμενο) vs Αιτιατική (αντικείμενο)"
+   },
+   "summary": {
+    "it": "Il greco cambia l'articolo e la desinenza per distinguere chi fa l'azione da chi la subisce.",
+    "el": "Τα ελληνικά αλλάζουν το άρθρο και την κατάληξη για να ξεχωρίζουν το υποκείμενο από το αντικείμενο."
+   },
+   "explanation": {
+    "it": "L'italiano si affida all'ordine delle parole (SVO) per distinguere soggetto e oggetto. Il greco, pur avendo un ordine SVO preferito, usa i CASI. Il Nominativo (Ονομαστική) marca il soggetto, l'Accusativo (Αιτιατική) marca l'oggetto diretto. Questo è evidente soprattutto nei maschili e femminili singolari: ο/η (Nom) diventano τον/τη(ν) (Acc).",
+    "el": "Τα ιταλικά βασίζονται στη σειρά των λέξεων. Τα ελληνικά χρησιμοποιούν Πτώσεις. Η Ονομαστική δείχνει το υποκείμενο, η Αιτιατική το άμεσο αντικείμενο. Αυτό φαίνεται κυρίως στα αρσενικά και θηλυκά: ο/η γίνονται τον/τη(ν)."
+   },
+   "contrast": {
+    "it": "L'uomo mangia. / Vedo l'uomo. (stessa forma). Greco: Ο άντρας τρώει. / Βλέπω τον άντρα.",
+    "el": "Ιταλικά: L'uomo mangia. / Vedo l'uomo. Ελληνικά: Ο άντρας τρώει. / Βλέπω τον άντρα."
+   },
+   "examples": [
+    {
+     "l1": "L'uomo mangia.",
+     "l2": "Ο άντρας τρώει."
+    },
+    {
+     "l1": "Vedo l'uomo.",
+     "l2": "Βλέπω τον άντρα.",
+     "hint": {
+      "it": "articolo accusativo: τον",
+      "el": "άρθρο αιτιατικής: τον"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Βλέπω ο άντρας.",
+    "correct": "Βλέπω τον άντρα.",
+    "why": {
+     "it": "L'oggetto diretto richiede l'Accusativo. Usare il Nominativo 'ο άντρας' qui è un errore grammaticale grave.",
+     "el": "Το άμεσο αντικείμενο απαιτεί Αιτιατική. Η χρήση της Ονομαστικής 'ο άντρας' εδώ είναι σοβαρό λάθος."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Cerco la donna' (Η γυναίκα).",
+     "el": "Μεταφράστε: 'Cerco la donna'."
+    },
+    "solution": "Ψάχνω τη γυναίκα.",
+    "accepted": [
+     "Ψάχνω την γυναίκα."
+    ]
+   },
+   "tags": [
+    "cases",
+    "nominative",
+    "accusative"
+   ]
+  },
+  {
+   "id": "gr_a1_el_cas_002",
+   "level": "A1",
+   "category": "cases",
+   "order": 20,
+   "title": {
+    "it": "Vocativo: chiamare qualcuno (es. 'Filippo!')",
+    "el": "Κλητική: όταν φωνάζουμε κάποιον"
+   },
+   "summary": {
+    "it": "Il greco ha un caso speciale per rivolgersi direttamente a qualcuno.",
+    "el": "Τα ελληνικά έχουν ειδική πτώση για να απευθυνόμαστε σε κάποιον."
+   },
+   "explanation": {
+    "it": "Quando chiami qualcuno per nome o ti rivolgi a lui, il greco usa il Vocativo (Κλητική). Per i nomi maschili in -ος, la desinenza cambia in -ε (es. Ο Γιάννης -> Γιάννη!, Ο φίλος -> Φίλε!). I femminili e i neutri spesso mantengono la forma del Nominativo o hanno variazioni minime.",
+    "el": "Όταν φωνάζετε κάποιον, τα ελληνικά χρησιμοποιούν την Κλητική. Για τα αρσενικά ονόματα σε -ος, η κατάληξη γίνεται -ε (π.χ. Ο Γιάννης -> Γιάννη!, Ο φίλος -> Φίλε!). Τα θηλυκά και τα ουδέτερα συχνά διατηρούν τη μορφή της Ονομαστικής."
+   },
+   "contrast": {
+    "it": "Italiano: Ciao, Mario! (invariato). Greco: Γεια σου, Μάριο! (o Γιάννη, Κύριε).",
+    "el": "Ιταλικά: Ciao, Mario! Ελληνικά: Γεια σου, Γιάννη! (Κλητική)."
+   },
+   "examples": [
+    {
+     "l1": "Ciao, amico!",
+     "l2": "Γεια σου, φίλε!"
+    },
+    {
+     "l1": "Signore, dove è l'uscita?",
+     "l2": "Κύριε, πού είναι η έξοδος;",
+     "hint": {
+      "it": "Ο κύριος -> Κύριε",
+      "el": "Ο κύριος -> Κύριε"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Γεια σου, φίλος.",
+    "correct": "Γεια σου, φίλε.",
+    "why": {
+     "it": "Non usare il Nominativo quando ti rivolgi a qualcuno. La desinenza deve essere al Vocativo (-ε).",
+     "el": "Μην χρησιμοποιείτε την Ονομαστική όταν απευθύνεστε σε κάποιον. Η κατάληξη πρέπει να είναι στην Κλητική (-ε)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Come chiami 'Ο Πέτρος' per salutarlo?",
+     "el": "Πώς φωνάζετε τον 'Ο Πέτρος' για χαιρετισμό;"
+    },
+    "solution": "Πέτρο",
+    "accepted": [
+     "Πέτρο!"
+    ]
+   },
+   "tags": [
+    "cases",
+    "vocative",
+    "addressing"
+   ]
+  }
+ ]
+}

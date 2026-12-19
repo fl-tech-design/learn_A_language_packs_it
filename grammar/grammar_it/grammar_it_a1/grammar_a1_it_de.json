@@ -1,0 +1,1819 @@
+{
+ "schema_version": "2.0.0",
+ "content_version": "0.1.0",
+ "generated": "2026-12-19",
+ "framework": "CEFR",
+ "direction": {
+  "l1": "it",
+  "l2": "de"
+ },
+ "ui_languages": [
+  "it"
+ ],
+ "l1_variant": "it-IT",
+ "l2_variant": "de-CH",
+ "content_status": "draft",
+ "review": {
+  "status": "draft",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "sources": [
+   "CEFR A1 descriptors",
+   "Goethe-Zertifikat A1",
+   "telc Deutsch A1",
+   "ÖSD Zertifikat A1"
+  ]
+ },
+ "field_docs": {
+  "id": "stabile, univoche, mai riutilizzare. Raccomandazione: prefisso L2, es. gr_a1_de_syn_001 (chiave di progresso)",
+  "level": "Livello CEFR, es. A1",
+  "category": "ID di una categoria da categories",
+  "order": "Ordinamento all'interno della categoria, a passi di 10",
+  "title": "Titolo UI, keyed by ui_languages",
+  "summary": "Una frase per la vista elenco, keyed by ui_languages",
+  "explanation": "Spiegazione dettagliata, keyed by ui_languages",
+  "contrast": "Differenza chiave L1 - L2, keyed by ui_languages",
+  "examples": "Lista di {l1, l2, hint?}; hint keyed by ui_languages",
+  "pitfall": "{wrong, correct, why}; wrong/correct in L2, why keyed by ui_languages",
+  "quick_check": "{task (ui_languages), solution (L2), accepted (L2, optional)}",
+  "prerequisites": "optional, ID di blocchi da leggere prima",
+  "exam_focus": "optional, nota d'esame, keyed by ui_languages",
+  "tags": "parole chiave libere per filtri/ricerca"
+ },
+ "levels": [
+  "A1"
+ ],
+ "levels_info": [
+  {
+   "level": "A1",
+   "title": {
+    "it": "Primi passi",
+    "de": "Erste Schritte"
+   },
+   "can_do": {
+    "it": "Capire e costruire frasi semplici su di sé e sulla vita quotidiana.",
+    "de": "Einfache Sätze über sich und den Alltag bilden und verstehen."
+   },
+   "exams": [
+    "Goethe-Zertifikat A1",
+    "telc Deutsch A1",
+    "ÖSD Zertifikat A1"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": "sentence_structure",
+   "order": 1,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Struttura della frase e ordine delle parole",
+    "de": "Satzbau und Wortstellung"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "verbs_tenses",
+   "order": 2,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Verbi e tempi",
+    "de": "Verben und Zeiten"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "be_and_have",
+   "order": 3,
+   "scope": "de",
+   "parent": "verbs_tenses",
+   "title": {
+    "it": "essere e avere",
+    "de": "sein und haben"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "modal_verbs",
+   "order": 4,
+   "scope": "de",
+   "parent": "verbs_tenses",
+   "title": {
+    "it": "Verbi modali",
+    "de": "Modalverben"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "questions_negation",
+   "order": 5,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Domande e negazione",
+    "de": "Fragen und Verneinung"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "nouns_articles",
+   "order": 6,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Sostantivi e articoli",
+    "de": "Nomen und Artikel"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "cases",
+   "order": 7,
+   "scope": "de",
+   "parent": null,
+   "title": {
+    "it": "Casi grammaticali",
+    "de": "Kasus"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "determiners_quantifiers",
+   "order": 8,
+   "scope": "shared",
+   "parent": "nouns_articles",
+   "title": {
+    "it": "Determinanti e quantificatori",
+    "de": "Begleiter und Mengenwörter"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "pronouns",
+   "order": 9,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Pronomi",
+    "de": "Pronomen"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "adjectives_adverbs",
+   "order": 10,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Aggettivi, avverbi, comparazione",
+    "de": "Adjektive, Adverbien, Steigerung"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "prepositions",
+   "order": 11,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Preposizioni",
+    "de": "Präpositionen"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "conjunctions",
+   "order": 12,
+   "scope": "shared",
+   "parent": "sentence_structure",
+   "title": {
+    "it": "Congiunzioni",
+    "de": "Konjunktionen"
+   },
+   "levels": [
+    "A1"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "gr_a1_de_syn_001",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 10,
+   "title": {
+    "it": "Ordine delle parole: il verbo al secondo posto",
+    "de": "Wortstellung: Verb an zweiter Stelle"
+   },
+   "summary": {
+    "it": "In tedesco, il verbo coniugato è sempre al secondo posto nella frase principale.",
+    "de": "Im Deutschen steht das konjugierte Verb im Hauptsatz immer an zweiter Stelle."
+   },
+   "explanation": {
+    "it": "In italiano l'ordine standard è Soggetto-Verbo-Oggetto. In tedesco, il verbo coniugato occupa rigorosamente la seconda posizione. Se inizi la frase con un avverbio o un complemento (es. 'Oggi'), il soggetto segue il verbo. Questo è diverso dall'italiano, dove l'ordine può variare.",
+    "de": "Im Italienischen ist die Grundreihenfolge Subjekt-Verb-Objekt. Im Deutschen steht das konjugierte Verb im Hauptsatz streng an zweiter Stelle. Beginnt der Satz mit einem Adverb (z. B. 'Heute'), rückt das Subjekt direkt hinter das Verb. Das ist anders als im Italienischen."
+   },
+   "contrast": {
+    "it": "Italiano: Soggetto-Verbo-Oggetto flessibile. Tedesco: Verbo sempre al secondo posto nel principale.",
+    "de": "Italienisch: flexible Subjekt-Verb-Stellung. Deutsch: Verb immer an zweiter Stelle im Hauptsatz."
+   },
+   "examples": [
+    {
+     "l1": "Oggi leggo un libro.",
+     "l2": "Heute lese ich ein Buch.",
+     "hint": {
+      "it": "avverbio, verbo, soggetto",
+      "de": "Adverb, Verb, Subjekt"
+     }
+    },
+    {
+     "l1": "Io leggo un libro.",
+     "l2": "Ich lese ein Buch."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Heute ich lese ein Buch.",
+    "correct": "Heute lese ich ein Buch.",
+    "why": {
+     "it": "Il verbo deve essere al secondo posto. Se 'Heute' è al primo, 'ich' scivola al terzo.",
+     "de": "Das Verb muss an zweiter Stelle stehen. Wenn 'Heute' vorne steht, rutscht 'ich' auf die dritte Position."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Domani andiamo al cinema.'",
+     "de": "Übersetze: 'Domani andiamo al cinema.'"
+    },
+    "solution": "Morgen gehen wir ins Kino.",
+    "accepted": []
+   },
+   "tags": [
+    "word_order",
+    "v2",
+    "syntax"
+   ]
+  },
+  {
+   "id": "gr_a1_de_syn_002",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 20,
+   "title": {
+    "it": "es gibt per 'c'è / ci sono'",
+    "de": "es gibt statt 'c'è / ci sono'"
+   },
+   "summary": {
+    "it": "Il tedesco usa 'es gibt' con l'accusativo, non 'es ist'.",
+    "de": "Deutsch nutzt 'es gibt' mit Akkusativ, nicht 'es ist'."
+   },
+   "explanation": {
+    "it": "Per dire 'c'è' o 'ci sono', il tedesco usa l'espressione fissa 'es gibt'. A differenza dell'italiano, dove il verbo 'essere' concorda con il soggetto ('c'è un parco', 'ci sono due parchi'), in tedesco 'es gibt' rimane invariato. Inoltre, il sostantivo che segue va sempre in accusativo.",
+    "de": "Für 'c'è' oder 'ci sono' nutzt Deutsch den festen Ausdruck 'es gibt'. Anders als im Italienischen, wo das Verb kongruiert ('c'è un parco', 'ci sono due parchi'), bleibt 'es gibt' unverändert. Das nachfolgende Nomen steht immer im Akkusativ."
+   },
+   "contrast": {
+    "it": "Italiano: 'c'è' (singolare), 'ci sono' (plurale). Tedesco: 'es gibt' invariabile + accusativo.",
+    "de": "Italienisch: 'c'è' (Singular), 'ci sono' (Plural). Deutsch: unveränderliches 'es gibt' + Akkusativ."
+   },
+   "examples": [
+    {
+     "l1": "C'è un parco.",
+     "l2": "Es gibt einen Park.",
+     "hint": {
+      "it": "accusativo maschile",
+      "de": "Akkusativ maskulin"
+     }
+    },
+    {
+     "l1": "Ci sono due caffè.",
+     "l2": "Es gibt zwei Cafés."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Es ist einen Park.",
+    "correct": "Es gibt einen Park.",
+    "why": {
+     "it": "'es ist' significa 'esso è'. Per l'esistenza si usa solo 'es gibt'.",
+     "de": "'es ist' bedeutet 'esso è'. Für Existenz nutzt man nur 'es gibt'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'C'è un problema.'",
+     "de": "Übersetze: 'C'è un problema.'"
+    },
+    "solution": "Es gibt ein Problem.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_syn_001"
+   ],
+   "tags": [
+    "there_is",
+    "existential",
+    "accusative"
+   ]
+  },
+  {
+   "id": "gr_a1_de_syn_003",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 30,
+   "title": {
+    "it": "Imperativo: verbo senza soggetto",
+    "de": "Imperativ: Verb ohne Subjekt"
+   },
+   "summary": {
+    "it": "L'imperativo tedesco omette il pronome e cambia la desinenza.",
+    "de": "Der deutsche Imperativ lässt das Pronomen weg und ändert die Endung."
+   },
+   "explanation": {
+    "it": "In italiano, l'imperativo usa la forma verbale specifica ('mangia!', 'mangi!'). In tedesco, si usa la radice del verbo senza desinenza per la seconda persona singolare ('Mach!'), e la forma all'infinito o coniugata per il plurale e il formale ('Macht!', 'Machen Sie!'). Il pronome soggetto non si usa mai, tranne nel formale 'Sie'.",
+    "de": "Im Italienischen nutzt der Imperativ spezifische Formen ('mangia!', 'mangi!'). Im Deutschen nimmt man den Verbstamm ohne Endung für die 2. Person Singular ('Mach!'), und die Infinitiv- oder konjugierte Form für Plural und Formal ('Macht!', 'Machen Sie!'). Das Subjektpronomen fällt weg, ausser beim formalen 'Sie'."
+   },
+   "contrast": {
+    "it": "Italiano: forme specifiche, soggetto spesso omesso. Tedesco: radice pura (du), infinito (ihr), Sie + verbo (formale).",
+    "de": "Italienisch: spezifische Formen, Subjekt oft weg. Deutsch: reiner Stamm (du), Infinitiv (ihr), Sie + Verb (formal)."
+   },
+   "examples": [
+    {
+     "l1": "Mangia la mela!",
+     "l2": "Iss den Apfel!"
+    },
+    {
+     "l1": "Aprite la porta!",
+     "l2": "Macht die Tür auf!"
+    },
+    {
+     "l1": "Si sieda, per favore.",
+     "l2": "Setzen Sie sich, bitte."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Du machst die Tür auf!",
+    "correct": "Mach die Tür auf!",
+    "why": {
+     "it": "L'imperativo singolare non usa il pronome 'du' né la desinenza '-st'.",
+     "de": "Der Singular-Imperativ nutzt weder das Pronomen 'du' noch die Endung '-st'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Bevi l'acqua!'",
+     "de": "Übersetze: 'Bevi l'acqua!'"
+    },
+    "solution": "Trink das Wasser!",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_syn_001"
+   ],
+   "tags": [
+    "imperative",
+    "word_order",
+    "politeness"
+   ]
+  },
+  {
+   "id": "gr_a1_de_con_001",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 10,
+   "title": {
+    "it": "e, ma, o: nessun cambio di ordine",
+    "de": "und, aber, oder: keine Umstellung"
+   },
+   "summary": {
+    "it": "Queste congiunzioni occupano la 'posizione zero' e non influenzano il verbo.",
+    "de": "Diese Konjunktionen stehen auf 'Position null' und beeinflussen das Verb nicht."
+   },
+   "explanation": {
+    "it": "Le congiunzioni 'und' (e), 'aber' (ma) e 'oder' (o) collegano frasi principali. In tedesco, queste parole non contano come posizione nella frase. L'ordine delle parole nella frase successiva rimane normale: Soggetto + Verbo. Questo è simile all'italiano, dove l'ordine non cambia.",
+    "de": "Die Konjunktionen 'und', 'aber' und 'oder' verbinden Hauptsätze. Im Deutschen zählen diese Wörter nicht als Position im Satz. Die Wortstellung im folgenden Satz bleibt normal: Subjekt + Verb. Das ist ähnlich wie im Italienischen."
+   },
+   "contrast": {
+    "it": "Italiano e tedesco: ordine standard dopo 'e', 'ma', 'o'.",
+    "de": "Italienisch und Deutsch: normale Wortstellung nach 'und', 'aber', 'oder'."
+   },
+   "examples": [
+    {
+     "l1": "Sono stanco, ma felice.",
+     "l2": "Ich bin müde, aber glücklich."
+    },
+    {
+     "l1": "Leggo un libro e bevo un tè.",
+     "l2": "Ich lese ein Buch und trinke einen Tee."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich bin müde, aber bin ich glücklich.",
+    "correct": "Ich bin müde, aber ich bin glücklich.",
+    "why": {
+     "it": "'aber' non causa l'inversione di soggetto e verbo come le congiunzioni subordinanti.",
+     "de": "'aber' löst keine Inversione von Subjekt und Verb aus wie unterordnende Konjunktionen."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Bevo caffè o tè.'",
+     "de": "Übersetze: 'Bevo caffè o tè.'"
+    },
+    "solution": "Ich trinke Kaffee oder Tee.",
+    "accepted": []
+   },
+   "tags": [
+    "conjunctions",
+    "coordinating",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_de_con_002",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 20,
+   "title": {
+    "it": "weil e dass: il verbo alla fine",
+    "de": "weil und dass: Verb am Ende"
+   },
+   "summary": {
+    "it": "Le congiunzioni subordinanti mandano il verbo coniugato all'ultimo posto.",
+    "de": "Unterordnende Konjunktionen schicken das konjugierte Verb ans Ende."
+   },
+   "explanation": {
+    "it": "Quando usi 'weil' (perché) o 'dass' (che), la frase diventa una secondaria. In tedesco, il verbo coniugato deve obbligatoriamente andare all'ultima posizione della frase. In italiano, l'ordine delle parole rimane invariato ('...perché io lavoro molto').",
+    "de": "Wenn du 'weil' oder 'dass' benutzt, wird der Satz zum Nebensatz. Im Deutschen muss das konjugierte Verb zwingend an die letzte Position des Satzes. Im Italienischen bleibt die Wortstellung unverändert ('...perché io lavoro molto')."
+   },
+   "contrast": {
+    "it": "Italiano: congiunzione + Soggetto + Verbo. Tedesco: congiunzione + Soggetto + ... + Verbo alla fine.",
+    "de": "Italienisch: Konjunktion + Subjekt + Verb. Deutsch: Konjunktion + Subjekt + ... + Verb am Ende."
+   },
+   "examples": [
+    {
+     "l1": "Resto a casa perché piove.",
+     "l2": "Ich bleibe zu Hause, weil es regnet.",
+     "hint": {
+      "it": "verbo alla fine",
+      "de": "Verb am Ende"
+     }
+    },
+    {
+     "l1": "So che tu sei qui.",
+     "l2": "Ich weiss, dass du hier bist."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich bleibe zu Hause, weil es regnet nicht.",
+    "correct": "Ich bleibe zu Hause, weil es nicht regnet.",
+    "why": {
+     "it": "La negazione 'nicht' precede il verbo, che deve rimanere l'ultimo elemento.",
+     "de": "Die Negation 'nicht' steht vor dem Verb, das das allerletzte Element bleiben muss."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Mangio perché ho fame.'",
+     "de": "Übersetze: 'Mangio perché ho fame.'"
+    },
+    "solution": "Ich esse, weil ich Hunger habe.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_syn_001"
+   ],
+   "tags": [
+    "conjunctions",
+    "subordinate",
+    "verb_final"
+   ]
+  },
+  {
+   "id": "gr_a1_de_vrb_001",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 10,
+   "title": {
+    "it": "Präsens: una forma per presente e futuro",
+    "de": "Präsens: eine Form für Gegenwart und Zukunft"
+   },
+   "summary": {
+    "it": "Il tedesco usa il presente anche per il futuro, proprio come l'italiano.",
+    "de": "Deutsch nutzt das Präsens auch für die Zukunft, genau wie Italienisch."
+   },
+   "explanation": {
+    "it": "Il 'Präsens' tedesco corrisponde al presente indicativo italiano. Si usa per azioni attuali, abitudini e anche per il futuro, se c'è un'indicazione temporale ('Domani vado a Roma' = 'Morgen fahre ich nach Rom'). Le desinenze sono regolari: -e, -st, -t, -en, -t, -en.",
+    "de": "Das 'Präsens' entspricht dem italienischen presente indicativo. Man nutzt es für aktuelle Handlungen, Gewohnheiten und die Zukunft, wenn eine Zeitangabe dabei ist ('Morgen fahre ich nach Rom'). Die Endungen sind regelmässig: -e, -st, -t, -en, -t, -en."
+   },
+   "contrast": {
+    "it": "Italiano e tedesco: stessa logica per presente e futuro con avverbio di tempo.",
+    "de": "Italienisch und Deutsch: gleiche Logik für Gegenwart und Zukunft mit Zeitangabe."
+   },
+   "examples": [
+    {
+     "l1": "Io bevo caffè.",
+     "l2": "Ich trinke Kaffee."
+    },
+    {
+     "l1": "Domani andiamo al cinema.",
+     "l2": "Morgen gehen wir ins Kino."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Du gehst nach Hause?",
+    "correct": "Gehst du nach Hause?",
+    "why": {
+     "it": "Nelle domande senza parola interrogativa, il verbo e il soggetto si invertono.",
+     "de": "In Fragen ohne Fragewort werden Verb und Subjekt vertauscht."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Lui impara il tedesco.'",
+     "de": "Übersetze: 'Lui impara il tedesco.'"
+    },
+    "solution": "Er lernt Deutsch.",
+    "accepted": []
+   },
+   "tags": [
+    "present_simple",
+    "future",
+    "conjugation"
+   ]
+  },
+  {
+   "id": "gr_a1_de_vrb_002",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 20,
+   "title": {
+    "it": "Perfekt: haben o sein?",
+    "de": "Perfekt: haben oder sein?"
+   },
+   "summary": {
+    "it": "Il passato prossimo si forma con haben o sein + participio passato alla fine.",
+    "de": "Das Perfekt bildet man mit haben oder sein + Partizip II am Ende."
+   },
+   "explanation": {
+    "it": "Come in italiano, il passato (Perfekt) richiede un ausiliare. La maggior parte dei verbi usa 'haben' (avere). I verbi di movimento con cambio di luogo e i verbi di cambiamento di stato usano 'sein' (essere). Il participio passato va sempre all'ultimo posto della frase.",
+    "de": "Wie im Italienischen braucht die Vergangenheit (Perfekt) ein Hilfsverb. Die meisten Verben nutzen 'haben'. Verben der Bewegung mit Ortswechsel und Verben der Zustandsänderung nutzen 'sein'. Das Partizip II steht immer am Satzende."
+   },
+   "contrast": {
+    "it": "Italiano: avere/essere + participio. Tedesco: haben/sein + participio alla fine della frase.",
+    "de": "Italienisch: avere/essere + Partizip. Deutsch: haben/sein + Partizip am Satzende."
+   },
+   "examples": [
+    {
+     "l1": "Ho mangiato una mela.",
+     "l2": "Ich habe einen Apfel gegessen."
+    },
+    {
+     "l1": "Sono andato a casa.",
+     "l2": "Ich bin nach Hause gegangen.",
+     "hint": {
+      "it": "movimento: sein",
+      "de": "Bewegung: sein"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich bin einen Apfel gegessen.",
+    "correct": "Ich habe einen Apfel gegessen.",
+    "why": {
+     "it": "'Mangiare' non è un movimento con cambio di luogo, quindi richiede 'haben'.",
+     "de": "'Essen' ist keine Bewegung mit Ortswechsel, also verlangt es 'haben'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Lui è rimasto a casa.'",
+     "de": "Übersetze: 'Lui è rimasto a casa.'"
+    },
+    "solution": "Er ist zu Hause geblieben.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_vrb_001"
+   ],
+   "tags": [
+    "perfect",
+    "haben_sein",
+    "past_tense"
+   ]
+  },
+  {
+   "id": "gr_a1_de_vrb_003",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 30,
+   "title": {
+    "it": "Verbi separabili: il prefisso alla fine",
+    "de": "Trennbare Verben: Präfix am Ende"
+   },
+   "summary": {
+    "it": "Alcuni verbi staccano il prefisso e lo mandano in fondo alla frase.",
+    "de": "Manche Verben trennen das Präfix ab und schicken es ans Satzende."
+   },
+   "explanation": {
+    "it": "Verbi come 'aufstehen' (alzarsi) o 'einkaufen' (fare la spesa) hanno un prefisso tonico. Nella frase principale al presente, il verbo si coniuga normalmente, ma il prefisso si stacca e va all'ultima posizione. In italiano, i verbi frasali o riflessivi non hanno questa separazione fisica.",
+    "de": "Verben wie 'aufstehen' oder 'einkaufen' haben ein betontes Präfix. Im Hauptsatz im Präsens wird das Verb normal konjugiert, aber das Präfix trennt sich ab und geht an die letzte Position. Im Italienischen gibt es diese physische Trennung nicht."
+   },
+   "contrast": {
+    "it": "Italiano: verbo intero. Tedesco: radice coniugata al secondo posto, prefisso alla fine.",
+    "de": "Italienisch: ganzes Verb. Deutsch: konjugierter Stamm an Position 2, Präfix am Ende."
+   },
+   "examples": [
+    {
+     "l1": "Mi alzo alle sette.",
+     "l2": "Ich stehe um sieben Uhr auf.",
+     "hint": {
+      "it": "auf alla fine",
+      "de": "auf am Ende"
+     }
+    },
+    {
+     "l1": "Facciamo la spesa.",
+     "l2": "Wir kaufen ein."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich aufstehe um sieben Uhr.",
+    "correct": "Ich stehe um sieben Uhr auf.",
+    "why": {
+     "it": "Il prefisso 'auf' deve essere separato e posizionato alla fine della frase principale.",
+     "de": "Das Präfix 'auf' muss abgetrennt und ans Ende des Hauptsatzes gestellt werden."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Lui guarda la TV.' (fernsehen)",
+     "de": "Übersetze: 'Lui guarda la TV.' (fernsehen)"
+    },
+    "solution": "Er sieht fern.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_vrb_001"
+   ],
+   "tags": [
+    "separable_verbs",
+    "word_order",
+    "prefix"
+   ]
+  },
+  {
+   "id": "gr_a1_de_bhv_001",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 10,
+   "title": {
+    "it": "sein: il verbo essere mai sottinteso",
+    "de": "sein: das Verb 'essere' nie weglassen"
+   },
+   "summary": {
+    "it": "In tedesco, ogni frase ha bisogno di un verbo, anche con gli aggettivi.",
+    "de": "Im Deutschen braucht jeder Satz ein Verb, auch bei Adjektiven."
+   },
+   "explanation": {
+    "it": "In italiano, in contesti informali o elliptici, a volte si omette il verbo ('Tutto bene?'). In tedesco, il verbo 'sein' (essere) è obbligatorio in ogni frase completa. 'Ich bin müde', 'Das ist gut'. Le forme sono: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind.",
+    "de": "Im Italienischen lässt man in informellen Kontexten das Verb manchmal weg ('Tutto bene?'). Im Deutschen ist das Verb 'sein' in jedem vollständigen Satz Pflicht. 'Ich bin müde', 'Das ist gut'. Die Formen sind: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind."
+   },
+   "contrast": {
+    "it": "Italiano: omissione possibile nel parlato. Tedesco: 'sein' è sempre obbligatorio.",
+    "de": "Italienisch: Auslassung in der Umgangssprache möglich. Deutsch: 'sein' ist immer obligatorisch."
+   },
+   "examples": [
+    {
+     "l1": "Sono stanco.",
+     "l2": "Ich bin müde."
+    },
+    {
+     "l1": "Il libro è interessante.",
+     "l2": "Das Buch ist interessant."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich müde.",
+    "correct": "Ich bin müde.",
+    "why": {
+     "it": "Non puoi omettere 'bin'. Ogni frase tedesca richiede un verbo coniugato.",
+     "de": "Man darf 'bin' nicht weglassen. Jeder deutsche Satz verlangt ein konjugiertes Verb."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Noi siamo pronti.'",
+     "de": "Übersetze: 'Noi siamo pronti.'"
+    },
+    "solution": "Wir sind bereit.",
+    "accepted": []
+   },
+   "tags": [
+    "be",
+    "am_is_are",
+    "states"
+   ]
+  },
+  {
+   "id": "gr_a1_de_bhv_002",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 20,
+   "title": {
+    "it": "Stati fisici: haben vs sein",
+    "de": "Körperliche Zustände: haben vs. sein"
+   },
+   "summary": {
+    "it": "In italiano 'ho fame', in tedesco 'Ich habe Hunger' (avere, non essere).",
+    "de": "Italienisch 'ho fame', deutsch 'Ich habe Hunger' (haben, nicht sein)."
+   },
+   "explanation": {
+    "it": "Per esprimere fame, sete, freddo o caldo, l'italiano usa 'avere' ('ho fame'). Il tedesco fa lo stesso e usa 'haben' ('Ich habe Hunger', 'Ich habe Durst'). Fai attenzione agli aggettivi: se usi l'aggettivo ('affamato'), devi usare 'sein' ('Ich bin hungrig').",
+    "de": "Um Hunger, Durst, Kälte oder Hitze auszudrücken, nutzt Italienisch 'avere' ('ho fame'). Deutsch macht das genauso und nutzt 'haben' ('Ich habe Hunger', 'Ich habe Durst'). Achtung bei Adjektiven: Wenn du das Adjektiv nutzt ('hungrig'), musst du 'sein' verwenden ('Ich bin hungrig')."
+   },
+   "contrast": {
+    "it": "Italiano: avere + sostantivo (ho fame). Tedesco: haben + sostantivo (Hunger haben) ODER sein + aggettivo (hungrig sein).",
+    "de": "Italienisch: avere + Substantiv (ho fame). Deutsch: haben + Substantiv (Hunger haben) ODER sein + Adjektiv (hungrig sein)."
+   },
+   "examples": [
+    {
+     "l1": "Ho sete.",
+     "l2": "Ich habe Durst."
+    },
+    {
+     "l1": "Ho paura.",
+     "l2": "Ich habe Angst."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich bin Hunger.",
+    "correct": "Ich habe Hunger.",
+    "why": {
+     "it": "'Hunger' è un sostantivo. Richiede 'haben', non 'sein'.",
+     "de": "'Hunger' ist ein Nomen. Es verlangt 'haben', nicht 'sein'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Lui ha sete.'",
+     "de": "Übersetze: 'Lui ha sete.'"
+    },
+    "solution": "Er hat Durst.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_bhv_001"
+   ],
+   "tags": [
+    "have",
+    "states",
+    "haben_vs_sein"
+   ]
+  },
+  {
+   "id": "gr_a1_de_mdl_001",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 10,
+   "title": {
+    "it": "Verbi modali: posizione e infinito",
+    "de": "Modalverben: Position und Infinitiv"
+   },
+   "summary": {
+    "it": "Il modale al secondo posto, l'infinito alla fine della frase.",
+    "de": "Das Modalverb an Position 2, der Infinitiv am Satzende."
+   },
+   "explanation": {
+    "it": "I verbi modali tedeschi (können, müssen, wollen, sollen, dürfen, mögen) si coniugano e occupano la seconda posizione. Il verbo principale va all'infinito e si posiziona obbligatoriamente alla fine della frase. In italiano, i due verbi stanno vicini ('Voglio mangiare').",
+    "de": "Die deutschen Modalverben (können, müssen, wollen, sollen, dürfen, mögen) werden konjugiert und stehen an zweiter Position. Das Hauptverb steht im Infinitiv und muss zwingend ans Satzende. Im Italienischen stehen die beiden Verben beieinander ('Voglio mangiare')."
+   },
+   "contrast": {
+    "it": "Italiano: modale + infinito vicini. Tedesco: modale al secondo posto, infinito all'ultimo.",
+    "de": "Italienisch: Modalverb + Infinitiv beieinander. Deutsch: Modalverb an Pos. 2, Infinitiv am Ende."
+   },
+   "examples": [
+    {
+     "l1": "Voglio mangiare una pizza.",
+     "l2": "Ich will eine Pizza essen.",
+     "hint": {
+      "it": "essen alla fine",
+      "de": "essen am Ende"
+     }
+    },
+    {
+     "l1": "Devo andare a casa.",
+     "l2": "Ich muss nach Hause gehen."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich will essen eine Pizza.",
+    "correct": "Ich will eine Pizza essen.",
+    "why": {
+     "it": "L'infinito retto dal modale deve trovarsi all'ultima posizione assoluta.",
+     "de": "Der vom Modalverb abhängige Infinitiv muss an der allerletzten Position stehen."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Lui può nuotare.'",
+     "de": "Übersetze: 'Lui può nuotare.'"
+    },
+    "solution": "Er kann schwimmen.",
+    "accepted": []
+   },
+   "tags": [
+    "modal_verbs",
+    "infinitive",
+    "syntax"
+   ]
+  },
+  {
+   "id": "gr_a1_de_mdl_002",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 20,
+   "title": {
+    "it": "möchten: il condizionale di cortesia",
+    "de": "möchten: der höfliche Konjunktiv"
+   },
+   "summary": {
+    "it": "Per 'vorrei', il tedesco usa 'möchten', non 'wollen'.",
+    "de": "Für 'vorrei' nutzt Deutsch 'möchten', nicht 'wollen'."
+   },
+   "explanation": {
+    "it": "Quando ordini al ristorante o esprimi un desiderio gentile ('vorrei un caffè'), in tedesco si usa 'möchten'. 'Wollen' (volere) è troppo diretto e suona come una pretesa ('Ich will Kaffee!' = Pretendo un caffè!). 'möchten' si coniuga: ich möchte, du möchtest, er/sie möchte.",
+    "de": "Wenn man im Restaurant bestellt oder einen höflichen Wunsch äussert ('vorrei un caffè'), nutzt man im Deutschen 'möchten'. 'Wollen' ist zu direkt und klingt wie eine Forderung ('Ich will Kaffee!'). 'möchten' wird konjugiert: ich möchte, du möchtest, er/sie möchte."
+   },
+   "contrast": {
+    "it": "Italiano: vorrei (condizionale). Tedesco: möchten (forma speciale, non il condizionale di wollen).",
+    "de": "Italienisch: vorrei (Konjunktiv). Deutsch: möchten (eigene Form, nicht Konjunktiv von wollen)."
+   },
+   "examples": [
+    {
+     "l1": "Vorrei un tè, per favore.",
+     "l2": "Ich möchte einen Tee, bitte."
+    },
+    {
+     "l1": "Vorremmo pagare.",
+     "l2": "Wir möchten bezahlen."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich wollte ein Wasser.",
+    "correct": "Ich möchte ein Wasser.",
+    "why": {
+     "it": "'wollte' è il passato di 'volere'. Per 'vorrei' si usa 'möchte'.",
+     "de": "'wollte' ist die Vergangenheit von 'wollen'. Für 'vorrei' nutzt man 'möchte'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Lei vorrebbe un caffè.'",
+     "de": "Übersetze: 'Lei vorrebbe un caffè.'"
+    },
+    "solution": "Sie möchte einen Kaffee.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_mdl_001"
+   ],
+   "tags": [
+    "modal_verbs",
+    "politeness",
+    "requests"
+   ]
+  },
+  {
+   "id": "gr_a1_de_qst_001",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 10,
+   "title": {
+    "it": "Domande: inversione o parola interrogativa",
+    "de": "Fragen: Inversion oder W-Wort"
+   },
+   "summary": {
+    "it": "Nelle domande sì/no, il verbo precede il soggetto.",
+    "de": "In Ja/Nein-Fragen steht das Verb vor dem Subjekt."
+   },
+   "explanation": {
+    "it": "In italiano, le domande sì/no si fanno spesso solo con l'intonazione ('Tu vieni?'). In tedesco, devi invertire soggetto e verbo: 'Kommst du?'. Se c'è una parola interrogativa (W-Frage), questa va al primo posto, seguita dal verbo e poi dal soggetto: 'Wo wohnst du?'.",
+    "de": "Im Italienischen bildet man Ja/Nein-Fragen oft nur mit der Intonation ('Tu vieni?'). Im Deutschen musst du Subjekt und Verb tauschen: 'Kommst du?'. Bei einem Fragewort (W-Frage) steht dieses an erster Stelle, dann das Verb, dann das Subjekt: 'Wo wohnst du?'."
+   },
+   "contrast": {
+    "it": "Italiano: intonazione o parola interrogativa + Soggetto + Verbo. Tedesco: Verbo al primo posto (sì/no) o Parola + Verbo + Soggetto.",
+    "de": "Italienisch: Intonation oder Fragewort + Subjekt + Verb. Deutsch: Verb an Pos. 1 (Ja/Nein) oder Fragewort + Verb + Subjekt."
+   },
+   "examples": [
+    {
+     "l1": "Parli italiano?",
+     "l2": "Sprichst du Italienisch?",
+     "hint": {
+      "it": "verbo, soggetto",
+      "de": "Verb, Subjekt"
+     }
+    },
+    {
+     "l1": "Dove abiti?",
+     "l2": "Wo wohnst du?"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Wo du wohnst?",
+    "correct": "Wo wohnst du?",
+    "why": {
+     "it": "Anche con la parola interrogativa, il verbo coniugato deve stare al secondo posto.",
+     "de": "Auch mit Fragewort muss das konjugierte Verb an der zweiten Position stehen."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Hai tempo?'",
+     "de": "Übersetze: 'Hai tempo?'"
+    },
+    "solution": "Hast du Zeit?",
+    "accepted": []
+   },
+   "tags": [
+    "questions",
+    "inversion",
+    "wh_questions"
+   ]
+  },
+  {
+   "id": "gr_a1_de_qst_002",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 20,
+   "title": {
+    "it": "Negazione: nicht vs kein",
+    "de": "Verneinung: nicht vs. kein"
+   },
+   "summary": {
+    "it": "'kein' nega i sostantivi con articolo indeterminativo, 'nicht' nega il resto.",
+    "de": "'kein' verneint Nomen mit unbestimmtem Artikel, 'nicht' den Rest."
+   },
+   "explanation": {
+    "it": "In italiano si usa 'non' per quasi tutto. Il tedesco divide la negazione: se neghi un sostantivo che ha l'articolo indeterminativo ('un') o nessun articolo, usi 'kein' ('Ich habe keine Zeit'). Per negare verbi, aggettivi o sostantivi con articolo determinativo, usi 'nicht' ('Ich schlafe nicht', 'Das Auto ist nicht schnell').",
+    "de": "Im Italienischen nutzt man 'non' für fast alles. Deutsch teilt die Negation: Wenn du ein Nomen mit unbestimmtem Artikel ('ein') oder ohne Artikel verneinst, nutzt du 'kein' ('Ich habe keine Zeit'). Um Verben, Adjektive oder Nomen mit bestimmtem Artikel zu verneinen, nutzt du 'nicht' ('Ich schlafe nicht', 'Das Auto ist nicht schnell')."
+   },
+   "contrast": {
+    "it": "Italiano: 'non' universale. Tedesco: 'kein' per sostantivi indeterminati, 'nicht' per verbi e il resto.",
+    "de": "Italienisch: universelles 'non'. Deutsch: 'kein' für unbestimmte Nomen, 'nicht' für Verben und den Rest."
+   },
+   "examples": [
+    {
+     "l1": "Non ho una macchina.",
+     "l2": "Ich habe kein Auto.",
+     "hint": {
+      "it": "sostantivo indeterminato",
+      "de": "unbestimmtes Nomen"
+     }
+    },
+    {
+     "l1": "Non dormo.",
+     "l2": "Ich schlafe nicht."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich habe nicht ein Auto.",
+    "correct": "Ich habe kein Auto.",
+    "why": {
+     "it": "L'articolo indeterminativo 'ein' viene sempre sostituito da 'kein' nella negazione.",
+     "de": "Der unbestimmte Artikel 'ein' wird in der Verneinung immer durch 'kein' ersetzt."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Il libro non è noioso.'",
+     "de": "Übersetze: 'Il libro non è noioso.'"
+    },
+    "solution": "Das Buch ist nicht langweilig.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_nou_001"
+   ],
+   "tags": [
+    "negation",
+    "nicht",
+    "kein"
+   ]
+  },
+  {
+   "id": "gr_a1_de_nou_001",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 10,
+   "title": {
+    "it": "Articoli e genere: der, die, das",
+    "de": "Artikel und Genus: der, die, das"
+   },
+   "summary": {
+    "it": "Il tedesco ha tre generi grammaticali e l'articolo cambia di conseguenza.",
+    "de": "Deutsch hat drei grammatische Geschlechter und der Artikel passt sich an."
+   },
+   "explanation": {
+    "it": "In italiano ci sono due generi (maschile, femminile). Il tedesco ne ha tre: maschile ('der'), femminile ('die'), neutro ('das'). Il genere non dipende sempre dal significato biologico (es. 'das Mädchen' è neutro). Devi imparare ogni sostantivo insieme al suo articolo.",
+    "de": "Im Italienischen gibt es zwei Geschlechter (männlich, weiblich). Deutsch hat drei: maskulin ('der'), feminin ('die'), neutral ('das'). Das Genus hängt nicht immer von der Biologie ab (z. B. 'das Mädchen' ist neutral). Man muss jedes Nomen zusammen mit seinem Artikel lernen."
+   },
+   "contrast": {
+    "it": "Italiano: il/lo/la (2 generi). Tedesco: der/die/das (3 generi, da memorizzare).",
+    "de": "Italienisch: il/lo/la (2 Geschlechter). Deutsch: der/die/das (3 Geschlechter, auswendig lernen)."
+   },
+   "examples": [
+    {
+     "l1": "Il tavolo (m).",
+     "l2": "der Tisch"
+    },
+    {
+     "l1": "La lampada (f).",
+     "l2": "die Lampe"
+    },
+    {
+     "l1": "Il libro (n).",
+     "l2": "das Buch"
+    }
+   ],
+   "pitfall": {
+    "wrong": "das Tisch",
+    "correct": "der Tisch",
+    "why": {
+     "it": "Il genere in tedesco è grammaticale, non logico. 'Tisch' è maschile.",
+     "de": "Das Genus im Deutschen ist grammatisch, nicht logisch. 'Tisch' ist maskulin."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Qual è l'articolo di 'Auto' (macchina)?",
+     "de": "Welchen Artikel hat 'Auto'?"
+    },
+    "solution": "das",
+    "accepted": []
+   },
+   "tags": [
+    "articles",
+    "gender",
+    "nouns"
+   ]
+  },
+  {
+   "id": "gr_a1_de_nou_002",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 20,
+   "title": {
+    "it": "Plurale: desinenze varie",
+    "de": "Plural: verschiedene Endungen"
+   },
+   "summary": {
+    "it": "Non esiste una regola unica per il plurale tedesco; l'articolo diventa sempre 'die'.",
+    "de": "Es gibt keine einzige Regel für den deutschen Plural; der Artikel wird immer 'die'."
+   },
+   "explanation": {
+    "it": "In italiano, il plurale cambia la vocale finale (-o -> -i, -a -> -e). In tedesco, ci sono diverse desinenze (-e, -er, -n, -s) e spesso si aggiunge la dieresi (Umlaut). La buona notizia è che l'articolo per tutti i plurali è sempre 'die'. Devi memorizzare il plurale insieme al sostantivo.",
+    "de": "Im Italienischen ändert der Plural den Endvokal (-o -> -i, -a -> -e). Im Deutschen gibt es verschiedene Endungen (-e, -er, -n, -s) und oft einen Umlaut. Die gute Nachricht: Der Artikel für alle Plurale ist immer 'die'. Man muss den Plural zusammen mit dem Nomen lernen."
+   },
+   "contrast": {
+    "it": "Italiano: regole prevedibili per vocale. Tedesco: desinenze varie, ma articolo sempre 'die'.",
+    "de": "Italienisch: vorhersehbare Vokal-Regeln. Deutsch: verschiedene Endungen, aber Artikel immer 'die'."
+   },
+   "examples": [
+    {
+     "l1": "il cane - i cani",
+     "l2": "der Hund - die Hunde"
+    },
+    {
+     "l1": "la mela - le mele",
+     "l2": "der Apfel - die Äpfel",
+     "hint": {
+      "it": "con Umlaut",
+      "de": "mit Umlaut"
+     }
+    },
+    {
+     "l1": "la ragazza - le ragazze",
+     "l2": "das Mädchen - die Mädchen"
+    }
+   ],
+   "pitfall": {
+    "wrong": "die Mädchens",
+    "correct": "die Mädchen",
+    "why": {
+     "it": "I sostantivi che finiscono in -chen non cambiano al plurale.",
+     "de": "Nomen, die auf -chen enden, verändern sich im Plural nicht."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Qual è il plurale di 'das Auto'?",
+     "de": "Was ist der Plural von 'das Auto'?"
+    },
+    "solution": "die Autos",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_nou_001"
+   ],
+   "tags": [
+    "plurals",
+    "articles",
+    "nouns"
+   ]
+  },
+  {
+   "id": "gr_a1_de_cas_001",
+   "level": "A1",
+   "category": "cases",
+   "order": 10,
+   "title": {
+    "it": "Nominativo e Accusativo: il complemento oggetto",
+    "de": "Nominativ und Akkusativ: das direkte Objekt"
+   },
+   "summary": {
+    "it": "L'accusativo tedesco cambia solo l'articolo maschile singolare.",
+    "de": "Der deutsche Akkusativ ändert nur den maskulinen Singularartikel."
+   },
+   "explanation": {
+    "it": "In italiano, il complemento oggetto non ha preposizioni ('Vedo il cane'). In tedesco, il soggetto è al Nominativo, l'oggetto diretto all'Accusativo. L'unica differenza visibile rispetto al Nominativo è l'articolo maschile singolare: 'der' diventa 'den', 'ein' diventa 'einen'. Femminile, neutro e plurale restano uguali.",
+    "de": "Im Italienischen hat das direkte Objekt keine Präposition ('Vedo il cane'). Im Deutschen steht das Subjekt im Nominativ, das direkte Objekt im Akkusativ. Der einzige sichtbare Unterschied zum Nominativ ist der maskuline Singularartikel: 'der' wird zu 'den', 'ein' wird zu 'einen'. Feminin, neutral und plural bleiben gleich."
+   },
+   "contrast": {
+    "it": "Italiano: nessuna modifica all'articolo. Tedesco: solo 'der/den' e 'ein/einen' cambiano.",
+    "de": "Italienisch: keine Artikeländerung. Deutsch: nur 'der/den' und 'ein/einen' ändern sich."
+   },
+   "examples": [
+    {
+     "l1": "Vedo il cane.",
+     "l2": "Ich sehe den Hund.",
+     "hint": {
+      "it": "der -> den",
+      "de": "der -> den"
+     }
+    },
+    {
+     "l1": "Compro un libro.",
+     "l2": "Ich kaufe ein Buch.",
+     "hint": {
+      "it": "neutro invariato",
+      "de": "neutral unverändert"
+     }
+    },
+    {
+     "l1": "Mangio una mela.",
+     "l2": "Ich esse einen Apfel.",
+     "hint": {
+      "it": "ein -> einen",
+      "de": "ein -> einen"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich sehe der Hund.",
+    "correct": "Ich sehe den Hund.",
+    "why": {
+     "it": "'Hund' è maschile ed è l'oggetto diretto, quindi richiede l'accusativo 'den'.",
+     "de": "'Hund' ist maskulin und das direkte Objekt, also verlangt es den Akkusativ 'den'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Io bevo il caffè.' (der Kaffee)",
+     "de": "Übersetze: 'Io bevo il caffè.' (der Kaffee)"
+    },
+    "solution": "Ich trinke den Kaffee.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_nou_001"
+   ],
+   "tags": [
+    "cases",
+    "accusative",
+    "direct_object"
+   ]
+  },
+  {
+   "id": "gr_a1_de_cas_002",
+   "level": "A1",
+   "category": "cases",
+   "order": 20,
+   "title": {
+    "it": "Dativo: il complemento di termine",
+    "de": "Dativ: das indirekte Objekt"
+   },
+   "summary": {
+    "it": "Il dativo indica a chi è diretta l'azione e cambia tutti gli articoli.",
+    "de": "Der Dativ zeigt, an wen die Aktion gerichtet ist, und ändert alle Artikel."
+   },
+   "explanation": {
+    "it": "Il Dativo corrisponde al complemento di termine italiano ('a chi?'). In tedesco, gli articoli cambiano drasticamente: maschile e neutro diventano 'dem' / 'einem', femminile diventa 'der' / 'einer', plurale diventa 'den' + '-n' al sostantivo. Anche i pronomi personali cambiano (mir, dir, ihm).",
+    "de": "Der Dativ entspricht dem italienischen complemento di termine ('a chi?'). Im Deutschen ändern sich die Artikel stark: maskulin und neutral werden 'dem' / 'einem', feminin wird 'der' / 'einer', plural wird 'den' + '-n' am Nomen. Auch die Personalpronomen ändern sich (mir, dir, ihm)."
+   },
+   "contrast": {
+    "it": "Italiano: preposizione 'a' + sostantivo. Tedesco: desinenze specifiche degli articoli (dem, der, dem).",
+    "de": "Italienisch: Präposition 'a' + Nomen. Deutsch: spezifische Artikelendungen (dem, der, dem)."
+   },
+   "examples": [
+    {
+     "l1": "Do il libro all'uomo.",
+     "l2": "Ich gebe dem Mann das Buch.",
+     "hint": {
+      "it": "maschile dativo",
+      "de": "maskulin Dativ"
+     }
+    },
+    {
+     "l1": "Telefono alla donna.",
+     "l2": "Ich telefoniere der Frau.",
+     "hint": {
+      "it": "femminile dativo",
+      "de": "feminin Dativ"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich helfe den Mann.",
+    "correct": "Ich helfe dem Mann.",
+    "why": {
+     "it": "Il verbo 'helfen' regge sempre il dativo, non l'accusativo.",
+     "de": "Das Verb 'helfen' verlangt immer den Dativ, nicht den Akkusativ."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Io aiuto il bambino.' (das Kind)",
+     "de": "Übersetze: 'Io aiuto il bambino.' (das Kind)"
+    },
+    "solution": "Ich helfe dem Kind.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_cas_001"
+   ],
+   "tags": [
+    "cases",
+    "dative",
+    "indirect_object"
+   ]
+  },
+  {
+   "id": "gr_a1_de_det_001",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 10,
+   "title": {
+    "it": "viel e viele: concordanza",
+    "de": "viel und viele: Übereinstimmung"
+   },
+   "summary": {
+    "it": "'viel' per i non numerabili, 'viele' per i plurali.",
+    "de": "'viel' für Unzählbares, 'viele' für Plurale."
+   },
+   "explanation": {
+    "it": "In italiano, 'molto' concorda sempre ('molto tempo', 'molti libri'). In tedesco, si distingue: 'viel' si usa con i sostantivi non numerabili al singolare ('viel Zeit', 'viel Geld') e rimane invariato. 'viele' si usa con i sostantivi al plurale ('viele Bücher', 'viele Leute') e si declina come un aggettivo.",
+    "de": "Im Italienischen kongruiert 'molto' immer ('molto tempo', 'molti libri'). Im Deutschen unterscheidet man: 'viel' nutzt man mit unzählbaren Nomen im Singular ('viel Zeit', 'viel Geld') und es bleibt unverändert. 'viele' nutzt man mit Nomen im Plural ('viele Bücher', 'viele Leute') und es wird wie ein Adjektiv dekliniert."
+   },
+   "contrast": {
+    "it": "Italiano: 'molto' invariabile o concordante. Tedesco: 'viel' (sing. invariabile) vs 'viele' (plurale).",
+    "de": "Italienisch: 'molto' unveränderlich oder kongruent. Deutsch: 'viel' (Sg. unveränderlich) vs 'viele' (Plural)."
+   },
+   "examples": [
+    {
+     "l1": "Ho molto tempo.",
+     "l2": "Ich habe viel Zeit."
+    },
+    {
+     "l1": "Ci sono molte persone.",
+     "l2": "Es gibt viele Leute."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich habe viele Zeit.",
+    "correct": "Ich habe viel Zeit.",
+    "why": {
+     "it": "'Zeit' è non numerabile e singolare, quindi richiede 'viel' senza desinenza.",
+     "de": "'Zeit' ist unzählbar und Singular, also verlangt es 'viel' ohne Endung."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Lui ha molti amici.'",
+     "de": "Übersetze: 'Lui ha molti amici.'"
+    },
+    "solution": "Er hat viele Freunde.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_nou_001"
+   ],
+   "tags": [
+    "quantifiers",
+    "viel_viele",
+    "countability"
+   ]
+  },
+  {
+   "id": "gr_a1_de_det_002",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 20,
+   "title": {
+    "it": "etwas e nichts: pronomi indefiniti",
+    "de": "etwas und nichts: unbestimmte Pronomen"
+   },
+   "summary": {
+    "it": "'etwas' (qualcosa) e 'nichts' (niente) sono invariabili.",
+    "de": "'etwas' (qualcosa) und 'nichts' (niente) sind unveränderlich."
+   },
+   "explanation": {
+    "it": "Per tradurre 'qualcosa' e 'niente', il tedesco usa 'etwas' (o 'was' nel parlato) e 'nichts'. Queste parole non cambiano mai e non richiedono un sostantivo dopo di esse. Spesso, 'nichts' sostituisce la negazione italiana 'non ... niente' ('Non vedo niente' = 'Ich sehe nichts').",
+    "de": "Um 'qualcosa' und 'niente' zu übersetzen, nutzt Deutsch 'etwas' (oder 'was' umgangssprachlich) und 'nichts'. Diese Wörter verändern sich nie und verlangen kein Nomen danach. Oft ersetzt 'nichts' die italienische Doppelverneinung ('Non vedo niente' = 'Ich sehe nichts')."
+   },
+   "contrast": {
+    "it": "Italiano: 'qualcosa', 'non ... niente'. Tedesco: 'etwas', 'nichts' (in una sola parola).",
+    "de": "Italienisch: 'qualcosa', 'non ... niente'. Deutsch: 'etwas', 'nichts' (in einem Wort)."
+   },
+   "examples": [
+    {
+     "l1": "Ho qualcosa per te.",
+     "l2": "Ich habe etwas für dich."
+    },
+    {
+     "l1": "Non capisco niente.",
+     "l2": "Ich verstehe nichts.",
+     "hint": {
+      "it": "niente = nichts",
+      "de": "niente = nichts"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich sehe nicht etwas.",
+    "correct": "Ich sehe nichts.",
+    "why": {
+     "it": "In tedesco non si usa la doppia negazione. 'nichts' basta da solo.",
+     "de": "Im Deutschen gibt es keine doppelte Verneinung. 'nichts' reicht allein."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Vuoi qualcosa?'",
+     "de": "Übersetze: 'Vuoi qualcosa?'"
+    },
+    "solution": "Möchtest du etwas?",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_qst_002"
+   ],
+   "tags": [
+    "pronouns",
+    "indefinite",
+    "negation"
+   ]
+  },
+  {
+   "id": "gr_a1_de_pro_001",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 10,
+   "title": {
+    "it": "Pronomi personali: du vs Sie",
+    "de": "Personalpronomen: du vs. Sie"
+   },
+   "summary": {
+    "it": "Il tedesco distingue tra il 'tu' informale e il 'Lei' formale.",
+    "de": "Deutsch unterscheidet zwischen dem informellen 'du' und dem formellen 'Sie'."
+   },
+   "explanation": {
+    "it": "In italiano, usi 'tu' per amici e famiglia, e 'Lei' per le persone che non conosci. Il tedesco fa lo stesso: 'du' (informale singolare), 'ihr' (informale plurale, 'voi') e 'Sie' (formale singolare e plurale). Attenzione: 'Sie' formale si scrive sempre con la maiuscola e prende la coniugazione della terza persona plurale.",
+    "de": "Im Italienischen nutzt du 'tu' für Freunde und Familie, und 'Lei' für Unbekannte. Deutsch macht das genauso: 'du' (informell Singular), 'ihr' (informell Plural, 'voi') und 'Sie' (formell Singular und Plural). Achtung: Das formelle 'Sie' wird immer grossgeschrieben und nimmt die Konjugation der 3. Person Plural."
+   },
+   "contrast": {
+    "it": "Italiano: tu / Lei. Tedesco: du / ihr / Sie (sempre maiuscolo).",
+    "de": "Italienisch: tu / Lei. Deutsch: du / ihr / Sie (immer grossgeschrieben)."
+   },
+   "examples": [
+    {
+     "l1": "Come stai? (informale)",
+     "l2": "Wie geht es dir?"
+    },
+    {
+     "l1": "Come sta? (formale)",
+     "l2": "Wie geht es Ihnen?",
+     "hint": {
+      "it": "Sie maiuscolo",
+      "de": "Sie grossgeschrieben"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Kommen sie aus Italien? (riferito a un professore)",
+    "correct": "Kommen Sie aus Italien?",
+    "why": {
+     "it": "Quando ti rivolgi direttamente a qualcuno in modo formale, 'Sie' deve essere maiuscolo.",
+     "de": "Wenn du jemanden direkt und formell ansprichst, muss 'Sie' grossgeschrieben werden."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Siete italiani?' (informale, a un gruppo)",
+     "de": "Übersetze: 'Siete italiani?' (informell, an eine Gruppe)"
+    },
+    "solution": "Seid ihr Italiener?",
+    "accepted": []
+   },
+   "tags": [
+    "personal_pronouns",
+    "politeness",
+    "sie_du"
+   ]
+  },
+  {
+   "id": "gr_a1_de_pro_002",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 20,
+   "title": {
+    "it": "Pronomi possessivi: mein, dein, sein",
+    "de": "Possessivpronomen: mein, dein, sein"
+   },
+   "summary": {
+    "it": "I possessivi tedeschi prendono le desinenze dell'articolo indeterminativo.",
+    "de": "Deutsche Possessiva nehmen die Endungen des unbestimmten Artikels."
+   },
+   "explanation": {
+    "it": "I pronomi possessivi tedeschi (mein, dein, sein, ihr, unser, euer, ihr, Ihr) indicano il proprietario. Se precedono un sostantivo, prendono le stesse desinenze dell'articolo indeterminativo 'ein' a seconda del caso, genere e numero ('mein guter Freund', 'meine gute Freundin'). In italiano, l'aggettivo possessivo concorda con la cosa posseduta, in tedesco la desinenza dipende dal caso grammaticale.",
+    "de": "Die deutschen Possessivpronomen (mein, dein, sein, ihr, unser, euer, ihr, Ihr) zeigen den Besitzer. Wenn sie vor einem Nomen stehen, nehmen sie dieselben Endungen wie der unbestimmte Artikel 'ein' je nach Kasus, Genus und Numerus. Im Italienischen kongruiert das Possessivum mit dem besessenen Ding, im Deutschen hängt die Endung vom grammatischen Fall ab."
+   },
+   "contrast": {
+    "it": "Italiano: concordano con la cosa posseduta. Tedesco: base dal possessore, desinenza dal caso.",
+    "de": "Italienisch: kongruieren mit dem Besitz. Deutsch: Basis vom Besitzer, Endung vom Kasus."
+   },
+   "examples": [
+    {
+     "l1": "Il mio cane (nom. m.).",
+     "l2": "mein Hund"
+    },
+    {
+     "l1": "Vedo la tua macchina (acc. f.).",
+     "l2": "Ich sehe dein Auto."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Das ist sein Auto. (Riferito a una donna)",
+    "correct": "Das ist ihr Auto.",
+    "why": {
+     "it": "'sein' si usa per possessori maschili o neutri. Per una donna (lei), si usa 'ihr'.",
+     "de": "'sein' nutzt man für maskuline oder neutrale Besitzer. Für eine Frau (sie) nutzt man 'ihr'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Noi amiamo il nostro gatto.' (der Kater, Akk)",
+     "de": "Übersetze: 'Noi amiamo il nostro gatto.' (der Kater, Akk)"
+    },
+    "solution": "Wir lieben unseren Kater.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_nou_001",
+    "gr_a1_de_cas_001"
+   ],
+   "tags": [
+    "possessives",
+    "declension",
+    "pronouns"
+   ]
+  },
+  {
+   "id": "gr_a1_de_adj_001",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 10,
+   "title": {
+    "it": "Declinazione degli aggettivi",
+    "de": "Adjektivdeklination"
+   },
+   "summary": {
+    "it": "Gli aggettivi prima del sostantivo prendono desinenze specifiche.",
+    "de": "Adjektive vor dem Nomen bekommen spezifische Endungen."
+   },
+   "explanation": {
+    "it": "In italiano, l'aggettivo ha solo due o quattro forme ('buono/buona'). In tedesco, quando l'aggettivo precede il sostantivo, prende una desinenza che dipende dall'articolo, dal genere e dal caso ('ein guter Mann', 'den guten Mann'). Se l'aggettivo è dopo il verbo 'essere', non prende desinenze ('Der Mann ist gut').",
+    "de": "Im Italienischen hat das Adjektiv nur zwei oder vier Formen ('buono/buona'). Im Deutschen bekommt das Adjektiv vor dem Nomen eine Endung, die vom Artikel, Genus und Kasus abhängt ('ein guter Mann', 'den guten Mann'). Steht das Adjektiv nach dem Verb 'sein', bekommt es keine Endung ('Der Mann ist gut')."
+   },
+   "contrast": {
+    "it": "Italiano: concordanza semplice. Tedesco: sistema complesso di desinenze solo in posizione attributiva.",
+    "de": "Italienisch: einfache Kongruenz. Deutsch: komplexes Endungssystem nur in attributiver Position."
+   },
+   "examples": [
+    {
+     "l1": "Un buon uomo.",
+     "l2": "ein guter Mann",
+     "hint": {
+      "it": "nominativo maschile",
+      "de": "Nominativ maskulin"
+     }
+    },
+    {
+     "l1": "L'acqua è fredda.",
+     "l2": "Das Wasser ist kalt.",
+     "hint": {
+      "it": "predicativo: nessuna desinenza",
+      "de": "prädikativ: keine Endung"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ein gut Mann.",
+    "correct": "Ein guter Mann.",
+    "why": {
+     "it": "Dopo l'articolo indeterminativo maschile, l'aggettivo deve avere la desinenza '-er'.",
+     "de": "Nach dem unbestimmten maskulinen Artikel muss das Adjektiv die Endung '-er' haben."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'una mela rossa' (der Apfel, nom.)",
+     "de": "Übersetze: 'una mela rossa' (der Apfel, nom.)"
+    },
+    "solution": "ein roter Apfel",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_nou_001"
+   ],
+   "tags": [
+    "adjective_endings",
+    "attributive",
+    "grammar"
+   ]
+  },
+  {
+   "id": "gr_a1_de_adj_002",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 20,
+   "title": {
+    "it": "Comparativo e superlativo",
+    "de": "Komparativ und Superlativ"
+   },
+   "summary": {
+    "it": "Si usano i suffissi -er e -(e)st, e la parola 'als' per il confronto.",
+    "de": "Man nutzt die Suffixe -er und -(e)st, und das Wort 'als' für den Vergleich."
+   },
+   "explanation": {
+    "it": "Per il comparativo, si aggiunge '-er' all'aggettivo ('schneller'). Per il superlativo predicativo si usa 'am ...sten' ('am schnellsten'). Per dire 'più ... di', il tedesco usa 'als' (non 'wie' o 'von'). Alcuni aggettivi corti aggiungono la dieresi ('alt' -> 'älter').",
+    "de": "Für den Komparativ hängt man '-er' an das Adjektiv ('schneller'). Für den prädikativen Superlativ nutzt man 'am ...sten' ('am schnellsten'). Für 'più ... di' nutzt Deutsch 'als' (nicht 'wie' oder 'von'). Manche kurzen Adjektive bekommen einen Umlaut ('alt' -> 'älter')."
+   },
+   "contrast": {
+    "it": "Italiano: più ... di / il più .... Tedesco: -er + als / am ...sten.",
+    "de": "Italienisch: più ... di / il più .... Deutsch: -er + als / am ...sten."
+   },
+   "examples": [
+    {
+     "l1": "Luigi è più alto di Marco.",
+     "l2": "Luigi ist grösser als Marco.",
+     "hint": {
+      "it": "con Umlaut e 'als'",
+      "de": "mit Umlaut und 'als'"
+     }
+    },
+    {
+     "l1": "Questo è il migliore.",
+     "l2": "Das ist am besten."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Er ist grösser wie ich.",
+    "correct": "Er ist grösser als ich.",
+    "why": {
+     "it": "Nel comparativo di maggioranza, il tedesco usa esclusivamente 'als', mai 'wie'.",
+     "de": "Im Komparativ nutzt Deutsch ausschliesslich 'als', niemals 'wie'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Il treno è più veloce.'",
+     "de": "Übersetze: 'Il treno è più veloce.'"
+    },
+    "solution": "Der Zug ist schneller.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_adj_001"
+   ],
+   "tags": [
+    "comparatives",
+    "superlatives",
+    "als"
+   ]
+  },
+  {
+   "id": "gr_a1_de_prp_001",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 10,
+   "title": {
+    "it": "Preposizioni di luogo: Wechselpräpositionen",
+    "de": "Wechselpräpositionen: Ort und Richtung"
+   },
+   "summary": {
+    "it": "Alcune preposizioni reggono il dativo (stato) o l'accusativo (moto).",
+    "de": "Manche Präpositionen verlangen Dativ (Zustand) oder Akkusativ (Richtung)."
+   },
+   "explanation": {
+    "it": "Le preposizioni come 'in', 'an', 'auf', 'unter' possono reggere il Dativo o l'Accusativo. Se esprimono uno stato in luogo (dove? / wo?), richiedono il Dativo ('Ich bin in der Küche'). Se esprimono un moto a luogo (verso dove? / wohin?), richiedono l'Accusativo ('Ich gehe in die Küche').",
+    "de": "Präpositionen wie 'in', 'an', 'auf', 'unter' können Dativ oder Akkusativ verlangen. Wenn sie einen Zustand (wo?) ausdrücken, verlangen sie den Dativ ('Ich bin in der Küche'). Wenn sie eine Richtung (wohin?) ausdrücken, verlangen sie den Akkusativ ('Ich gehe in die Küche')."
+   },
+   "contrast": {
+    "it": "Italiano: 'in' o 'a' invariabili. Tedesco: la preposizione è la stessa, ma l'articolo cambia (Dativo vs Accusativo).",
+    "de": "Italienisch: 'in' oder 'a' unveränderlich. Deutsch: Präposition gleich, aber Artikel ändert sich (Dativ vs. Akkusativ)."
+   },
+   "examples": [
+    {
+     "l1": "Sono al parco.",
+     "l2": "Ich bin im Park.",
+     "hint": {
+      "it": "in + dem = im (Dativo)",
+      "de": "in + dem = im (Dativ)"
+     }
+    },
+    {
+     "l1": "Vado al parco.",
+     "l2": "Ich gehe in den Park.",
+     "hint": {
+      "it": "Accusativo",
+      "de": "Akkusativ"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich gehe in dem Park.",
+    "correct": "Ich gehe in den Park.",
+    "why": {
+     "it": "'Andare' indica movimento verso un luogo (wohin?), quindi serve l'accusativo 'den'.",
+     "de": "'Gehen' zeigt Bewegung Richtung Ort (wohin?), also braucht man den Akkusativ 'den'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Il libro è sul tavolo.' (auf + der Tisch)",
+     "de": "Übersetze: 'Il libro è sul tavolo.' (auf + der Tisch)"
+    },
+    "solution": "Das Buch liegt auf dem Tisch.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_cas_001",
+    "gr_a1_de_cas_002"
+   ],
+   "tags": [
+    "prepositions",
+    "two_way",
+    "cases"
+   ]
+  },
+  {
+   "id": "gr_a1_de_prp_002",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 20,
+   "title": {
+    "it": "Preposizioni di tempo: um, am, im",
+    "de": "Zeitpräpositionen: um, am, im"
+   },
+   "summary": {
+    "it": "Il tedesco usa preposizioni diverse per ore, giorni e mesi.",
+    "de": "Deutsch nutzt verschiedene Präpositionen für Uhrzeiten, Tage und Monate."
+   },
+   "explanation": {
+    "it": "Per le ore si usa 'um' ('um 8 Uhr'). Per i giorni della settimana e le parti del giorno si usa 'am' ('am Montag', 'am Morgen' - eccezione: 'in der Nacht'). Per i mesi, le stagioni e gli anni si usa 'im' ('im Mai', 'im Sommer', 'im 2026'). In italiano si usa spesso 'a' o 'in' per tutto.",
+    "de": "Für Uhrzeiten nutzt man 'um' ('um 8 Uhr'). Für Wochentage und Tageszeiten nutzt man 'am' ('am Montag', 'am Morgen' - Ausnahme: 'in der Nacht'). Für Monate, Jahreszeiten und Jahre nutzt man 'im' ('im Mai', 'im Sommer', 'im 2026'). Im Italienischen nutzt man oft 'a' oder 'in' für alles."
+   },
+   "contrast": {
+    "it": "Italiano: a / in. Tedesco: um (ore), am (giorni), im (mesi/anni).",
+    "de": "Italienisch: a / in. Deutsch: um (Uhrzeiten), am (Tage), im (Monate/Jahre)."
+   },
+   "examples": [
+    {
+     "l1": "Il treno parte alle otto.",
+     "l2": "Der Zug fährt um acht Uhr."
+    },
+    {
+     "l1": "Lavoro in estate.",
+     "l2": "Ich arbeite im Sommer."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich habe am Sommer Geburtstag.",
+    "correct": "Ich habe im Sommer Geburtstag.",
+    "why": {
+     "it": "Le stagioni richiedono 'im' (in dem), non 'am' (an dem).",
+     "de": "Jahreszeiten verlangen 'im' (in dem), nicht 'am' (an dem)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Ci vediamo lunedì.'",
+     "de": "Übersetze: 'Ci vediamo lunedì.'"
+    },
+    "solution": "Wir sehen uns am Montag.",
+    "accepted": []
+   },
+   "tags": [
+    "prepositions",
+    "time",
+    "um_am_im"
+   ]
+  },
+  {
+   "id": "gr_a1_de_prp_003",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 30,
+   "title": {
+    "it": "Preposizioni con il Dativo",
+    "de": "Präpositionen mit Dativ"
+   },
+   "summary": {
+    "it": "Preposizioni come 'mit', 'nach', 'aus' richiedono sempre il Dativo.",
+    "de": "Präpositionen wie 'mit', 'nach', 'aus' verlangen immer den Dativ."
+   },
+   "explanation": {
+    "it": "Alcune preposizioni tedesche non seguono la regola del moto/stato, ma reggono sempre e solo il Dativo. Le più comuni a livello A1 sono: 'mit' (con), 'nach' (dopo/verso), 'aus' (da/fuori da), 'bei' (presso/vicino a), 'von' (di/da), 'zu' (a/verso), 'seit' (da). Gli articoli cambiano di conseguenza (dem, der, dem, den).",
+    "de": "Manche deutschen Präpositionen folgen nicht der Ort/Richtung-Regel, sondern verlangen immer nur den Dativ. Die häufigsten auf A1 sind: 'mit', 'nach', 'aus', 'bei', 'von', 'zu', 'seit'. Die Artikel ändern sich entsprechend (dem, der, dem, den)."
+   },
+   "contrast": {
+    "it": "Italiano: preposizione semplice. Tedesco: preposizione fissa + articolo al dativo.",
+    "de": "Italienisch: einfache Präposition. Deutsch: feste Präposition + Artikel im Dativ."
+   },
+   "examples": [
+    {
+     "l1": "Vado con il mio amico.",
+     "l2": "Ich gehe mit meinem Freund.",
+     "hint": {
+      "it": "mit + dativo maschile",
+      "de": "mit + maskulin Dativ"
+     }
+    },
+    {
+     "l1": "Vengo dall'Italia.",
+     "l2": "Ich komme aus Italien.",
+     "hint": {
+      "it": "aus + nazione senza articolo",
+      "de": "aus + Land ohne Artikel"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich gehe mit den Freund.",
+    "correct": "Ich gehe mit meinem Freund.",
+    "why": {
+     "it": "'mit' richiede sempre il dativo ('dem' o 'meinem'), mai l'accusativo 'den'.",
+     "de": "'mit' verlangt immer den Dativ ('dem' oder 'meinem'), niemals den Akkusativ 'den'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Vado dal medico.' (der Arzt)",
+     "de": "Übersetze: 'Vado dal medico.' (der Arzt)"
+    },
+    "solution": "Ich gehe zum Arzt.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_cas_002"
+   ],
+   "tags": [
+    "prepositions",
+    "dative",
+    "grammar"
+   ]
+  }
+ ]
+}

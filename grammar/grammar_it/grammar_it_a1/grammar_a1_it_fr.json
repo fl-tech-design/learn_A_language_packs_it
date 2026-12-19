@@ -1,0 +1,1985 @@
+{
+ "schema_version": "2.0.0",
+ "content_version": "0.1.0",
+ "generated": "2026-12-19",
+ "framework": "CEFR",
+ "direction": {
+  "l1": "it",
+  "l2": "fr"
+ },
+ "ui_languages": [
+  "it"
+ ],
+ "l1_variant": "it-IT",
+ "l2_variant": "fr-FR",
+ "content_status": "draft",
+ "review": {
+  "status": "draft",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "sources": [
+   "CEFR A1 descriptors",
+   "DELF A1",
+   "TCF A1"
+  ]
+ },
+ "field_docs": {
+  "id": "stabil, eindeutig, nie wiederverwenden. Empfehlung: L2-Präfix, z. B. gr_a1_fr_syn_001 (Fortschritts-Schlüssel)",
+  "level": "CEFR-Stufe, z. B. A1",
+  "category": "ID einer Kategorie aus categories",
+  "order": "Sortierung innerhalb der Kategorie, in 10er-Schritten",
+  "title": "UI-Titel, keyed by ui_languages",
+  "summary": "Ein Satz für die Listenansicht, keyed by ui_languages",
+  "explanation": "Ausführliche Erklärung, keyed by ui_languages",
+  "contrast": "Kernunterschied L1 - L2, keyed by ui_languages",
+  "examples": "Liste aus {l1, l2, hint?}; hint keyed by ui_languages",
+  "pitfall": "{wrong, correct, why}; wrong/correct in L2, why keyed by ui_languages",
+  "quick_check": "{task (ui_languages), solution (L2), accepted (L2, optional)}",
+  "prerequisites": "optional, IDs von Blöcken, die vorher gelesen sein sollten",
+  "exam_focus": "optional, Prüfungshinweis, keyed by ui_languages",
+  "tags": "freie Schlagworte für Filter/Suche"
+ },
+ "levels": [
+  "A1"
+ ],
+ "levels_info": [
+  {
+   "level": "A1",
+   "title": {
+    "it": "Primi passi",
+    "fr": "Débutant"
+   },
+   "can_do": {
+    "it": "Capire e formare frasi semplici su di sé e sulla vita quotidiana.",
+    "fr": "Comprendre et former des phrases simples sur soi et la vie quotidienne."
+   },
+   "exams": [
+    "DELF A1",
+    "TCF A1"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": "sentence_structure",
+   "order": 1,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Struttura della frase",
+    "fr": "Structure de la phrase"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "conjunctions",
+   "order": 11,
+   "scope": "shared",
+   "parent": "sentence_structure",
+   "title": {
+    "it": "Congiunzioni",
+    "fr": "Conjonctions"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "verbs_tenses",
+   "order": 2,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Verbi e tempi",
+    "fr": "Verbes et temps"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "be_and_have",
+   "order": 3,
+   "scope": "fr",
+   "parent": "verbs_tenses",
+   "title": {
+    "it": "essere e avere",
+    "fr": "être et avoir"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "modal_verbs",
+   "order": 4,
+   "scope": "fr",
+   "parent": "verbs_tenses",
+   "title": {
+    "it": "Verbi modali",
+    "fr": "Verbes modaux"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "questions_negation",
+   "order": 5,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Domande e negazione",
+    "fr": "Questions et négation"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "nouns_articles",
+   "order": 6,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Sostantivi e articoli",
+    "fr": "Noms et articles"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "determiners_quantifiers",
+   "order": 7,
+   "scope": "shared",
+   "parent": "nouns_articles",
+   "title": {
+    "it": "Determinativi e quantificatori",
+    "fr": "Déterminants et quantifieurs"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "pronouns",
+   "order": 8,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Pronomi",
+    "fr": "Pronoms"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "adjectives_adverbs",
+   "order": 9,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Aggettivi, avverbi, comparativi",
+    "fr": "Adjectifs, adverbes, comparaison"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "prepositions",
+   "order": 10,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Preposizioni",
+    "fr": "Prépositions"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "elision_and_liaison",
+   "order": 12,
+   "scope": "fr",
+   "parent": null,
+   "title": {
+    "it": "Elisione e Legamento",
+    "fr": "Élision et Liaison"
+   },
+   "levels": [
+    "A1"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "gr_a1_fr_syn_001",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 10,
+   "title": {
+    "it": "Soggetto obbligatorio: Je, Tu, Il...",
+    "fr": "Sujet obligatoire : Je, Tu, Il..."
+   },
+   "summary": {
+    "it": "L'italiano omette il soggetto, il francese lo esprime sempre.",
+    "fr": "L'italien omet le sujet, le français l'exprime toujours."
+   },
+   "explanation": {
+    "it": "In italiano, il soggetto è spesso sottinteso perché la desinenza del verbo indica la persona ('mangio', 'parli'). In francese, le desinenze di molte persone sono identiche nella pronuncia (je mange, tu manges, il/elle mange). Per questo motivo, il pronome soggetto è obbligatorio e non può mai essere omesso. Un francese non dice mai solo 'mange' per dire 'io mangio'.",
+    "fr": "En italien, le sujet est souvent sous-entendu car la terminaison du verbe indique la personne. En français, les terminaisons de plusieurs personnes sont identiques à l'oral. C'est pourquoi le pronom sujet est obligatoire et ne peut jamais être omis. Un francophone ne dit jamais seulement 'mange' pour dire 'je mange'."
+   },
+   "contrast": {
+    "it": "Italiano: soggetto facoltativo ('Parlo'). Francese: soggetto sempre obbligatorio ('Je parle').",
+    "fr": "Italien : sujet facultatif. Français : sujet toujours obligatoire."
+   },
+   "examples": [
+    {
+     "l1": "Parlo italiano.",
+     "l2": "Je parle italien.",
+     "hint": {
+      "it": "soggetto obbligatorio",
+      "fr": "sujet obligatoire"
+     }
+    },
+    {
+     "l1": "Siamo pronti.",
+     "l2": "Nous sommes prêts."
+    },
+    {
+     "l1": "Piove.",
+     "l2": "Il pleut.",
+     "hint": {
+      "it": "soggetto atmosferico 'il'",
+      "fr": "sujet météo 'il'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Parle français.",
+    "correct": "Je parle français.",
+    "why": {
+     "it": "In francese non si può omettere il pronome soggetto, anche se il verbo è chiaro.",
+     "fr": "En français, on ne peut pas omettre le pronom sujet, même si le verbe est clair."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Mangio una mela.'",
+     "fr": "Traduisez : 'Mangio una mela.'"
+    },
+    "solution": "Je mange une pomme.",
+    "accepted": []
+   },
+   "exam_focus": {
+    "it": "L'uso dei pronomi soggetto è testato in ogni esercizio di produzione scritta al DELF A1.",
+    "fr": "L'utilisation des pronoms sujets est testée dans chaque exercice de production écrite au DELF A1."
+   },
+   "tags": [
+    "subject",
+    "pronouns",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_syn_002",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 20,
+   "title": {
+    "it": "C'è / Ci sono: il y a",
+    "fr": "Il y a au lieu de 'c'è / ci sono'"
+   },
+   "summary": {
+    "it": "Per esprimere l'esistenza, il francese usa sempre 'il y a'.",
+    "fr": "Pour exprimer l'existence, le français utilise toujours 'il y a'."
+   },
+   "explanation": {
+    "it": "L'italiano distingue il singolare 'c'è' dal plurale 'ci sono'. Il francese usa una sola espressione invariabile per entrambi: 'il y a' (letteralmente 'ci ha'). Che ci sia una o più cose, la formula resta identica. Per la negazione si inserisce 'ne ... pas' intorno al verbo: 'il n'y a pas'.",
+    "fr": "L'italien distingue le singulier 'c'è' du pluriel 'ci sono'. Le français utilise une seule expression invariable pour les deux : 'il y a'. Qu'il y ait une ou plusieurs choses, la formule reste identique. Pour la négation, on insère 'ne ... pas' autour du verbe : 'il n'y a pas'."
+   },
+   "contrast": {
+    "it": "Italiano: c'è (singolare) / ci sono (plurale). Francese: il y a (invariabile).",
+    "fr": "Italien : c'è / ci sono. Français : il y a (invariable)."
+   },
+   "examples": [
+    {
+     "l1": "C'è un problema.",
+     "l2": "Il y a un problème."
+    },
+    {
+     "l1": "Ci sono due gatti.",
+     "l2": "Il y a deux chats.",
+     "hint": {
+      "it": "stessa forma del singolare",
+      "fr": "même forme qu'au singulier"
+     }
+    },
+    {
+     "l1": "Non c'è tempo.",
+     "l2": "Il n'y a pas de temps."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Il y sont deux chats.",
+    "correct": "Il y a deux chats.",
+    "why": {
+     "it": "'il y a' è un blocco fisso e non cambia al plurale.",
+     "fr": "'il y a' est un bloc figé et ne change pas au pluriel."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Ci sono tre libri sul tavolo.'",
+     "fr": "Traduisez : 'Ci sono tre libri sul tavolo.'"
+    },
+    "solution": "Il y a trois livres sur la table.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_fr_syn_001"
+   ],
+   "tags": [
+    "existential",
+    "il_y_a",
+    "syntax"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_syn_003",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 30,
+   "title": {
+    "it": "Imperativo: niente soggetto e niente 's'",
+    "fr": "Impératif : pas de sujet et pas de 's'"
+   },
+   "summary": {
+    "it": "L'imperativo francese omette il soggetto e toglie la 's' ai verbi in -er.",
+    "fr": "L'impératif français omet le sujet et enlève le 's' aux verbes en -er."
+   },
+   "explanation": {
+    "it": "Come in italiano, l'imperativo francese si forma senza il pronome soggetto ('Mangia!' -> 'Mange !'). Tuttavia, per i verbi del primo gruppo (-er) e per il verbo 'aller', la 's' finale della seconda persona singolare cade: tu manges -> mange !, tu vas -> va !. Al plurale, le forme sono identiche al presente indicativo: mangeons, mangez.",
+    "fr": "Comme en italien, l'impératif français se forme sans le pronom sujet. Cependant, pour les verbes du premier groupe (-er) et le verbe 'aller', le 's' final de la deuxième personne du singulier tombe : tu manges -> mange !, tu vas -> va !. Au pluriel, les formes sont identiques au présent de l'indicatif : mangeons, mangez."
+   },
+   "contrast": {
+    "it": "Italiano: Mangia! (tu). Francese: Mange ! (senza 's' finale, senza 'tu').",
+    "fr": "Italien : Mangia ! Français : Mange ! (sans 's' final, sans 'tu')."
+   },
+   "examples": [
+    {
+     "l1": "Ascolta!",
+     "l2": "Écoute !",
+     "hint": {
+      "it": "niente 's'",
+      "fr": "pas de 's'"
+     }
+    },
+    {
+     "l1": "Parliamo!",
+     "l2": "Parlons !"
+    },
+    {
+     "l1": "Vai a casa!",
+     "l2": "Va à la maison !",
+     "hint": {
+      "it": "va senza 's'",
+      "fr": "va sans 's'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Manges la pomme !",
+    "correct": "Mange la pomme !",
+    "why": {
+     "it": "All'imperativo dei verbi in -er, la 's' della seconda persona singolare scompare.",
+     "fr": "À l'impératif des verbes en -er, le 's' de la 2e personne du singulier disparaît."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci l'imperativo: 'Guarda!'",
+     "fr": "Traduisez l'impératif : 'Guarda!'"
+    },
+    "solution": "Regarde !",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_fr_syn_001"
+   ],
+   "tags": [
+    "imperative",
+    "spelling",
+    "er_verbs"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_con_001",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 10,
+   "title": {
+    "it": "et, mais, ou, parce que: collegamenti diretti",
+    "fr": "et, mais, ou, parce que : liaisons directes"
+   },
+   "summary": {
+    "it": "Le congiunzioni di base francesi ricalcano l'ordine italiano.",
+    "fr": "Les conjonctions de base françaises suivent l'ordre italien."
+   },
+   "explanation": {
+    "it": "Le congiunzioni più comuni ('et' = e, 'mais' = ma, 'ou' = o, 'parce que' = perché) collegano parole o frasi mantenendo l'ordine normale Soggetto-Verbo-Oggetto. A differenza del tedesco, il francese non sposta il verbo alla fine dopo 'parce que'. L'unica vera trappola per un italiano è confondere 'parce que' (risposta a un 'perché?' causale) con 'pourquoi' (domanda).",
+    "fr": "Les conjonctions les plus courantes relient des mots ou des phrases en gardant l'ordre normal Sujet-Verbe-Objet. Contrairement à l'allemand, le français ne déplace pas le verbe à la fin après 'parce que'. Le seul vrai piège pour un italien est de confondre 'parce que' (réponse à un 'pourquoi ?' causal) avec 'pourquoi' (question)."
+   },
+   "contrast": {
+    "it": "Italiano: 'perché' per domanda e risposta. Francese: 'pourquoi' per la domanda, 'parce que' per la risposta.",
+    "fr": "Italien : 'perché' pour la question et la réponse. Français : 'pourquoi' pour la question, 'parce que' pour la réponse."
+   },
+   "examples": [
+    {
+     "l1": "Sono stanco perché lavoro.",
+     "l2": "Je suis fatigué parce que je travaille."
+    },
+    {
+     "l1": "Vuoi tè o caffè?",
+     "l2": "Tu veux du thé ou du café ?"
+    },
+    {
+     "l1": "Perché studi?",
+     "l2": "Pourquoi tu étudies ?",
+     "hint": {
+      "it": "domanda: pourquoi",
+      "fr": "question : pourquoi"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je suis fatigué pourquoi je travaille.",
+    "correct": "Je suis fatigué parce que je travaille.",
+    "why": {
+     "it": "'pourquoi' serve solo per interrogare; per spiegare la causa si usa 'parce que'.",
+     "fr": "'pourquoi' sert uniquement à interroger ; pour expliquer la cause, on utilise 'parce que'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Resto a casa perché piove.'",
+     "fr": "Traduisez : 'Resto a casa perché piove.'"
+    },
+    "solution": "Je reste à la maison parce qu'il pleut.",
+    "accepted": [
+     "Je reste à la maison parce qu'il pleut."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_fr_syn_001"
+   ],
+   "tags": [
+    "conjunctions",
+    "parce_que",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_con_002",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 20,
+   "title": {
+    "it": "quand, si, comme",
+    "fr": "quand, si, comme"
+   },
+   "summary": {
+    "it": "Altre congiunzioni di base per tempo, condizione e causa.",
+    "fr": "Autres conjonctions de base pour le temps, la condition et la cause."
+   },
+   "explanation": {
+    "it": "Oltre a 'parce que', il francese usa 'quand' per 'quando' ('Je mange quand j'ai faim'), 'si' per 'se' ('Si tu viens, je suis content') e 'comme' per 'siccome' all'inizio della frase ('Comme il pleut, je reste chez moi'). Attenzione: in francese 'si' non si apostrofa mai davanti a 'il' o 'elle' ('s'il'), ma solo davanti a 'il/ils'! 'Si elle' resta intero.",
+    "fr": "En plus de 'parce que', le français utilise 'quand', 'si' et 'comme'. Attention : 'si' ne s'élide que devant 'il' ou 'ils' ('s'il'), mais jamais devant 'elle' ('si elle')."
+   },
+   "contrast": {
+    "it": "Italiano: quando, se, siccome. Francese: quand, si, comme (in inizio frase).",
+    "fr": "Italien : quando, se. Français : quand, si, comme."
+   },
+   "examples": [
+    {
+     "l1": "Quando piove, resto a casa.",
+     "l2": "Quand il pleut, je reste à la maison."
+    },
+    {
+     "l1": "Se vuoi, puoi.",
+     "l2": "Si tu veux, tu peux."
+    },
+    {
+     "l1": "Siccome sono stanco, dormo.",
+     "l2": "Comme je suis fatigué, je dors."
+    }
+   ],
+   "pitfall": {
+    "wrong": "S'elle vient.",
+    "correct": "Si elle vient.",
+    "why": {
+     "it": "Il 'si' condizionale si apostrofa solo con 'il' e 'ils' (s'il, s'ils), mai con 'elle' o 'on'.",
+     "fr": "Le 'si' conditionnel ne s'élide qu'avec 'il' et 'ils', jamais avec 'elle'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Quando ho fame, mangio.'",
+     "fr": "Traduisez : 'Quando ho fame, mangio.'"
+    },
+    "solution": "Quand j'ai faim, je mange.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_fr_con_001"
+   ],
+   "tags": [
+    "conjunctions",
+    "quand",
+    "si",
+    "comme"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_vrb_001",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 10,
+   "title": {
+    "it": "Presente: i verbi in -er",
+    "fr": "Présent : les verbes en -er"
+   },
+   "summary": {
+    "it": "Il primo gruppo (-er) copre l'80% dei verbi e ha desinenze fisse.",
+    "fr": "Le premier groupe (-er) couvre 80 % des verbes et a des terminaisons fixes."
+   },
+   "explanation": {
+    "it": "La stragrande maggioranza dei verbi francesi finisce in -er (parler, manger, aimer). Le desinenze del presente sono sempre le stesse: -e, -es, -e, -ons, -ez, -ent. Attenzione: le desinenze -e, -es, -ent sono mute! Si pronuncia solo la radice. Questo è un grande vantaggio per gli italiani: se conosci la radice, sai già come si pronunciano io, tu, lui/lei e loro.",
+    "fr": "La grande majorité des verbes français finissent en -er. Les terminaisons du présent sont toujours les mêmes : -e, -es, -e, -ons, -ez, -ent. Attention : les terminaisons -e, -es, -ent sont muettes ! On ne prononce que le radical. C'est un grand avantage pour les italiens : si vous connaissez le radical, vous savez déjà comment prononcer je, tu, il/elle et ils/elles."
+   },
+   "contrast": {
+    "it": "Italiano: 3 coniugazioni con desinenze vocaliche udibili. Francese: -er con desinenze scritte, ma le prime tre persone sono mute.",
+    "fr": "Italien : 3 conjugaisons avec terminaisons vocaliques audibles. Français : -er avec terminaisons écrites, mais les trois premières personnes sont muettes."
+   },
+   "examples": [
+    {
+     "l1": "Io parlo, tu parli, lui parla.",
+     "l2": "Je parle, tu parles, il parle.",
+     "hint": {
+      "it": "stessa pronuncia!",
+      "fr": "même prononciation !"
+     }
+    },
+    {
+     "l1": "Noi guardiamo la TV.",
+     "l2": "Nous regardons la télé."
+    },
+    {
+     "l1": "Loro amano la musica.",
+     "l2": "Ils aiment la musique."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je parles français.",
+    "correct": "Je parle français.",
+    "why": {
+     "it": "La 's' finale di 'tu parles' non si mette alla prima persona 'je parle'.",
+     "fr": "Le 's' final de 'tu parles' ne se met pas à la première personne 'je parle'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Coniuga 'jouer' (giocare) con 'nous'.",
+     "fr": "Conjuguez 'jouer' avec 'nous'."
+    },
+    "solution": "nous jouons",
+    "accepted": []
+   },
+   "tags": [
+    "present",
+    "er_verbs",
+    "pronunciation"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_vrb_002",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 20,
+   "title": {
+    "it": "Passato prossimo: ausiliare avoir",
+    "fr": "Passé composé : auxiliaire avoir"
+   },
+   "summary": {
+    "it": "Come in italiano, il passato si forma con ausiliare + participio.",
+    "fr": "Comme en italien, le passé se forme avec auxiliaire + participe."
+   },
+   "explanation": {
+    "it": "Il 'passé composé' corrisponde al passato prossimo italiano. La maggior parte dei verbi francesi usa 'avoir' come ausiliare, esattamente come in italiano ('ho mangiato' -> 'j'ai mangé'). Il participio passato dei verbi in -er finisce sempre in -é (parlé, mangé, regardé). Attenzione: con 'avoir', il participio passato non cambia mai, non c'è accordo con il soggetto.",
+    "fr": "Le 'passé composé' correspond au passé composé italien. La plupart des verbes français utilisent 'avoir' comme auxiliaire, exactement comme en italien. Le participe passé des verbes en -er finit toujours en -é. Attention : avec 'avoir', le participe passé ne change jamais, il n'y a pas d'accord avec le sujet."
+   },
+   "contrast": {
+    "it": "Italiano: ho mangiato. Francese: j'ai mangé (ausiliare + participio in -é).",
+    "fr": "Italien : ho mangiato. Français : j'ai mangé."
+   },
+   "examples": [
+    {
+     "l1": "Ho comprato un libro.",
+     "l2": "J'ai acheté un livre."
+    },
+    {
+     "l1": "Abbiamo guardato un film.",
+     "l2": "Nous avons regardé un film."
+    },
+    {
+     "l1": "Lei ha parlato con Marco.",
+     "l2": "Elle a parlé avec Marco."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Elle a parlée.",
+    "correct": "Elle a parlé.",
+    "why": {
+     "it": "Con l'ausiliare 'avoir', il participio passato non concorda con il soggetto femminile.",
+     "fr": "Avec l'auxiliaire 'avoir', le participe passé ne s'accorde pas avec le sujet féminin."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Ho finito il lavoro.'",
+     "fr": "Traduisez : 'Ho finito il lavoro.' (finir -> fini)"
+    },
+    "solution": "J'ai fini le travail.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_fr_vrb_001"
+   ],
+   "tags": [
+    "passe_compose",
+    "avoir",
+    "past_participle"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_vrb_003",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 30,
+   "title": {
+    "it": "Passato prossimo: ausiliare être",
+    "fr": "Passé composé : auxiliaire être"
+   },
+   "summary": {
+    "it": "I verbi di movimento e stato usano 'être' e il participio concorda.",
+    "fr": "Les verbes de mouvement et d'état utilisent 'être' et le participe s'accorde."
+   },
+   "explanation": {
+    "it": "Come in italiano ('sono andato', 'sono partita'), un gruppo di verbi francesi (soprattutto di movimento e i riflessivi) usa 'essere' ('être') come ausiliare. La differenza fondamentale è che in francese, con 'être', il participio passato concorda SEMPRE in genere e numero con il soggetto. Se 'lei' è andata, si scrive 'elle est allée' (con -e). Se 'loro' sono partiti, 'ils sont partis' (con -s).",
+    "fr": "Comme en italien, un groupe de verbes français utilise 'être' comme auxiliaire. La différence fondamentale est qu'en français, avec 'être', le participe passé s'accorde TOUJOURS en genre et en nombre avec le sujet. Si 'elle' est partie, on écrit 'elle est allée'. Si 'ils' sont partis, 'ils sont partis'."
+   },
+   "contrast": {
+    "it": "Italiano: sono andata (accordo). Francese: je suis allée (accordo obbligatorio anche al maschile plurale, es. nous sommes allés).",
+    "fr": "Italien : sono andata. Français : je suis allée (accord obligatoire)."
+   },
+   "examples": [
+    {
+     "l1": "Maria è uscita.",
+     "l2": "Marie est sortie.",
+     "hint": {
+      "it": "accordo femminile",
+      "fr": "accord féminin"
+     }
+    },
+    {
+     "l1": "Siamo arrivati ieri.",
+     "l2": "Nous sommes arrivés hier.",
+     "hint": {
+      "it": "accordo plurale",
+      "fr": "accord pluriel"
+     }
+    },
+    {
+     "l1": "Loro (femmine) sono cadute.",
+     "l2": "Elles sont tombées."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Elle est parti.",
+    "correct": "Elle est partie.",
+    "why": {
+     "it": "Il soggetto è femminile, quindi il participio deve prendere la 'e' finale.",
+     "fr": "Le sujet est féminin, donc le participe doit prendre le 'e' final."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Lei è nata nel 2000.'",
+     "fr": "Traduisez : 'Lei è nata nel 2000.' (nascere -> naître, participio né)"
+    },
+    "solution": "Elle est née en 2000.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_fr_vrb_002"
+   ],
+   "tags": [
+    "passe_compose",
+    "etre",
+    "agreement"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_vrb_004",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 40,
+   "title": {
+    "it": "Futuro prossimo: aller + infinito",
+    "fr": "Futur proche : aller + infinitif"
+   },
+   "summary": {
+    "it": "Per il futuro immediato, il francese usa 'aller' + infinito.",
+    "fr": "Pour le futur immédiat, le français utilise 'aller' + infinitif."
+   },
+   "explanation": {
+    "it": "Per esprimere un'intenzione o un'azione imminente, il francese usa il 'futur proche', che corrisponde all'italiano 'stare per' o al futuro semplice colloquiale. Si coniuga il verbo 'aller' al presente e si aggiunge l'infinito del verbo principale: 'Je vais manger' (Sto per mangiare / Mangerò). È molto più facile del futuro semplice e si usa spessissimo nel parlato.",
+    "fr": "Pour exprimer une intention ou une action imminente, le français utilise le 'futur proche'. On conjugue le verbe 'aller' au présent et on ajoute l'infinitif du verbe principal : 'Je vais manger'. C'est beaucoup plus facile que le futur simple et c'est très utilisé à l'oral."
+   },
+   "contrast": {
+    "it": "Italiano: futuro semplice ('mangerò') o stare per. Francese: futur proche (je vais manger).",
+    "fr": "Italien : futur simple ou stare per. Français : futur proche."
+   },
+   "examples": [
+    {
+     "l1": "Domani andrò a Parigi.",
+     "l2": "Demain, je vais aller à Paris."
+    },
+    {
+     "l1": "Cosa farai stasera?",
+     "l2": "Qu'est-ce que tu vas faire ce soir ?"
+    },
+    {
+     "l1": "Stiamo per mangiare.",
+     "l2": "Nous allons manger."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je vais mange.",
+    "correct": "Je vais manger.",
+    "why": {
+     "it": "Dopo 'aller' coniugato, il verbo principale deve essere all'infinito, non coniugato.",
+     "fr": "Après 'aller' conjugué, le verbe principal doit être à l'infinitif, pas conjugué."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Loro guarderanno un film.'",
+     "fr": "Traduisez : 'Loro guarderanno un film.' (intenzione futura)"
+    },
+    "solution": "Ils vont regarder un film.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_fr_vrb_001"
+   ],
+   "tags": [
+    "futur_proche",
+    "aller",
+    "future"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_bhv_001",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 10,
+   "title": {
+    "it": "Avere per età e sensazioni: J'ai 20 ans",
+    "fr": "Avoir pour l'âge et les sensations : J'ai 20 ans"
+   },
+   "summary": {
+    "it": "In francese si 'ha' l'età, la fame e il freddo, non si 'è'.",
+    "fr": "En français, on 'a' l'âge, faim et froid, on ne les 'est' pas."
+   },
+   "explanation": {
+    "it": "Questa è una grande notizia per gli italiani: il francese usa 'avoir' (avere) esattamente come l'italiano per le sensazioni fisiche ('ho fame' -> 'j'ai faim', 'ho freddo' -> 'j'ai froid'). La differenza principale è l'età: in italiano dici 'ho 20 anni', e in francese si dice letteralmente la stessa cosa ('j'ai 20 ans'), mentre lingue come l'inglese o lo spagnolo usano il verbo essere. Anche per il clima si usa 'avoir' in combinazione con 'il': 'il fait froid' (fa freddo).",
+    "fr": "C'est une excellente nouvelle pour les italiens : le français utilise 'avoir' exactement comme l'italien pour les sensations physiques. La différence principale concerne l'âge : en italien on dit 'ho 20 ans', et en français on dit littéralement la même chose ('j'ai 20 ans'). Pour la météo, on utilise 'faire' : 'il fait froid'."
+   },
+   "contrast": {
+    "it": "Italiano: ho fame / ho 20 anni. Francese: j'ai faim / j'ai 20 ans (identico!).",
+    "fr": "Italien : ho fame / ho 20 anni. Français : j'ai faim / j'ai 20 ans (identique !)."
+   },
+   "examples": [
+    {
+     "l1": "Ho vent'anni.",
+     "l2": "J'ai vingt ans."
+    },
+    {
+     "l1": "Ho molta sete.",
+     "l2": "J'ai très soif.",
+     "hint": {
+      "it": "molto = très",
+      "fr": "beaucoup = très"
+     }
+    },
+    {
+     "l1": "Ho paura.",
+     "l2": "J'ai peur."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je suis vingt ans.",
+    "correct": "J'ai vingt ans.",
+    "why": {
+     "it": "L'età in francese si esprime con 'avoir' (avere), mai con 'être' (essere).",
+     "fr": "L'âge en français s'exprime avec 'avoir', jamais avec 'être'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Ho caldo.'",
+     "fr": "Traduisez : 'Ho caldo.'"
+    },
+    "solution": "J'ai chaud.",
+    "accepted": []
+   },
+   "tags": [
+    "avoir",
+    "sensations",
+    "age"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_bhv_002",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 20,
+   "title": {
+    "it": "Essere (être): identità e stati d'animo",
+    "fr": "Être : identité et états d'âme"
+   },
+   "summary": {
+    "it": "Il verbo 'être' descrive chi sei, dove sei e come ti senti.",
+    "fr": "Le verbe 'être' décrit qui tu es, où tu es et comment tu te sens."
+   },
+   "explanation": {
+    "it": "Il verbo 'être' (essere) è irregolare ma fondamentale. Si usa per la nazionalità, la professione e gli stati d'animo o fisici che non richiedono 'avoir': 'Je suis italien', 'Je suis professeur', 'Je suis fatigué' (sono stanco), 'Je suis malade' (sono malato). Ricorda che in francese la professione si usa senza articolo ('Je suis médecin', non 'Je suis un médecin').",
+    "fr": "Le verbe 'être' est irrégulier mais fondamental. On l'utilise pour la nationalité, la profession et les états physiques qui n'utilisent pas 'avoir' : 'Je suis italien', 'Je suis professeur', 'Je suis fatigué'. Rappelez-vous qu'en français, la profession s'utilise sans article."
+   },
+   "contrast": {
+    "it": "Italiano: Sono medico (senza articolo). Francese: Je suis médecin (senza articolo).",
+    "fr": "Italien : Sono medico. Français : Je suis médecin (sans article)."
+   },
+   "examples": [
+    {
+     "l1": "Sono svizzero.",
+     "l2": "Je suis suisse."
+    },
+    {
+     "l1": "Siamo felici.",
+     "l2": "Nous sommes heureux."
+    },
+    {
+     "l1": "Lei è malata oggi.",
+     "l2": "Elle est malade aujourd'hui."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je suis un professeur.",
+    "correct": "Je suis professeur.",
+    "why": {
+     "it": "Dopo 'être', le professioni si usano senza articolo indeterminativo, fungendo da aggettivi.",
+     "fr": "Après 'être', les professions s'utilisent sans article indéfini, comme des adjectifs."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Sono stanco.'",
+     "fr": "Traduisez : 'Sono stanco.'"
+    },
+    "solution": "Je suis fatigué.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_fr_bhv_001"
+   ],
+   "tags": [
+    "etre",
+    "professions",
+    "states"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_mdl_001",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 10,
+   "title": {
+    "it": "Vouloir, pouvoir, devoir + infinito",
+    "fr": "Vouloir, pouvoir, devoir + infinitif"
+   },
+   "summary": {
+    "it": "I modali francesi seguono lo stesso schema dell'italiano.",
+    "fr": "Les modaux français suivent le même schéma que l'italien."
+   },
+   "explanation": {
+    "it": "I tre verbi modali principali ('volere', 'potere', 'dovere') si traducono con 'vouloir', 'pouvoir' e 'devoir'. Come in italiano, sono seguiti direttamente dall'infinito del verbo principale senza preposizioni: 'Je veux manger' (voglio mangiare), 'Tu peux venir' (puoi venire), 'Il doit partir' (deve partire). Attenzione alle forme irregolari del presente, specialmente 'je veux', 'je peux', 'je dois'.",
+    "fr": "Les trois verbes modaux principaux se traduisent par 'vouloir', 'pouvoir' et 'devoir'. Comme en italien, ils sont suivis directement de l'infinitif sans préposition : 'Je veux manger', 'Tu peux venir'. Attention aux formes irrégulières du présent."
+   },
+   "contrast": {
+    "it": "Italiano: voglio, posso, devo + infinito. Francese: je veux, je peux, je dois + infinitif.",
+    "fr": "Italien : voglio, posso, devo. Français : je veux, je peux, je dois."
+   },
+   "examples": [
+    {
+     "l1": "Voglio un caffè.",
+     "l2": "Je veux un café."
+    },
+    {
+     "l1": "Possiamo uscire?",
+     "l2": "Est-ce que nous pouvons sortir ?"
+    },
+    {
+     "l1": "Devi studiare.",
+     "l2": "Tu dois étudier."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je veux à manger.",
+    "correct": "Je veux manger.",
+    "why": {
+     "it": "Dopo i verbi modali non si mette alcuna preposizione (come 'à' o 'de') prima dell'infinito.",
+     "fr": "Après les verbes modaux, on ne met aucune préposition avant l'infinitif."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Non posso venire.'",
+     "fr": "Traduisez : 'Non posso venire.'"
+    },
+    "solution": "Je ne peux pas venir.",
+    "accepted": []
+   },
+   "tags": [
+    "modals",
+    "vouloir",
+    "pouvoir",
+    "devoir"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_mdl_002",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 20,
+   "title": {
+    "it": "Il faut: l'obbligo impersonale",
+    "fr": "Il faut : l'obligation impersonnelle"
+   },
+   "summary": {
+    "it": "Per dire 'bisogna' o 'si deve', il francese usa 'il faut'.",
+    "fr": "Pour dire 'bisogna', le français utilise 'il faut'."
+   },
+   "explanation": {
+    "it": "Per esprimere una necessità generale o impersonale ('bisogna', 'ci vuole', 'si deve'), il francese usa il verbo 'falloir', che esiste solo alla terza persona singolare: 'il faut'. Può essere seguito da un sostantivo ('Il faut du temps' = Ci vuole tempo), da un infinito ('Il faut travailler' = Bisogna lavorare) o dal congiuntivo. Per un italiano è molto più semplice di tradurre letteralmente con 'on doit'.",
+    "fr": "Pour exprimer une nécessité générale ou impersonnelle, le français utilise le verbe 'falloir', qui n'existe qu'à la 3e personne du singulier : 'il faut'. Il peut être suivi d'un nom ou d'un infinitif. C'est beaucoup plus simple que de traduire littéralement."
+   },
+   "contrast": {
+    "it": "Italiano: bisogna / ci vuole. Francese: il faut (invariabile e impersonale).",
+    "fr": "Italien : bisogna. Français : il faut (impersonnel)."
+   },
+   "examples": [
+    {
+     "l1": "Bisogna pagare in contanti.",
+     "l2": "Il faut payer en espèces."
+    },
+    {
+     "l1": "Ci vuole pazienza.",
+     "l2": "Il faut de la patience."
+    },
+    {
+     "l1": "Si deve prenotare?",
+     "l2": "Est-ce qu'il faut réserver ?"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Il faut que tu vas.",
+    "correct": "Il faut aller.",
+    "why": {
+     "it": "Se 'il faut' è seguito da 'que', richiede il congiuntivo. Meglio usare l'infinito al livello A1: 'Il faut aller'.",
+     "fr": "Si 'il faut' est suivi de 'que', il exige le subjonctif. Mieux vaut utiliser l'infinitif au niveau A1."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Bisogna studiare.'",
+     "fr": "Traduisez : 'Bisogna studiare.'"
+    },
+    "solution": "Il faut étudier.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_fr_mdl_001"
+   ],
+   "tags": [
+    "impersonal",
+    "falloir",
+    "necessity"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_qst_001",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 10,
+   "title": {
+    "it": "Domande: intonazione, est-ce que, inversione",
+    "fr": "Questions : intonation, est-ce que, inversion"
+   },
+   "summary": {
+    "it": "Tre modi per fare domande, dal più informale al più elegante.",
+    "fr": "Trois façons de poser des questions, de l'informel à l'élégant."
+   },
+   "explanation": {
+    "it": "In italiano basta cambiare l'intonazione ('Vieni?'). In francese l'intonazione funziona nel parlato informale ('Tu viens ?'), ma per iscritto o in contesti neutri si usa la formula fissa 'est-ce que' ('Est-ce que tu viens ?'). Il livello più formale è l'inversione soggetto-verbo ('Viens-tu ?'). Al livello A1, 'est-ce que' è il tuo migliore amico: lo metti all'inizio della frase affermativa e hai la tua domanda.",
+    "fr": "En italien, l'intonation suffit. En français, l'intonation fonctionne à l'oral informel, mais on utilise 'est-ce que' pour un registre neutre. Le niveau le plus formel est l'inversion. Au niveau A1, 'est-ce que' est votre meilleur ami."
+   },
+   "contrast": {
+    "it": "Italiano: solo intonazione. Francese: intonazione (informale), est-ce que (standard), inversione (formale).",
+    "fr": "Italien : intonation. Français : intonation, est-ce que, inversion."
+   },
+   "examples": [
+    {
+     "l1": "Parli francese?",
+     "l2": "Tu parles français ?",
+     "hint": {
+      "it": "informale",
+      "fr": "informel"
+     }
+    },
+    {
+     "l1": "Parli francese?",
+     "l2": "Est-ce que tu parles français ?",
+     "hint": {
+      "it": "standard",
+      "fr": "standard"
+     }
+    },
+    {
+     "l1": "Cosa mangi?",
+     "l2": "Qu'est-ce que tu manges ?",
+     "hint": {
+      "it": "Cosa = Que + est-ce que",
+      "fr": "Que + est-ce que"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Est-ce que viens tu ?",
+    "correct": "Est-ce que tu viens ?",
+    "why": {
+     "it": "Dopo 'est-ce que' l'ordine della frase rimane quello affermativo (Soggetto + Verbo), non si inverte.",
+     "fr": "Après 'est-ce que', l'ordre de la phrase reste affirmatif, on n'inverse pas."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Forma la domanda standard: 'Il habite à Rome.'",
+     "fr": "Formez la question standard : 'Il habite à Rome.'"
+    },
+    "solution": "Est-ce qu'il habite à Rome ?",
+    "accepted": [
+     "Est-ce que il habite à Rome ?"
+    ]
+   },
+   "tags": [
+    "questions",
+    "est_ce_que",
+    "intonation"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_qst_002",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 20,
+   "title": {
+    "it": "Negazione: ne ... pas",
+    "fr": "Négation : ne ... pas"
+   },
+   "summary": {
+    "it": "La negazione francese è un panino: 'ne' prima del verbo, 'pas' dopo.",
+    "fr": "La négation française est un sandwich : 'ne' avant le verbe, 'pas' après."
+   },
+   "explanation": {
+    "it": "Mentre l'italiano usa solo 'non' prima del verbo, il francese circonda il verbo coniugato con due particelle: 'ne' (o 'n'' davanti a vocale) e 'pas'. 'Je ne parle pas' (Io non parlo). Se c'è un verbo all'infinito, le due particelle restano unite davanti ad esso: 'Je veux ne pas manger' (Voglio non mangiare), ma al A1 si nega il verbo coniugato: 'Je ne veux pas manger'.",
+    "fr": "Tandis que l'italien utilise seulement 'non', le français encadre le verbe conjugué avec deux particelles : 'ne' et 'pas'. S'il y a un infinitif, on encadre le verbe conjugué : 'Je ne veux pas manger'."
+   },
+   "contrast": {
+    "it": "Italiano: non parlo. Francese: je ne parle pas (due elementi).",
+    "fr": "Italien : non parlo. Français : je ne parle pas (deux éléments)."
+   },
+   "examples": [
+    {
+     "l1": "Non sono stanco.",
+     "l2": "Je ne suis pas fatigué."
+    },
+    {
+     "l1": "Non ho tempo.",
+     "l2": "Je n'ai pas de temps.",
+     "hint": {
+      "it": "ne + vocale = n'",
+      "fr": "ne + voyelle = n'"
+     }
+    },
+    {
+     "l1": "Non vogliamo uscire.",
+     "l2": "Nous ne voulons pas sortir."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je pas mange.",
+    "correct": "Je ne mange pas.",
+    "why": {
+     "it": "'pas' da solo non basta per negare; serve anche il 'ne' (o 'n'') prima del verbo.",
+     "fr": "'pas' tout seul ne suffit pas ; il faut aussi le 'ne' avant le verbe."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Loro non guardano la TV.'",
+     "fr": "Traduisez : 'Loro non guardano la TV.'"
+    },
+    "solution": "Ils ne regardent pas la télé.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_fr_qst_001"
+   ],
+   "tags": [
+    "negation",
+    "ne_pas",
+    "syntax"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_qst_003",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 30,
+   "title": {
+    "it": "Domande W: Qui, Que, Où, Quand",
+    "fr": "Questions W : Qui, Que, Où, Quand"
+   },
+   "summary": {
+    "it": "Le parole interrogative francesi e la loro posizione.",
+    "fr": "Les mots interrogatifs français et leur place."
+   },
+   "explanation": {
+    "it": "Per le domande aperte, il francese usa parole come 'qui' (chi), 'que / qu'est-ce que' (cosa), 'où' (dove), 'quand' (quando), 'comment' (come). Come in italiano, la parola interrogativa va all'inizio della frase. Se usi 'est-ce que', la struttura è: Parola interrogativa + est-ce que + soggetto + verbo. 'Où est-ce que tu habites ?' (Dove abiti?).",
+    "fr": "Pour les questions ouvertes, le français utilise des mots comme 'qui', 'que', 'où', 'quand'. La structure est : Mot interrogatif + est-ce que + sujet + verbe."
+   },
+   "contrast": {
+    "it": "Italiano: Dove abiti? Francese: Où habites-tu ? / Où est-ce que tu habites ?",
+    "fr": "Italien : Dove abiti ? Français : Où habites-tu ? / Où est-ce que tu habites ?"
+   },
+   "examples": [
+    {
+     "l1": "Chi è?",
+     "l2": "Qui est-ce ?"
+    },
+    {
+     "l1": "Cosa fai?",
+     "l2": "Qu'est-ce que tu fais ?"
+    },
+    {
+     "l1": "Dove vai?",
+     "l2": "Où vas-tu ?"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Que tu fais ?",
+    "correct": "Qu'est-ce que tu fais ?",
+    "why": {
+     "it": "Nel francese standard, 'que' da solo richiede l'inversione. Nel parlato si usa 'Qu'est-ce que'.",
+     "fr": "Dans le français standard, 'que' seul exige l'inversion. À l'oral on utilise 'Qu'est-ce que'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Quando arrivi?'",
+     "fr": "Traduisez : 'Quando arrivi?'"
+    },
+    "solution": "Quand est-ce que tu arrives ?",
+    "accepted": [
+     "Quand arrives-tu ?",
+     "Tu arrives quand ?"
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_fr_qst_001"
+   ],
+   "tags": [
+    "wh_questions",
+    "interrogatives"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_nou_001",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 10,
+   "title": {
+    "it": "Articoli determinativi: le, la, l', les",
+    "fr": "Articles définis : le, la, l', les"
+   },
+   "summary": {
+    "it": "Il francese ha solo 4 forme, contro le 7 dell'italiano.",
+    "fr": "Le français n'a que 4 formes, contre 7 en italien."
+   },
+   "explanation": {
+    "it": "Dimentica 'il, lo, la, i, gli, le, l''. Il francese semplifica tutto: 'le' per il maschile singolare ('le livre'), 'la' per il femminile singolare ('la maison'). Davanti a vocale o 'h' muta, si usa sempre 'l'' ('l'ami', 'l'heure'). Al plurale, maschile e femminile usano un'unica forma: 'les' ('les livres', 'les maisons'). La pronuncia di 'les' è chiusa e si fa il legame se la parola seguente inizia per vocale.",
+    "fr": "Oubliez 'il, lo, la...'. Le français simplifie tout : 'le' pour le masculin, 'la' pour le féminin. Devant une voyelle, on utilise 'l''. Au pluriel, une seule forme : 'les'. La prononciation de 'les' est fermée."
+   },
+   "contrast": {
+    "it": "Italiano: 7 forme (il, lo, la...). Francese: 4 forme (le, la, l', les).",
+    "fr": "Italien : 7 formes. Français : 4 formes."
+   },
+   "examples": [
+    {
+     "l1": "Il ragazzo e l'amico.",
+     "l2": "Le garçon et l'ami."
+    },
+    {
+     "l1": "La casa e l'ora.",
+     "l2": "La maison et l'heure."
+    },
+    {
+     "l1": "I libri e le penne.",
+     "l2": "Les livres et les stylos.",
+     "hint": {
+      "it": "unico plurale: les",
+      "fr": "pluriel unique : les"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Les amis (senza legame)",
+    "correct": "Les amis (con legame 'z')",
+    "why": {
+     "it": "La 's' finale di 'les' si pronuncia come una 'z' se la parola successiva inizia per vocale (liaison).",
+     "fr": "Le 's' final de 'les' se prononce 'z' devant une voyelle (liaison)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Scegli l'articolo: '___ eau' (l'acqua, femminile)",
+     "fr": "Choisissez l'article : '___ eau'"
+    },
+    "solution": "L'",
+    "accepted": [
+     "l'"
+    ]
+   },
+   "tags": [
+    "definite_articles",
+    "plurals",
+    "liaison"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_nou_002",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 20,
+   "title": {
+    "it": "Plurale dei sostantivi: aggiungere una 's' muta",
+    "fr": "Pluriel des noms : ajouter un 's' muet"
+   },
+   "summary": {
+    "it": "Il plurale si scrive con '-s', ma non si pronuncia.",
+    "fr": "Le pluriel s'écrit avec '-s', mais ne se prononce pas."
+   },
+   "explanation": {
+    "it": "Mentre l'italiano forma il plurale cambiando la vocale finale (ragazzo -> ragazzi, casa -> case), il francese aggiunge semplicemente una '-s' al singolare. La regola d'oro è che questa '-s' è quasi sempre muta! Si sente che il nome è plurale solo grazie all'articolo ('le chat' -> 'les chats' [lé scià]). Le eccezioni sono i sostantivi che finiscono già in -s, -x o -z, che restano invariati (le cours -> les cours).",
+    "fr": "Alors que l'italien forme le pluriel en changeant la voyelle finale, le français ajoute simplement un '-s'. La règle d'or est que ce '-s' est presque toujours muet ! On entend le pluriel grâce à l'article. Les mots finissant en -s, -x ou -z restent invariables."
+   },
+   "contrast": {
+    "it": "Italiano: cambio di vocale (o->i, a->e). Francese: aggiunta di '-s' muta.",
+    "fr": "Italien : changement de voyelle. Français : ajout d'un '-s' muet."
+   },
+   "examples": [
+    {
+     "l1": "Un tavolo, due tavoli.",
+     "l2": "Une table, deux tables."
+    },
+    {
+     "l1": "Il gatto, i gatti.",
+     "l2": "Le chat, les chats.",
+     "hint": {
+      "it": "-s muta",
+      "fr": "-s muet"
+     }
+    },
+    {
+     "l1": "La croce, le croci.",
+     "l2": "La croix, les croix.",
+     "hint": {
+      "it": "invariabile in -x",
+      "fr": "invariable en -x"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Le chats",
+    "correct": "Les chats",
+    "why": {
+     "it": "La 's' aggiunta al plurale è muta; solo l'articolo 'les' indica il plurale all'ascoltatore.",
+     "fr": "Le 's' ajouté au pluriel est muet ; seul l'article indique le pluriel."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Metti al plurale: 'le journal' (il giornale)",
+     "fr": "Mettez au pluriel : 'le journal'"
+    },
+    "solution": "les journaux",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_fr_nou_001"
+   ],
+   "tags": [
+    "plurals",
+    "orthography",
+    "silent_letters"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_det_001",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 10,
+   "title": {
+    "it": "Articoli partitivi: du, de la, des",
+    "fr": "Articles partitifs : du, de la, des"
+   },
+   "summary": {
+    "it": "Per esprimere 'un po' di' o 'del', il francese usa i partitivi.",
+    "fr": "Pour exprimer 'un peu de', le français utilise les partitifs."
+   },
+   "explanation": {
+    "it": "Quando in italiano dici 'mangio del pane' o 'bevo dell'acqua', stai usando una preposizione articolata. In francese, questi sono veri e propri articoli obbligatori chiamati 'partitivi'. Si usano per le quantità indeterminate o non numerabili: 'du' (maschile, de+le), 'de la' (femminile), 'de l'' (davanti a vocale) e 'des' (plurale, de+les). Non si possono omettere: in francese non si dice 'Je mange pain', ma 'Je mange du pain'.",
+    "fr": "Quand on dit 'mangio del pane', on utilise des articles partitifs obligatoires en français pour les quantités indéterminées : 'du' (masculin), 'de la' (féminin), 'de l'' (devant voyelle) et 'des' (pluriel). On ne peut pas les omettre."
+   },
+   "contrast": {
+    "it": "Italiano: bevo vino / mangio pane (spesso senza articolo). Francese: je bois du vin / je mange du pain.",
+    "fr": "Italien : bevo vino. Français : je bois du vin."
+   },
+   "examples": [
+    {
+     "l1": "Compro del formaggio.",
+     "l2": "J'achète du fromage."
+    },
+    {
+     "l1": "Vuoi della torta?",
+     "l2": "Tu veux de la tarte ?"
+    },
+    {
+     "l1": "Mangio delle mele.",
+     "l2": "Je mange des pommes."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je mange pain et fromage.",
+    "correct": "Je mange du pain et du fromage.",
+    "why": {
+     "it": "In francese, ogni sostantivo non numerabile richiede obbligatoriamente l'articolo partitivo.",
+     "fr": "En français, tout nom indénombrable exige l'article partitif."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Bevo dell'acqua.'",
+     "fr": "Traduisez : 'Bevo dell'acqua.'"
+    },
+    "solution": "Je bois de l'eau.",
+    "accepted": []
+   },
+   "tags": [
+    "partitives",
+    "du_de_la",
+    "uncountable"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_det_002",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 20,
+   "title": {
+    "it": "Quantità: beaucoup de, un peu de",
+    "fr": "Quantité : beaucoup de, un peu de"
+   },
+   "summary": {
+    "it": "Gli avverbi di quantità richiedono sempre 'de', mai i partitivi.",
+    "fr": "Les adverbes de quantité exigent toujours 'de', jamais les partitifs."
+   },
+   "explanation": {
+    "it": "Quando usi espressioni di quantità come 'beaucoup' (molto), 'un peu' (un po'), 'trop' (troppo) o 'combien' (quanto), l'articolo partitivo sparisce e lascia il posto a un semplice 'de' (o 'd''). 'Beaucoup de temps' (molto tempo), non 'beaucoup du temps'. Questa regola è assoluta e vale per tutti gli avverbi di quantità, tranne per 'la plupart des' (la maggior parte dei).",
+    "fr": "Quand on utilise des expressions de quantité comme 'beaucoup', 'un peu', 'trop', l'article partitif disparaît et laisse place à un simple 'de'. 'Beaucoup de temps', pas 'beaucoup du temps'. Cette règle est absolue."
+   },
+   "contrast": {
+    "it": "Italiano: molto tempo (aggettivo). Francese: beaucoup de temps (avverbio + de).",
+    "fr": "Italien : molto tempo. Français : beaucoup de temps."
+   },
+   "examples": [
+    {
+     "l1": "Ho molti amici.",
+     "l2": "J'ai beaucoup d'amis.",
+     "hint": {
+      "it": "beaucoup + d'",
+      "fr": "beaucoup + d'"
+     }
+    },
+    {
+     "l1": "Un po' di zucchero.",
+     "l2": "Un peu de sucre."
+    },
+    {
+     "l1": "Quanti soldi!",
+     "l2": "Combien d'argent !"
+    }
+   ],
+   "pitfall": {
+    "wrong": "J'ai beaucoup du temps.",
+    "correct": "J'ai beaucoup de temps.",
+    "why": {
+     "it": "Dopo 'beaucoup', il partitivo 'du' si riduce sempre a 'de'.",
+     "fr": "Après 'beaucoup', le partitif 'du' se réduit toujours à 'de'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Bevo troppa acqua.'",
+     "fr": "Traduisez : 'Bevo troppa acqua.'"
+    },
+    "solution": "Je bois trop d'eau.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_fr_det_001"
+   ],
+   "tags": [
+    "quantifiers",
+    "beaucoup_de",
+    "partitives"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_pro_001",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 10,
+   "title": {
+    "it": "Tu vs Vous: il lei formale",
+    "fr": "Tu vs Vous : le vouvoiement"
+   },
+   "summary": {
+    "it": "Il francese distingue rigorosamente tra 'tu' e 'Lei' (vous).",
+    "fr": "Le français distingue strictement entre 'tu' et 'vous'."
+   },
+   "explanation": {
+    "it": "Come in italiano, il francese ha il 'tu' confidenziale ('tu') e il 'Lei' di cortesia. Tuttavia, mentre in italiano il 'Lei' vuole la terza persona singolare ('Lei è stanco?'), in francese il 'Lei' si traduce con il 'voi' plurale ('vous') e vuole la seconda persona plurale: 'Vous êtes fatigué ?'. Il 'tu' si usa con amici, famiglia e bambini; il 'vous' con sconosciuti, superiori e gruppi di persone.",
+    "fr": "Comme en italien, le français a le tutoiement et le vouvoiement. Le 'Lei' italien se traduit par le 'vous' français et exige la 2e personne du pluriel : 'Vous êtes fatigué ?'. Le 'tu' s'utilise avec les proches, le 'vous' avec les inconnus."
+   },
+   "contrast": {
+    "it": "Italiano: Lei (3ª pers. singolare). Francese: vous (2ª pers. plurale).",
+    "fr": "Italien : Lei. Français : vous."
+   },
+   "examples": [
+    {
+     "l1": "Come stai? (amico)",
+     "l2": "Comment vas-tu ?"
+    },
+    {
+     "l1": "Come sta? (Signor Rossi)",
+     "l2": "Comment allez-vous ?",
+     "hint": {
+      "it": "vous formale",
+      "fr": "vous formel"
+     }
+    },
+    {
+     "l1": "Siete pronti? (ragazzi)",
+     "l2": "Vous êtes prêts ?"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Vous êtes italien ?",
+    "correct": "Vous êtes italienne ?",
+    "why": {
+     "it": "Anche se usi il 'vous' di cortesia, l'aggettivo o il participio concordano con il genere reale della persona.",
+     "fr": "Même avec le 'vous' de politesse, l'adjectif s'accorde avec le genre réel de la personne."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci (formale): 'Lei è francese?'",
+     "fr": "Traduisez (formel) : 'Lei è francese?'"
+    },
+    "solution": "Vous êtes français ?",
+    "accepted": [
+     "Êtes-vous français ?"
+    ]
+   },
+   "tags": [
+    "pronouns",
+    "politeness",
+    "vouvoiement"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_pro_002",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 20,
+   "title": {
+    "it": "Pronomi tonici: moi, toi, lui, elle",
+    "fr": "Pronoms toniques : moi, toi, lui, elle"
+   },
+   "summary": {
+    "it": "Servono per dare enfasi o dopo le preposizioni.",
+    "fr": "Ils servent à insister ou après les prépositions."
+   },
+   "explanation": {
+    "it": "Oltre ai pronomi soggetto (je, tu...), il francese usa i pronomi tonici (moi, toi, lui, elle, nous, vous, eux, elles). Si usano da soli per rispondere ('Chi l'ha fatto?' - 'Moi!'), per dare enfasi ('Moi, j'aime le café') e, cosa molto importante, dopo tutte le preposizioni. Se in italiano dici 'con me', 'per te', 'da Marco', in francese devi usare i tonici: 'avec moi', 'pour toi', 'chez lui'.",
+    "fr": "En plus des pronoms sujets, le français utilise les pronoms toniques. On les utilise seuls pour répondre, pour insister et après toutes les prépositions : 'avec moi', 'pour toi', 'chez lui'."
+   },
+   "contrast": {
+    "it": "Italiano: con me, per te. Francese: avec moi, pour toi (pronomi tonici).",
+    "fr": "Italien : con me. Français : avec moi."
+   },
+   "examples": [
+    {
+     "l1": "Vengo con te.",
+     "l2": "Je viens avec toi."
+    },
+    {
+     "l1": "Questo libro è per lei.",
+     "l2": "Ce livre est pour elle."
+    },
+    {
+     "l1": "Io, non sono d'accordo.",
+     "l2": "Moi, je ne suis pas d'accord.",
+     "hint": {
+      "it": "enfasi",
+      "fr": "insistance"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je viens avec tu.",
+    "correct": "Je viens avec toi.",
+    "why": {
+     "it": "Dopo una preposizione ('avec', 'pour', 'sans') non si usa mai il pronome soggetto, ma sempre il pronome tonico.",
+     "fr": "Après une préposition, on n'utilise jamais le pronom sujet, mais toujours le pronom tonique."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Abitiamo da loro.'",
+     "fr": "Traduisez : 'Abitiamo da loro.' (loro maschile = eux)"
+    },
+    "solution": "Nous habitons chez eux.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_fr_pro_001"
+   ],
+   "tags": [
+    "stressed_pronouns",
+    "prepositions",
+    "moi_toi"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_pro_003",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 30,
+   "title": {
+    "it": "Dimostrativi: ce, cette, ces",
+    "fr": "Démonstratifs : ce, cette, ces"
+   },
+   "summary": {
+    "it": "I dimostrativi francesi concordano con il nome e indicano vicinanza o lontananza.",
+    "fr": "Les démonstratifs français s'accordent avec le nom."
+   },
+   "explanation": {
+    "it": "L'italiano distingue tra vicinanza e lontananza (questo/quello). Il francese moderno parlato ha un solo sistema principale basato sul genere e numero: 'ce' (maschile singolare davanti a consonante), 'cet' (maschile singolare davanti a vocale/h muta), 'cette' (femminile singolare), 'ces' (plurale per entrambi). Per specificare vicinanza o lontananza, si aggiungono i suffissi '-ci' (qui) o '-là' (là) dopo il nome: 'ce livre-ci' (questo libro), 'ce livre-là' (quel libro).",
+    "fr": "L'italien distingue ce/cela. Le français utilise un système basé sur le genre : 'ce', 'cet', 'cette', 'ces'. Pour préciser, on ajoute '-ci' ou '-là' après le nom."
+   },
+   "contrast": {
+    "it": "Italiano: questo libro / quel libro. Francese: ce livre(-ci / -là).",
+    "fr": "Italien : questo libro / quel libro. Français : ce livre(-ci / -là)."
+   },
+   "examples": [
+    {
+     "l1": "Questo ragazzo.",
+     "l2": "Ce garçon."
+    },
+    {
+     "l1": "Quest'anno.",
+     "l2": "Cet an / Cette année."
+    },
+    {
+     "l1": "Queste case.",
+     "l2": "Ces maisons."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ce arbre.",
+    "correct": "Cet arbre.",
+    "why": {
+     "it": "Davanti a un nome maschile che inizia per vocale, si usa 'cet' per facilitare la pronuncia, non 'ce'.",
+     "fr": "Devant un nom masculin commençant par une voyelle, on utilise 'cet' pour faciliter la prononciation, pas 'ce'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Quest'uomo.'",
+     "fr": "Traduisez : 'Quest'uomo.'"
+    },
+    "solution": "Cet homme.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_fr_nou_001"
+   ],
+   "tags": [
+    "demonstratives",
+    "ce_cet_cette",
+    "adjectives"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_adj_001",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 10,
+   "title": {
+    "it": "Accordo e posizione degli aggettivi",
+    "fr": "Accord et place des adjectifs"
+   },
+   "summary": {
+    "it": "L'aggettivo concorda in genere e numero e di solito va DOPO il nome.",
+    "fr": "L'adjectif s'accorde en genre et nombre et va généralement APRÈS le nom."
+   },
+   "explanation": {
+    "it": "Come in italiano, l'aggettivo francese concorda in genere e numero con il sostantivo ('un petit garçon', 'une petite fille'). La differenza principale è la posizione: la stragrande maggioranza degli aggettivi francesi si colloca DOPO il nome ('une voiture rouge', 'un livre intéressant'). Solo un piccolo gruppo di aggettivi comuni e brevi (come beau, grand, petit, bon, mauvais, jeune, vieux) si mette PRIMA del nome, proprio come spesso accade in italiano.",
+    "fr": "Comme en italien, l'adjectif français s'accorde. La différence principale est la place : la grande majorité des adjectifs se placent APRÈS le nom. Seul un petit groupe d'adjectifs courts et courants se place AVANT le nom."
+   },
+   "contrast": {
+    "it": "Italiano: macchina rossa (dopo). Francese: voiture rouge (dopo). Casa bella (prima) -> belle maison (prima).",
+    "fr": "Italien : macchina rossa. Français : voiture rouge."
+   },
+   "examples": [
+    {
+     "l1": "Un ragazzo simpatico.",
+     "l2": "Un garçon sympathique.",
+     "hint": {
+      "it": "dopo il nome",
+      "fr": "après le nom"
+     }
+    },
+    {
+     "l1": "Una grande città.",
+     "l2": "Une grande ville.",
+     "hint": {
+      "it": "prima del nome",
+      "fr": "avant le nom"
+     }
+    },
+    {
+     "l1": "Le scarpe nere.",
+     "l2": "Les chaussures noires."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Une rouge voiture.",
+    "correct": "Une voiture rouge.",
+    "why": {
+     "it": "Gli aggettivi di colore vanno SEMPRE dopo il sostantivo in francese, mai prima.",
+     "fr": "Les adjectifs de couleur se placent TOUJOURS après le nom en français."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Un piccolo gatto nero.'",
+     "fr": "Traduisez : 'Un piccolo gatto nero.'"
+    },
+    "solution": "Un petit chat noir.",
+    "accepted": []
+   },
+   "tags": [
+    "adjectives",
+    "agreement",
+    "placement"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_adj_002",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 20,
+   "title": {
+    "it": "Avverbi in -ment: velocemente, lentamente",
+    "fr": "Adverbes en -ment : rapidement, lentement"
+   },
+   "summary": {
+    "it": "L'equivalente dell'italiano '-mente' è il francese '-ment'.",
+    "fr": "L'équivalent de '-mente' est le français '-ment'."
+   },
+   "explanation": {
+    "it": "Per trasformare un aggettivo in avverbio di modo, il francese aggiunge il suffisso '-ment', esattamente come l'italiano usa '-mente'. La regola generale è prendere il femminile dell'aggettivo e aggiungere '-ment': heureux -> heureuse -> heureusement (felicemente), lent -> lente -> lentement (lentamente). L'avverbio di solito si colloca subito dopo il verbo coniugato nei tempi semplici: 'Il parle lentement'.",
+    "fr": "Pour transformer un adjectif en adverbe, le français ajoute le suffixe '-ment'. La règle générale est de prendre le féminin de l'adjectif et d'ajouter '-ment'. L'adverbe se place généralement juste après le verbe conjugué."
+   },
+   "contrast": {
+    "it": "Italiano: lenta + mente = lentamente. Francese: lente + ment = lentement.",
+    "fr": "Italien : lentamente. Français : lentement."
+   },
+   "examples": [
+    {
+     "l1": "Lui parla lentamente.",
+     "l2": "Il parle lentement."
+    },
+    {
+     "l1": "Lei canta felicemente.",
+     "l2": "Elle chante heureusement."
+    },
+    {
+     "l1": "È assolutamente vero.",
+     "l2": "C'est absolument vrai.",
+     "hint": {
+      "it": "dopo il verbo essere",
+      "fr": "après le verbe être"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Il parle heureuxment.",
+    "correct": "Il parle heureusement.",
+    "why": {
+     "it": "L'avverbio si forma sul femminile dell'aggettivo: heureux (m) -> heureuse (f) -> heureusement.",
+     "fr": "L'adverbe se forme sur le féminin de l'adjectif : heureux -> heureuse -> heureusement."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Forma l'avverbio di 'rapide' (rapido, femm. rapide).",
+     "fr": "Formez l'adverbe de 'rapide'."
+    },
+    "solution": "rapidement",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_fr_adj_001"
+   ],
+   "tags": [
+    "adverbs",
+    "ment",
+    "formation"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_prp_001",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 10,
+   "title": {
+    "it": "Città e Nazioni: à vs en",
+    "fr": "Villes et Pays : à vs en"
+   },
+   "summary": {
+    "it": "Per le città si usa 'à', per le nazioni femminili 'en'.",
+    "fr": "Pour les villes on utilise 'à', pour les pays féminins 'en'."
+   },
+   "explanation": {
+    "it": "Quando indichi la destinazione o lo stato in luogo, l'italiano usa 'a' per le città e 'in' per le nazioni ('vado a Roma', 'vado in Italia'). Il francese usa 'à' per le città ('à Rome', 'à Paris'). Per le nazioni, la regola dipende dal genere: le nazioni femminili (di solito finiscono in -e, come l'Italie, la France, la Suisse) vogliono 'en' ('en Italie', 'en France'). Le nazioni maschili (le Japon, le Canada) vogliono 'au' ('au Japon').",
+    "fr": "Pour la destination, le français utilise 'à' pour les villes. Pour les pays, cela dépend du genre : les pays féminins (souvent en -e) utilisent 'en' ('en Italie'). Les pays masculins utilisent 'au' ('au Japon')."
+   },
+   "contrast": {
+    "it": "Italiano: a Roma, in Italia. Francese: à Rome, en Italie (femminile) / au Japon (maschile).",
+    "fr": "Italien : a Roma, in Italia. Français : à Rome, en Italie / au Japon."
+   },
+   "examples": [
+    {
+     "l1": "Vado a Parigi.",
+     "l2": "Je vais à Paris."
+    },
+    {
+     "l1": "Vivo in Svizzera.",
+     "l2": "J'habite en Suisse.",
+     "hint": {
+      "it": "femminile: en",
+      "fr": "féminin : en"
+     }
+    },
+    {
+     "l1": "Viaggio in Giappone.",
+     "l2": "Je voyage au Japon.",
+     "hint": {
+      "it": "maschile: au",
+      "fr": "masculin : au"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je vais en Paris.",
+    "correct": "Je vais à Paris.",
+    "why": {
+     "it": "Le città, a differenza delle nazioni, richiedono sempre la preposizione 'à', indipendentemente dalla lettera finale.",
+     "fr": "Les villes exigent toujours la préposition 'à', peu importe la lettre finale."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Lavoro in Spagna.'",
+     "fr": "Traduisez : 'Lavoro in Spagna.'"
+    },
+    "solution": "Je travaille en Espagne.",
+    "accepted": []
+   },
+   "tags": [
+    "prepositions",
+    "geography",
+    "countries"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_prp_002",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 20,
+   "title": {
+    "it": "Tempo: en, à, le",
+    "fr": "Temps : en, à, le"
+   },
+   "summary": {
+    "it": "Mesi, stagioni e orari richiedono preposizioni diverse dall'italiano.",
+    "fr": "Mois, saisons et horaires exigent des prépositions différentes."
+   },
+   "explanation": {
+    "it": "Per il tempo cronologico, il francese ha regole precise. Davanti ai mesi e alle stagioni (tranne la primavera) si usa 'en': 'en été' (in estate), 'en octobre' (in ottobre), ma 'au printemps' (in primavera). Per le ore si usa 'à': 'à 8 heures' (alle 8). Per i giorni della settimana, se è un'azione abituale, si usa l'articolo determinativo 'le': 'le lundi' (il lunedì / di lunedì). Se è un giorno specifico, non si mette nulla o si usa 'ce'.",
+    "fr": "Pour le temps, le français a des règles précises. Devant les mois et les saisons, on utilise 'en' ('en été', 'en octobre'), mais 'au printemps'. Pour les heures, on utilise 'à'. Pour les jours de la semaine (habitude), on utilise l'article 'le'."
+   },
+   "contrast": {
+    "it": "Italiano: in estate, alle 8, il lunedì. Francese: en été, à 8 heures, le lundi.",
+    "fr": "Italien : in estate, alle 8. Français : en été, à 8 heures."
+   },
+   "examples": [
+    {
+     "l1": "Il mio compleanno è in maggio.",
+     "l2": "Mon anniversaire est en mai."
+    },
+    {
+     "l1": "Il treno parte alle 7.",
+     "l2": "Le train part à 7 heures."
+    },
+    {
+     "l1": "Non lavoro la domenica.",
+     "l2": "Je ne travaille pas le dimanche."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je suis né in octobre.",
+    "correct": "Je suis né en octobre.",
+    "why": {
+     "it": "I mesi dell'anno richiedono la preposizione 'en', non 'dans' o 'à'.",
+     "fr": "Les mois de l'année exigent la préposition 'en'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Studio molto in inverno.'",
+     "fr": "Traduisez : 'Studio molto in inverno.'"
+    },
+    "solution": "J'étudie beaucoup en hiver.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_fr_prp_001"
+   ],
+   "tags": [
+    "prepositions",
+    "time",
+    "months"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_eli_001",
+   "level": "A1",
+   "category": "elision_and_liaison",
+   "order": 10,
+   "title": {
+    "it": "Elisione: l'apostrofo davanti a vocale",
+    "fr": "Élision : l'apostrophe devant une voyelle"
+   },
+   "summary": {
+    "it": "Le vocali finali di 'je, le, la, de, ne' cadono davanti a un'altra vocale.",
+    "fr": "Les voyelles finales tombent devant une autre voyelle."
+   },
+   "explanation": {
+    "it": "In francese, per evitare l'incontro di due vocali (iato), la vocale finale di parole molto comuni come 'je', 'le', 'la', 'de', 'ne', 'ce' si elimina e si sostituisce con un apostrofo. 'Je ai' diventa 'J'ai', 'la amie' diventa 'l'amie', 'de octobre' diventa 'd'octobre'. Questo vale anche per l'acca muta ('l'heure'). Non c'è elisione invece se la parola successiva inizia per consonante o per 'h' aspirata (raro al A1, come 'le héros').",
+    "fr": "En français, pour éviter le hiatus, la voyelle finale de mots courants s'élimine et se remplace par une apostrophe. 'Je ai' devient 'J'ai'. Cela s'applique aussi devant le 'h' muet."
+   },
+   "contrast": {
+    "it": "Italiano: l'amica (elisione simile). Francese: elisione sistematica anche con pronomi soggetto (j'aime, non io amo).",
+    "fr": "Italien : l'amica. Français : élision systématique avec les pronoms sujets (j'aime)."
+   },
+   "examples": [
+    {
+     "l1": "Io ho.",
+     "l2": "J'ai."
+    },
+    {
+     "l1": "L'acqua.",
+     "l2": "L'eau."
+    },
+    {
+     "l1": "Di fronte all'albero.",
+     "l2": "En face de l'arbre."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je aime le chocolat.",
+    "correct": "J'aime le chocolat.",
+    "why": {
+     "it": "Il pronome 'je' perde sempre la sua 'e' davanti a un verbo che inizia per vocale.",
+     "fr": "Le pronom 'je' perd toujours son 'e' devant un verbe commençant par une voyelle."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Correggi l'elisione: 'Je habite à Rome.'",
+     "fr": "Corrigez l'élision : 'Je habite à Rome.'"
+    },
+    "solution": "J'habite à Rome.",
+    "accepted": []
+   },
+   "tags": [
+    "elision",
+    "apostrophe",
+    "vowels"
+   ]
+  }
+ ]
+}

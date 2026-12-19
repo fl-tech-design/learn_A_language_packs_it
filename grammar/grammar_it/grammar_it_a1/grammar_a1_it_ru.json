@@ -1,0 +1,1834 @@
+{
+ "schema_version": "2.0.0",
+ "content_version": "0.1.0",
+ "generated": "2026-12-19",
+ "framework": "CEFR",
+ "direction": {
+  "l1": "it",
+  "l2": "ru"
+ },
+ "ui_languages": [
+  "it"
+ ],
+ "l1_variant": "it-IT",
+ "l2_variant": "ru-RU",
+ "content_status": "draft",
+ "review": {
+  "status": "draft",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "sources": [
+   "CEFR A1 descriptors",
+   "ТРКИ-1 Элементарный уровень",
+   "Telc Russian A1"
+  ]
+ },
+ "field_docs": {
+  "id": "stabile, univoco. Raccomandazione: prefisso L2, es. gr_a1_ru_syn_001",
+  "level": "Livello QCER, es. A1",
+  "category": "ID di una categoria",
+  "order": "Ordinamento, passi di 10",
+  "title": "Titolo UI, chiavi per ui_languages",
+  "summary": "Una frase per la vista elenco",
+  "explanation": "Spiegazione dettagliata",
+  "contrast": "Differenza chiave L1 - L2",
+  "examples": "Lista di {l1, l2, hint?}",
+  "pitfall": "{wrong, correct, why}",
+  "quick_check": "{task, solution, accepted}",
+  "prerequisites": "opzionale, ID di blocchi precedenti",
+  "exam_focus": "opzionale, nota per l'esame",
+  "tags": "parole chiave libere"
+ },
+ "levels": [
+  "A1"
+ ],
+ "levels_info": [
+  {
+   "level": "A1",
+   "title": {
+    "it": "Primi passi",
+    "ru": "Начальный уровень"
+   },
+   "can_do": {
+    "it": "Comprendere e formare frasi semplici su se stessi e la vita quotidiana.",
+    "ru": "Понимать и строить простые предложения о себе и повседневной жизни."
+   },
+   "exams": [
+    "ТРКИ-1 Элементарный уровень",
+    "Telc Russian A1"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": "sentence_structure",
+   "order": 1,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Struttura della frase e ordine delle parole",
+    "ru": "Структура предложения и порядок слов"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "verbs_tenses",
+   "order": 2,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Verbi e tempi",
+    "ru": "Глаголы и времена"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "be_and_have",
+   "order": 3,
+   "scope": "ru",
+   "parent": "verbs_tenses",
+   "title": {
+    "it": "Essere e avere",
+    "ru": "Быть и иметь"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "modal_verbs",
+   "order": 4,
+   "scope": "ru",
+   "parent": "verbs_tenses",
+   "title": {
+    "it": "Verbi modali",
+    "ru": "Модальные глаголы"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "questions_negation",
+   "order": 5,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Domande e negazione",
+    "ru": "Вопросы и отрицание"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "nouns_articles",
+   "order": 6,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Sostantivi e articoli",
+    "ru": "Существительные и артикли"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "determiners_quantifiers",
+   "order": 7,
+   "scope": "shared",
+   "parent": "nouns_articles",
+   "title": {
+    "it": "Determinanti e quantificatori",
+    "ru": "Определители и квантификаторы"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "pronouns",
+   "order": 8,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Pronomi",
+    "ru": "Местоимения"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "adjectives_adverbs",
+   "order": 9,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Aggettivi, avverbi, comparazione",
+    "ru": "Прилагательные, наречия, сравнение"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "prepositions",
+   "order": 10,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Preposizioni",
+    "ru": "Предлоги"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "conjunctions",
+   "order": 11,
+   "scope": "shared",
+   "parent": "sentence_structure",
+   "title": {
+    "it": "Congiunzioni",
+    "ru": "Союзы"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "cases",
+   "order": 12,
+   "scope": "ru",
+   "parent": null,
+   "title": {
+    "it": "Casi grammaticali",
+    "ru": "Падежи"
+   },
+   "levels": [
+    "A1"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "gr_a1_ru_syn_001",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 10,
+   "title": {
+    "it": "Ordine delle parole: Soggetto - Verbo - Oggetto",
+    "ru": "Порядок слов: Подлежащее - Сказуемое - Дополнение"
+   },
+   "summary": {
+    "it": "L'italiano ha un ordine abbastanza fisso, il russo è più libero ma preferisce SVO.",
+    "ru": "В итальянском порядок слов довольно строгий, в русском свободный, но предпочтителен SVO."
+   },
+   "explanation": {
+    "it": "In italiano, l'ordine standard è Soggetto-Verbo-Oggetto (SVO): 'Io leggo un libro'. In russo, l'ordine è grammaticalmente libero grazie ai casi, ma l'ordine neutro e più comune è anch'esso SVO: 'Я читаю книгу'. Tuttavia, in russo l'informazione nuova tende a finire la frase, mentre in italiano la posizione è più rigida.",
+    "ru": "В итальянском языке стандартный порядок — Подлежащее-Сказуемое-Дополнение (SVO). В русском языке порядок слов грамматически свободен благодаря падежам, но нейтральный порядок тоже SVO. Однако в русском новая информация обычно ставится в конец предложения."
+   },
+   "contrast": {
+    "it": "Italiano: ordine fisso per ruoli grammaticali. Russo: ordine libero per enfasi, ma SVO come base.",
+    "ru": "Итальянский: строгий порядок для грамматики. Русский: свободный порядок для смыслового акцента, но SVO как база."
+   },
+   "examples": [
+    {
+     "l1": "Io leggo un libro.",
+     "l2": "Я читаю книгу."
+    },
+    {
+     "l1": "Oggi leggo un libro.",
+     "l2": "Сегодня я читаю книгу.",
+     "hint": {
+      "it": "il tempo all'inizio",
+      "ru": "время в начале"
+     }
+    },
+    {
+     "l1": "Leggo un libro oggi.",
+     "l2": "Я читаю книгу сегодня.",
+     "hint": {
+      "it": "informazione nuova alla fine",
+      "ru": "новая информация в конце"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Читаю я книгу сегодня.",
+    "correct": "Я читаю книгу сегодня.",
+    "why": {
+     "it": "In russo, mettere il verbo prima del soggetto senza contesto suona innaturale per un'affermazione neutra.",
+     "ru": "В русском языке постановка глагола перед подлежащим без контекста звучит неестественно для нейтрального утверждения."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Domani io compro una mela.'",
+     "ru": "Переведи: 'Domani io compro una mela.'"
+    },
+    "solution": "Завтра я покупаю яблоко.",
+    "accepted": [
+     "Я покупаю яблоко завтра."
+    ]
+   },
+   "tags": [
+    "word_order",
+    "svo",
+    "emphasis"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_syn_002",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 20,
+   "title": {
+    "it": "Frasi esistenziali: c'è / ci sono contro есть / нет",
+    "ru": "Бытийные предложения: c'è / ci sono и есть / нет"
+   },
+   "summary": {
+    "it": "L'italiano usa c'è per l'esistenza, il russo usa есть o omette il verbo.",
+    "ru": "Итальянский использует c'è, русский использует есть или опускает глагол."
+   },
+   "explanation": {
+    "it": "Per dire che qualcosa esiste, l'italiano usa 'c'è' o 'ci sono'. In russo, si usa la parola 'есть' (c'è), ma nel linguaggio parlato e nelle descrizioni di luoghi il verbo 'essere' al presente viene spesso omesso. Ad esempio, 'Qui c'è un parco' si dice semplicemente 'Здесь парк'. Se il soggetto è plurale, 'есть' rimane invariato o si omette.",
+    "ru": "Чтобы сказать, что что-то существует, итальянский использует 'c'è' или 'ci sono'. В русском языке используется слово 'есть', но в разговорной речи и при описании мест глагол 'быть' в настоящем времени часто опускается. Например, 'Qui c'è un parco' звучит просто как 'Здесь парк'."
+   },
+   "contrast": {
+    "it": "Italiano: c'è/ci sono obbligatori. Russo: 'есть' opzionale, spesso omesso nel presente.",
+    "ru": "Итальянский: c'è/ci sono обязательны. Русский: 'есть' опционально, часто опускается."
+   },
+   "examples": [
+    {
+     "l1": "C'è un parco qui.",
+     "l2": "Здесь парк."
+    },
+    {
+     "l1": "Ci sono due libri sul tavolo.",
+     "l2": "На столе две книги."
+    },
+    {
+     "l1": "C'è un problema.",
+     "l2": "Есть проблема.",
+     "hint": {
+      "it": "senza luogo specifico, 'есть' è usato",
+      "ru": "без места, 'есть' используется"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Здесь есть парк.",
+    "correct": "Здесь парк.",
+    "why": {
+     "it": "In russo, usare 'есть' con un luogo specifico suona innaturale; si omette il verbo.",
+     "ru": "В русском языке использование 'есть' с конкретным местом звучит неестественно; глагол опускается."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'C'è un gatto in giardino.'",
+     "ru": "Переведи: 'C'è un gatto in giardino.'"
+    },
+    "solution": "В саду кошка.",
+    "accepted": [
+     "В саду есть кошка."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_ru_syn_001"
+   ],
+   "tags": [
+    "existential",
+    "ect",
+    "omission"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_syn_003",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 30,
+   "title": {
+    "it": "Imperativo: forme dirette e di cortesia",
+    "ru": "Повелительное наклонение: прямые и вежливые формы"
+   },
+   "summary": {
+    "it": "L'italiano usa forme specifiche per tu/Lei, il russo usa forme base o particelle.",
+    "ru": "Итальянский использует формы для tu/Lei, русский использует основы или частицы."
+   },
+   "explanation": {
+    "it": "L'imperativo italiano ha forme diverse per 'tu' (mangia), 'noi' (mangiamo) e 'Lei' formale (mangi). In russo, l'imperativo informale si forma togliendo la desinenza del presente e aggiungendo -й, -и o -ьте (читай, читай, читайте). Per la cortesia, il russo non cambia il verbo, ma aggiunge 'пожалуйста' (per favore).",
+    "ru": "Итальянский императив имеет разные формы для 'tu', 'noi' и вежливого 'Lei'. В русском неформальное повелительное наклонение образуется путем отбрасывания окончания настоящего времени и добавления -й, -и или -ьте. Для вежливости русский не меняет глагол, а добавляет 'пожалуйста'."
+   },
+   "contrast": {
+    "it": "Italiano: coniugazione specifica per l'imperativo formale. Russo: stessa forma + 'пожалуйста'.",
+    "ru": "Итальянский: специальное спряжение для вежливого императива. Русский: та же форма + 'пожалуйста'."
+   },
+   "examples": [
+    {
+     "l1": "Mangia la mela!",
+     "l2": "Ешь яблоко!"
+    },
+    {
+     "l1": "Mangi, per favore.",
+     "l2": "Ешьте, пожалуйста.",
+     "hint": {
+      "it": "forma formale/plurale",
+      "ru": "вежливая/множественная форма"
+     }
+    },
+    {
+     "l1": "Non parlare!",
+     "l2": "Не говори!",
+     "hint": {
+      "it": "negazione con 'non'",
+      "ru": "отрицание с 'не'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ешь, пожалуйста, вы.",
+    "correct": "Ешьте, пожалуйста.",
+    "why": {
+     "it": "In russo non si aggiunge il pronome 'вы' all'imperativo; la desinenza -те indica già la forma plurale o formale.",
+     "ru": "В русском не добавляют местоимение 'вы' к повелительному наклонению; окончание -те уже указывает на множественное или вежливое число."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Leggete il libro, per favore.'",
+     "ru": "Переведи: 'Leggete il libro, per favore.'"
+    },
+    "solution": "Читайте книгу, пожалуйста.",
+    "accepted": [
+     "Пожалуйста, читайте книгу."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_ru_syn_001"
+   ],
+   "tags": [
+    "imperative",
+    "politeness",
+    "commands"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_con_001",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 10,
+   "title": {
+    "it": "e, ma, o, perché: congiunzioni base",
+    "ru": "и, но, или, потому что: базовые союзы"
+   },
+   "summary": {
+    "it": "Le congiunzioni russe non cambiano l'ordine delle parole come 'perché' in italiano.",
+    "ru": "Русские союзы не меняют порядок слов, в отличие от итальянских."
+   },
+   "explanation": {
+    "it": "Le congiunzioni più comuni sono 'и' (e), 'но' (ma), 'или' (o) e 'потому что' (perché). In italiano, 'perché' non cambia l'ordine della frase subordinata. In russo, 'потому что' funziona allo stesso modo: l'ordine Soggetto-Verbo-Oggetto rimane invariato. Non c'è l'inversione o lo spostamento del verbo alla fine come in altre lingue.",
+    "ru": "Самые частые союзы — 'и', 'но', 'или' и 'потому что'. В итальянском 'perché' не меняет порядок слов. В русском 'потому что' работает так же: порядок Подлежащее-Сказуемое-Дополнение остается неизменным. Нет инверсии или перемещения глагола в конец."
+   },
+   "contrast": {
+    "it": "Italiano e russo mantengono l'ordine standard dopo 'perché' / 'потому что'.",
+    "ru": "Итальянский и русский сохраняют стандартный порядок после 'perché' / 'потому что'."
+   },
+   "examples": [
+    {
+     "l1": "Io bevo tè e caffè.",
+     "l2": "Я пью чай и кофе."
+    },
+    {
+     "l1": "Sono stanco, ma felice.",
+     "l2": "Я устал, но счастлив."
+    },
+    {
+     "l1": "Studio russo perché mi piace.",
+     "l2": "Я учу русский, потому что он мне нравится.",
+     "hint": {
+      "it": "ordine normale dopo perché",
+      "ru": "обычный порядок после потому что"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Я учу русский, потому что нравится он мне.",
+    "correct": "Я учу русский, потому что он мне нравится.",
+    "why": {
+     "it": "L'ordine delle parole non cambia dopo 'потому что'. Il soggetto 'он' rimane prima del verbo.",
+     "ru": "Порядок слов не меняется после 'потому что'. Подлежащее 'он' остается перед глаголом."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Resto a casa perché piove.'",
+     "ru": "Переведи: 'Resto a casa perché piove.'"
+    },
+    "solution": "Я остаюсь дома, потому что идет дождь.",
+    "accepted": [
+     "Я остаюсь дома, потому что дождь."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_ru_syn_001"
+   ],
+   "tags": [
+    "conjunctions",
+    "because",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_vrb_001",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 10,
+   "title": {
+    "it": "Presente: coniugazione regolare russa",
+    "ru": "Настоящее время: правильное спряжение в русском"
+   },
+   "summary": {
+    "it": "Il russo ha due coniugazioni principali, senza la complessità irregolare italiana.",
+    "ru": "В русском два основных спряжения, без итальянских сложностей."
+   },
+   "explanation": {
+    "it": "In italiano ci sono tre coniugazioni (-are, -ere, -ire) con molte irregolarità. Il russo ha solo due coniugazioni principali (prima in -ать/-ять, seconda in -еть/-ить). Le desinenze sono molto regolari: -ю/-у, -ешь/-ишь, -ет/-ит, -ем/-им, -ете/-ите, -ют/-ут. La radice del verbo rimane quasi sempre stabile.",
+    "ru": "В итальянском три спряжения и много исключений. В русском только два основных спряжения. Окончания очень правильные: -ю/-у, -ешь/-ишь, -ет/-ит, -ем/-им, -ете/-ите, -ют/-ут. Основа глагола почти всегда остается стабильной."
+   },
+   "contrast": {
+    "it": "Italiano: 3 coniugazioni, molte irregolarità. Russo: 2 coniugazioni, desinenze prevedibili.",
+    "ru": "Итальянский: 3 спряжения, много исключений. Русский: 2 спряжения, предсказуемые окончания."
+   },
+   "examples": [
+    {
+     "l1": "Io lavoro ogni giorno.",
+     "l2": "Я работаю каждый день."
+    },
+    {
+     "l1": "Lei parla russo.",
+     "l2": "Она говорит по-русски.",
+     "hint": {
+      "it": "2a coniugazione: -ит",
+      "ru": "2-е спряжение: -ит"
+     }
+    },
+    {
+     "l1": "Noi leggiamo un libro.",
+     "l2": "Мы читаем книгу."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Она говорит по-русски.",
+    "correct": "Она говорит по-русски.",
+    "why": {
+     "it": "Attenzione: 'говорить' è 2a coniugazione, quindi 'говорит', non 'говорет'.",
+     "ru": "Внимание: 'говорить' — 2-е спряжение, поэтому 'говорит', а не 'говорет'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Coniuga: 'Lui _______________ (знать) la risposta.'",
+     "ru": "Проспрягай: 'Lui _______________ (знать) la risposta.'"
+    },
+    "solution": "знает",
+    "accepted": []
+   },
+   "tags": [
+    "present_simple",
+    "conjugation",
+    "regular_verbs"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_vrb_002",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 20,
+   "title": {
+    "it": "Passato: il suffisso -л contro il passato prossimo",
+    "ru": "Прошедшее время: суффикс -л вместо passato prossimo"
+   },
+   "summary": {
+    "it": "Il russo usa un suffisso di genere (-л/-ла/-ло) invece di ausiliari come 'avere'.",
+    "ru": "Русский использует суффикс рода (-л/-ла/-ло) вместо вспомогательных глаголов."
+   },
+   "explanation": {
+    "it": "L'italiano forma il passato con 'avere' o 'essere' + participio passato (ho mangiato, sono andato). Il russo non usa ausiliari per il passato. Si prende la radice del verbo e si aggiunge -л (maschile), -ла (femminile), -ло (neutro) o -ли (plurale). Il verbo concorda con il soggetto in genere e numero, non in persona.",
+    "ru": "Итальянский образует прошедшее время с 'avere' или 'essere' + причастие. В русском нет вспомогательных глаголов для прошедшего времени. К основе добавляется -л (м.р.), -ла (ж.р.), -ло (ср.р.) или -ли (мн.ч.). Глагол согласуется с подлежащим в роде и числе, а не в лице."
+   },
+   "contrast": {
+    "it": "Italiano: ausiliare + participio. Russo: radice + suffisso di genere (-л/-ла/-ло/-ли).",
+    "ru": "Итальянский: вспомогательный глагол + причастие. Русский: основа + суффикс рода."
+   },
+   "examples": [
+    {
+     "l1": "Io ho letto un libro.",
+     "l2": "Я читал книгу."
+    },
+    {
+     "l1": "Lei è andata a casa.",
+     "l2": "Она пошла домой.",
+     "hint": {
+      "it": "femminile: -ла",
+      "ru": "женский род: -ла"
+     }
+    },
+    {
+     "l1": "Noi abbiamo dormito.",
+     "l2": "Мы спали.",
+     "hint": {
+      "it": "plurale: -ли",
+      "ru": "множественное число: -ли"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Я есть читал книгу.",
+    "correct": "Я читал книгу.",
+    "why": {
+     "it": "In russo non si usa l'ausiliare 'essere' (быть) per formare il passato semplice.",
+     "ru": "В русском не используется вспомогательный глагол 'быть' для образования простого прошедшего."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Lei ha comprato una mela.'",
+     "ru": "Переведи: 'Lei ha comprato una mela.'"
+    },
+    "solution": "Она купила яблоко.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_ru_vrb_001"
+   ],
+   "tags": [
+    "past_tense",
+    "gender_agreement",
+    "no_auxiliary"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_vrb_003",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 30,
+   "title": {
+    "it": "Verbi di movimento: unidirezionali vs multidirezionali",
+    "ru": "Глаголы движения: однонаправленные и разнонаправленные"
+   },
+   "summary": {
+    "it": "Il russo distingue tra andare in una direzione e andare in generale.",
+    "ru": "Русский различает движение в одном направлении и движение вообще."
+   },
+   "explanation": {
+    "it": "L'italiano usa 'andare' per tutti i contesti. Il russo ha coppie di verbi: unidirezionali (идти, ехать) per un movimento specifico in una direzione in questo momento, e multidirezionali (ходить, ездить) per abitudini, routine o movimenti di andata e ritorno. 'Io vado a scuola (adesso)' usa идти, 'Io vado a scuola (ogni giorno)' usa ходить.",
+    "ru": "Итальянский использует 'andare' во всех контекстах. В русском есть пары: однонаправленные (идти, ехать) для конкретного движения сейчас, и разнонаправленные (ходить, ездить) для привычек или往返. 'Io vado a scuola (adesso)' — это идти, 'Io vado a scuola (ogni giorno)' — это ходить."
+   },
+   "contrast": {
+    "it": "Italiano: un verbo 'andare'. Russo: coppie specifiche per direzione vs abitudine.",
+    "ru": "Итальянский: один глагол 'andare'. Русский: пары для направления и привычки."
+   },
+   "examples": [
+    {
+     "l1": "Vado a scuola adesso.",
+     "l2": "Я иду в школу сейчас."
+    },
+    {
+     "l1": "Vado a scuola ogni giorno.",
+     "l2": "Я хожу в школу каждый день.",
+     "hint": {
+      "it": "abitudine: multidirezionale",
+      "ru": "привычка: разнонаправленный"
+     }
+    },
+    {
+     "l1": "Andiamo in Italia in aereo.",
+     "l2": "Мы ездим в Италию на самолете.",
+     "hint": {
+      "it": "veicolo + abitudine",
+      "ru": "транспорт + привычка"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Я иду в школу каждый день.",
+    "correct": "Я хожу в школу каждый день.",
+    "why": {
+     "it": "Per azioni ripetute o abitudini, il russo richiede il verbo multidirezionale (ходить), non quello unidirezionale (идти).",
+     "ru": "Для повторяющихся действий или привычек нужен разнонаправленный глагол (ходить), а не однонаправленный (идти)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Lui va al lavoro in auto (ogni giorno).'",
+     "ru": "Переведи: 'Lui va al lavoro in auto (ogni giorno).'"
+    },
+    "solution": "Он ездит на работу на машине.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_ru_vrb_001"
+   ],
+   "tags": [
+    "motion_verbs",
+    "aspect",
+    "unidirectional"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_bhv_001",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 10,
+   "title": {
+    "it": "Omissione del verbo 'essere' al presente",
+    "ru": "Пропуск глагола 'быть' в настоящем времени"
+   },
+   "summary": {
+    "it": "Il russo omette 'essere' al presente, l'italiano lo usa sempre.",
+    "ru": "Русский опускает 'быть' в настоящем, итальянский использует всегда."
+   },
+   "explanation": {
+    "it": "In italiano, ogni frase ha bisogno di un verbo: 'Io sono stanco', 'Lui è uno studente'. In russo, il verbo 'essere' (быть) al presente non esiste nella forma coniugata. Si omette completamente: 'Я студент' (Io studente), 'Он дома' (Lui a casa). Solo al passato e al futuro il verbo 'essere' appare come 'был' o 'будет'.",
+    "ru": "В итальянском каждое предложение требует глагола: 'Io sono stanco'. В русском глагол 'быть' в настоящем времени не используется. Он полностью опускается: 'Я студент', 'Он дома'. Только в прошедшем и будущем глагол появляется как 'был' или 'будет'."
+   },
+   "contrast": {
+    "it": "Italiano: 'essere' obbligatorio. Russo: omesso al presente, usato solo al passato/futuro.",
+    "ru": "Итальянский: 'essere' обязателен. Русский: опускается в настоящем, есть в прошедшем/будущем."
+   },
+   "examples": [
+    {
+     "l1": "Io sono di Roma.",
+     "l2": "Я из Рима."
+    },
+    {
+     "l1": "Lui è uno studente.",
+     "l2": "Он студент.",
+     "hint": {
+      "it": "senza verbo",
+      "ru": "без глагола"
+     }
+    },
+    {
+     "l1": "Fa freddo oggi.",
+     "l2": "Сегодня холодно.",
+     "hint": {
+      "it": "avverbio di stato",
+      "ru": "наречие состояния"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Я есть студент.",
+    "correct": "Я студент.",
+    "why": {
+     "it": "Non tradurre letteralmente 'sono' con 'есть'. Al presente, il verbo essere si omette.",
+     "ru": "Не переводите 'sono' как 'есть'. В настоящем времени глагол-связка опускается."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Lei è una dottoressa.'",
+     "ru": "Переведи: 'Lei è una dottoressa.'"
+    },
+    "solution": "Она врач.",
+    "accepted": [
+     "Она доктор."
+    ]
+   },
+   "tags": [
+    "be",
+    "omission",
+    "present_tense"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_bhv_002",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 20,
+   "title": {
+    "it": "Possesso: 'avere' contro 'у меня есть'",
+    "ru": "Владение: 'avere' против 'у меня есть'"
+   },
+   "summary": {
+    "it": "Il russo esprime il possesso con una struttura spaziale, non con un verbo diretto.",
+    "ru": "Русский выражает владение пространственной конструкцией, а не прямым глаголом."
+   },
+   "explanation": {
+    "it": "L'italiano usa il verbo 'avere' direttamente: 'Io ho un gatto'. Il russo usa la costruzione 'у + Genitivo + есть + Nominativo': letteralmente 'Presso di me c'è un gatto' (У меня есть кошка). Il possessore va al caso Genitivo dopo la preposizione 'у'. L'oggetto posseduto rimane al Nominativo.",
+    "ru": "Итальянский использует глагол 'avere' напрямую: 'Io ho un gatto'. Русский использует конструкцию 'у + Родительный падеж + есть + Именительный': буквально 'У меня есть кошка'. Владелец ставится в Родительный падеж после предлога 'у'. Предмет остается в Именительном."
+   },
+   "contrast": {
+    "it": "Italiano: Soggetto + avere + Oggetto. Russo: у + Genitivo + есть + Nominativo.",
+    "ru": "Итальянский: Подлежащее + avere + Дополнение. Русский: у + Род. п. + есть + Им. п."
+   },
+   "examples": [
+    {
+     "l1": "Io ho un fratello.",
+     "l2": "У меня есть брат."
+    },
+    {
+     "l1": "Lei ha una macchina.",
+     "l2": "У неё есть машина.",
+     "hint": {
+      "it": "Genitivo di lei: неё",
+      "ru": "Род. п. от lei: неё"
+     }
+    },
+    {
+     "l1": "Abbiamo tempo.",
+     "l2": "У нас есть время."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Я имею брата.",
+    "correct": "У меня есть брат.",
+    "why": {
+     "it": "Il verbo 'иметь' esiste ma è formale/burocratico. Nel parlato si usa sempre 'у меня есть'.",
+     "ru": "Глагол 'иметь' существует, но он официальный. В речи всегда используется 'у меня есть'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Lui ha un cane.'",
+     "ru": "Переведи: 'Lui ha un cane.'"
+    },
+    "solution": "У него есть собака.",
+    "accepted": [
+     "У него собака."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_ru_bhv_001"
+   ],
+   "tags": [
+    "possession",
+    "genitive",
+    "u_menya_est"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_mdl_001",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 10,
+   "title": {
+    "it": "Verbi modali: potere e dovere",
+    "ru": "Модальные глаголы: возможность и необходимость"
+   },
+   "summary": {
+    "it": "Il russo usa parole di stato o verbi specifici seguiti dall'infinito.",
+    "ru": "Русский использует слова состояния или глаголы с инфинитивом."
+   },
+   "explanation": {
+    "it": "L'italiano usa verbi modali coniugati (posso, devo). Il russo usa spesso parole di stato indeclinabili come 'можно' (si può / è permesso) e 'надо' / 'нужно' (bisogna / devo) seguite dall'infinito. Per 'potere' come abilità, si usa il verbo 'мочь' (я могу, ты можешь). L'infinito russo finisce in -ть o -ти.",
+    "ru": "Итальянский использует спрягаемые модальные глаголы. Русский часто использует неизменяемые слова состояния 'можно' и 'надо' / 'нужно' с инфинитивом. Для 'potere' как способности используется глагол 'мочь'. Инфинитив в русском оканчивается на -ть или -ти."
+   },
+   "contrast": {
+    "it": "Italiano: verbi coniugati. Russo: parole di stato (можно/надо) + infinito, o 'мочь'.",
+    "ru": "Итальянский: спрягаемые глаголы. Русский: слова состояния + инфинитив, или 'мочь'."
+   },
+   "examples": [
+    {
+     "l1": "Posso entrare?",
+     "l2": "Можно войти?",
+     "hint": {
+      "it": "permesso: можно",
+      "ru": "разрешение: можно"
+     }
+    },
+    {
+     "l1": "Devo lavorare oggi.",
+     "l2": "Мне надо работать сегодня."
+    },
+    {
+     "l1": "Non posso nuotare.",
+     "l2": "Я не умею плавать.",
+     "hint": {
+      "it": "abilità: умею",
+      "ru": "умение: умею"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Я могу войти?",
+    "correct": "Можно войти?",
+    "why": {
+     "it": "Per chiedere permesso in modo naturale, il russo usa 'можно' + infinito, non 'мочь'.",
+     "ru": "Чтобы спросить разрешение, русский использует 'можно' + инфинитив, а не 'мочь'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Bisogna dormire.'",
+     "ru": "Переведи: 'Bisogna dormire.'"
+    },
+    "solution": "Надо спать.",
+    "accepted": [
+     "Нужно спать."
+    ]
+   },
+   "tags": [
+    "modals",
+    "infinitive",
+    "nado"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_qst_001",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 10,
+   "title": {
+    "it": "Domande Sì/No: intonazione e particella ли",
+    "ru": "Вопросы Да/Нет: интонация и частица ли"
+   },
+   "summary": {
+    "it": "Il russo non inverte soggetto e verbo; usa l'intonazione o la particella 'ли'.",
+    "ru": "Русский не меняет порядок слов; использует интонацию или частицу 'ли'."
+   },
+   "explanation": {
+    "it": "In italiano, le domande Sì/No si formano per intonazione o inversione ('Vieni?'). In russo, l'ordine delle parole rimane quello affermativo, ma l'intonazione sale. In alternativa, si può usare la particella 'ли' dopo la parola su cui cade l'accento della domanda, oppure si inizia con 'Разве' per esprimere sorpresa. Non c'è un ausiliare come 'do' in inglese.",
+    "ru": "В итальянском вопросы Да/Нет образуются интонацией или инверсией. В русском порядок слов остается утвердительным, но интонация повышается. Также можно использовать частицу 'ли' после ударного слова. Вспомогательных глаголов нет."
+   },
+   "contrast": {
+    "it": "Italiano: intonazione o inversione. Russo: stessa struttura, intonazione o 'ли'.",
+    "ru": "Итальянский: интонация или инверсия. Русский: та же структура, интонация или 'ли'."
+   },
+   "examples": [
+    {
+     "l1": "Tu parli russo?",
+     "l2": "Ты говоришь по-русски?"
+    },
+    {
+     "l1": "Lui è a casa?",
+     "l2": "Он дома?",
+     "hint": {
+      "it": "solo intonazione",
+      "ru": "только интонация"
+     }
+    },
+    {
+     "l1": "Vuoi mangiare?",
+     "l2": "Хочешь ли ты есть?",
+     "hint": {
+      "it": "con particella ли",
+      "ru": "с частицей ли"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Говоришь ты по-русски?",
+    "correct": "Ты говоришь по-русски?",
+    "why": {
+     "it": "L'inversione obbligatoria dell'italiano non si applica al russo; l'ordine SVO rimane.",
+     "ru": "Обязательная инверсия итальянского не применяется в русском; порядок SVO сохраняется."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Lei lavora qui?'",
+     "ru": "Переведи: 'Lei lavora qui?'"
+    },
+    "solution": "Она работает здесь?",
+    "accepted": [
+     "Работает ли она здесь?"
+    ]
+   },
+   "tags": [
+    "questions",
+    "intonation",
+    "yes_no"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_qst_002",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 20,
+   "title": {
+    "it": "Domande con W: dove, quando, chi, cosa",
+    "ru": "Вопросительные слова: где, когда, кто, что"
+   },
+   "summary": {
+    "it": "Le parole interrogative russe non richiedono inversione o ausiliari.",
+    "ru": "Русские вопросительные слова не требуют инверсии."
+   },
+   "explanation": {
+    "it": "Le domande con parola interrogativa (dove = где, quando = когда, chi = кто, cosa = что) si mettono all'inizio della frase. A differenza dell'italiano, il russo non richiede inversione del soggetto e del verbo dopo la parola interrogativa. L'ordine rimane Soggetto-Verbo. 'Chi' e 'Cosa' richiedono casi specifici (Nominativo per soggetto, Accusativo per oggetto).",
+    "ru": "Вопросительные слова ставятся в начало. В отличие от итальянского, русский не требует инверсии подлежащего и сказуемого. Порядок остается прямым. 'Кто' и 'Что' требуют определенных падежей."
+   },
+   "contrast": {
+    "it": "Italiano: W + verbo + soggetto. Russo: W + soggetto + verbo.",
+    "ru": "Итальянский: W + глагол + подлежащее. Русский: W + подлежащее + глагол."
+   },
+   "examples": [
+    {
+     "l1": "Dove vivi?",
+     "l2": "Где ты живёшь?"
+    },
+    {
+     "l1": "Cosa leggi?",
+     "l2": "Что ты читаешь?",
+     "hint": {
+      "it": "Cosa oggetto: Accusativo",
+      "ru": "Что объект: Винительный"
+     }
+    },
+    {
+     "l1": "Chi è lui?",
+     "l2": "Кто он?"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Где живёшь ты?",
+    "correct": "Где ты живёшь?",
+    "why": {
+     "it": "Non invertire soggetto e verbo dopo la parola interrogativa in russo.",
+     "ru": "Не делайте инверсию подлежащего и глагола после вопросительного слова."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Quando arrivi?'",
+     "ru": "Переведи: 'Quando arrivi?'"
+    },
+    "solution": "Когда ты приезжаешь?",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_ru_qst_001"
+   ],
+   "tags": [
+    "wh_questions",
+    "word_order",
+    "interrogatives"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_qst_003",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 30,
+   "title": {
+    "it": "Negazione: 'non' contro 'не' e 'нет'",
+    "ru": "Отрицание: 'non' против 'не' и 'нет'"
+   },
+   "summary": {
+    "it": "Il russo usa 'не' prima del verbo e 'нет' per risposte o assenza.",
+    "ru": "Русский использует 'не' перед глаголом и 'нет' для ответов."
+   },
+   "explanation": {
+    "it": "In italiano, 'non' si mette prima del verbo. In russo, 'не' si mette direttamente prima del verbo o dell'aggettivo: 'Я не знаю' (Non so). Per risposte brevi o per negare l'esistenza di qualcosa, si usa 'нет': 'Нет, я не voglio'. Attenzione: 'не' si scrive staccato dalla maggior parte dei verbi, ma si attacca ad alcuni aggettivi o pronomi.",
+    "ru": "В итальянском 'non' ставится перед глаголом. В русском 'не' ставится перед глаголом или прилагательным. Для кратких ответов или отрицания наличия используется 'нет'. 'Не' пишется раздельно с большинством глаголов."
+   },
+   "contrast": {
+    "it": "Italiano: 'non' + verbo. Russo: 'не' + verbo; 'нет' per assenza o risposte.",
+    "ru": "Итальянский: 'non' + глагол. Русский: 'не' + глагол; 'нет' для отсутствия."
+   },
+   "examples": [
+    {
+     "l1": "Non capisco.",
+     "l2": "Я не понимаю."
+    },
+    {
+     "l1": "Non ho tempo.",
+     "l2": "У меня нет времени.",
+     "hint": {
+      "it": "assenza: нет + Genitivo",
+      "ru": "отсутствие: нет + Род. п."
+     }
+    },
+    {
+     "l1": "No, non è vero.",
+     "l2": "Нет, это не правда."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Я нет понимаю.",
+    "correct": "Я не понимаю.",
+    "why": {
+     "it": "'нет' si usa solo come risposta o per indicare assenza (con Genitivo). Per negare un verbo si usa 'не'.",
+     "ru": "'нет' используется для ответов или отсутствия. Для отрицания глагола нужно 'не'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Lui non lavora qui.'",
+     "ru": "Переведи: 'Lui non lavora qui.'"
+    },
+    "solution": "Он не работает здесь.",
+    "accepted": []
+   },
+   "tags": [
+    "negation",
+    "ne",
+    "net"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_nou_001",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 10,
+   "title": {
+    "it": "Assenza di articoli in russo",
+    "ru": "Отсутствие артиклей в русском"
+   },
+   "summary": {
+    "it": "Il russo non ha articoli; il contesto determina la definitezza.",
+    "ru": "В русском нет артиклей; контекст определяет определенность."
+   },
+   "explanation": {
+    "it": "L'italiano usa articoli determinativi (il, la) e indeterminativi (un, una) per ogni sostantivo. Il russo non ha articoli. 'Un libro' e 'Il libro' si traducono entrambi semplicemente come 'книга'. La definitezza si capisce dal contesto o dall'ordine delle parole. L'informazione nuova (indefinita) tende a stare alla fine, quella nota (definita) all'inizio.",
+    "ru": "В итальянском есть артикли. В русском артиклей нет. И 'un libro', и 'il libro' переводятся просто как 'книга'. Определенность понятна из контекста или порядка слов."
+   },
+   "contrast": {
+    "it": "Italiano: articoli obbligatori. Russo: zero articoli, contesto e ordine delle parole.",
+    "ru": "Итальянский: артикли обязательны. Русский: ноль артиклей, контекст и порядок слов."
+   },
+   "examples": [
+    {
+     "l1": "Vedo un gatto.",
+     "l2": "Я вижу кошку."
+    },
+    {
+     "l1": "Il gatto è nero.",
+     "l2": "Кошка чёрная.",
+     "hint": {
+      "it": "stessa parola senza articolo",
+      "ru": "то же слово без артикля"
+     }
+    },
+    {
+     "l1": "Ho comprato una macchina.",
+     "l2": "Я купил машину."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Я вижу одну кошку.",
+    "correct": "Я вижу кошку.",
+    "why": {
+     "it": "Non tradurre 'un/una' con il numero 'один/одна' a meno che tu non voglia enfatizzare la quantità (uno, non due).",
+     "ru": "Не переводите 'un/una' числительным 'один', если не хотите подчеркнуть количество."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'La mela è rossa.'",
+     "ru": "Переведи: 'La mela è rossa.'"
+    },
+    "solution": "Яблоко красное.",
+    "accepted": []
+   },
+   "tags": [
+    "articles",
+    "zero_article",
+    "context"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_nou_002",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 20,
+   "title": {
+    "it": "Plurale: desinenze -ы/-и e -а/-я",
+    "ru": "Множественное число: окончания -ы/-и и -а/-я"
+   },
+   "summary": {
+    "it": "Il russo forma il plurale cambiando la desinenza, senza ausiliari.",
+    "ru": "Русский образует множественное число изменением окончания."
+   },
+   "explanation": {
+    "it": "L'italiano cambia la vocale finale (-o -> -i, -a -> -e). Il russo aggiunge o cambia la desinenza: per il maschile e femminile, si usa -ы o -и (стол -> столы, книга -> книги). Per il neutro, si usa -а o -я (окно -> окна). Ci sono regole ortografiche: dopo г, к, х, ж, ш, ч, щ si scrive -и invece di -ы.",
+    "ru": "Итальянский меняет гласную. Русский добавляет или меняет окончание: для м.р. и ж.р. используется -ы или -и. Для ср.р. -а или -я. Есть правила правописания: после шипящих и г, к, х пишется -и."
+   },
+   "contrast": {
+    "it": "Italiano: cambio di vocale. Russo: aggiunta di -ы/-и/-а/-я con regole ortografiche.",
+    "ru": "Итальянский: смена гласной. Русский: добавление окончаний с правилами правописания."
+   },
+   "examples": [
+    {
+     "l1": "un libro - due libri",
+     "l2": "одна книга - две книги"
+    },
+    {
+     "l1": "uno studente - tre studenti",
+     "l2": "один студент - три студента",
+     "hint": {
+      "it": "plurale speciale con numeri",
+      "ru": "особый множ. с числительными"
+     }
+    },
+    {
+     "l1": "un museo - molti musei",
+     "l2": "один музей - много музеев"
+    }
+   ],
+   "pitfall": {
+    "wrong": "книгы",
+    "correct": "книги",
+    "why": {
+     "it": "Dopo г, к, х si scrive sempre -и, mai -ы per regole ortografiche.",
+     "ru": "После г, к, х всегда пишется -и, никогда -ы."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Forma il plurale: 'один стол - три ___'",
+     "ru": "Образуй множественное: 'один стол - три ___'"
+    },
+    "solution": "стола",
+    "accepted": []
+   },
+   "tags": [
+    "plurals",
+    "spelling_rules",
+    "endings"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_det_001",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 10,
+   "title": {
+    "it": "Quantificatori: molto/poco contro много/мало",
+    "ru": "Квантификаторы: molto/poco и много/мало"
+   },
+   "summary": {
+    "it": "I quantificatori russi richiedono il Genitivo plurale o singolare.",
+    "ru": "Русские квантификаторы требуют Родительного падежа."
+   },
+   "explanation": {
+    "it": "In italiano, 'molto' e 'poco' concordano con il sostantivo (molta acqua, molti libri). In russo, 'много' (molto) e 'мало' (poco) sono indeclinabili in questo contesto e richiedono sempre il caso Genitivo. Per sostantivi non numerabili si usa il Genitivo singolare (много воды), per i plurali il Genitivo plurale (много книг).",
+    "ru": "В итальянском 'molto' согласуется. В русском 'много' и 'мало' не склоняются и требуют Родительного падежа. Для неисчисляемых — Род. п. ед.ч., для множественного — Род. п. мн.ч."
+   },
+   "contrast": {
+    "it": "Italiano: concordanza di genere/numero. Russo: indeclinabile + Genitivo.",
+    "ru": "Итальянский: согласование. Русский: неизменяемо + Родительный падеж."
+   },
+   "examples": [
+    {
+     "l1": "Ho molto tempo.",
+     "l2": "У меня много времени."
+    },
+    {
+     "l1": "Ci sono pochi studenti.",
+     "l2": "Мало студентов.",
+     "hint": {
+      "it": "Genitivo plurale",
+      "ru": "Род. п. мн.ч."
+     }
+    },
+    {
+     "l1": "Bevo molta acqua.",
+     "l2": "Я пью много воды."
+    }
+   ],
+   "pitfall": {
+    "wrong": "много студенты",
+    "correct": "много студентов",
+    "why": {
+     "it": "Dopo 'много' il sostantivo plurale deve andare al Genitivo, non al Nominativo.",
+     "ru": "После 'много' существительное во мн.ч. должно быть в Род. п., а не в Им. п."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Ho molti fratelli.'",
+     "ru": "Переведи: 'Ho molti fratelli.'"
+    },
+    "solution": "У меня много братьев.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_ru_bhv_002"
+   ],
+   "tags": [
+    "quantifiers",
+    "genitive",
+    "mnogo"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_pro_001",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 10,
+   "title": {
+    "it": "Pronomi personali: tu, Lei e voi",
+    "ru": "Личные местоимения: tu, Lei и voi"
+   },
+   "summary": {
+    "it": "Il russo distingue tu/voi, ma usa il voi maiuscolo per la cortesia formale.",
+    "ru": "Русский различает ты/вы, но использует Вы с большой буквы для вежливости."
+   },
+   "explanation": {
+    "it": "L'italiano ha 'tu' (informale), 'Lei' (formale singolare) e 'voi' (plurale). Il russo usa 'ты' per l'informale singolare e 'вы' per il plurale. Per il formale singolare (Lei), il russo usa semplicemente 'вы' (spesso scritto con la maiuscola 'Вы' nelle lettere). Non c'è un pronome separato per la terza persona formale.",
+    "ru": "В итальянском 'tu', 'Lei' и 'voi'. В русском 'ты' для неформального и 'вы' для множественного. Для вежливого 'Lei' русский использует 'вы' (часто с большой буквы 'Вы'). Отдельного местоимения для 3-го лица вежливости нет."
+   },
+   "contrast": {
+    "it": "Italiano: 3 pronomi distinti (tu, Lei, voi). Russo: 2 pronomi (ты, вы/Вы).",
+    "ru": "Итальянский: 3 местоимения. Русский: 2 местоимения (ты, вы/Вы)."
+   },
+   "examples": [
+    {
+     "l1": "Tu sei italiano.",
+     "l2": "Ты итальянец."
+    },
+    {
+     "l1": "Lei è il direttore?",
+     "l2": "Вы директор?",
+     "hint": {
+      "it": "formale: вы",
+      "ru": "вежливое: вы"
+     }
+    },
+    {
+     "l1": "Voi siete amici.",
+     "l2": "Вы друзья."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Она есть директор?",
+    "correct": "Вы директор?",
+    "why": {
+     "it": "Non usare 'она' (lei 3a persona) per il formale 'Lei'. Usa sempre 'вы'.",
+     "ru": "Не используйте 'она' для вежливого 'Lei'. Всегда используйте 'вы'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Signore, dove abita? (formale)'",
+     "ru": "Переведи: 'Signore, dove abita? (formale)'"
+    },
+    "solution": "Скажите, где Вы живёте?",
+    "accepted": [
+     "Где вы живете?"
+    ]
+   },
+   "tags": [
+    "pronouns",
+    "politeness",
+    "vy"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_pro_002",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 20,
+   "title": {
+    "it": "Aggettivi possessivi: mio, tuo, suo",
+    "ru": "Притяжательные местоимения: мой, твой, его"
+   },
+   "summary": {
+    "it": "I possessivi russi concordano con l'oggetto posseduto, non con il possessore.",
+    "ru": "Русские притяжательные согласуются с предметом, а не с владельцем."
+   },
+   "explanation": {
+    "it": "In italiano, 'mio/mia' cambia in base al genere dell'oggetto posseduto (mio padre, mia madre). In russo, i possessivi (мой, твой, наш, ваш) cambiano in base al genere e al numero dell'oggetto posseduto, proprio come in italiano. Tuttavia, per la terza persona (suo/sua), il russo usa il Genitivo del pronome personale: его (di lui), её (di lei), их (di loro), che sono invariabili.",
+    "ru": "В итальянском 'mio/mia' зависит от предмета. В русском (мой, твой, наш, ваш) тоже меняются по роду и числу предмета. Но для 3-го лица используется неизменяемый Род. п.: его, её, их."
+   },
+   "contrast": {
+    "it": "Italiano: concordanza 1a/2a persona. Russo: uguale, ma 3a persona invariabile (его/её).",
+    "ru": "Итальянский: согласование. Русский: то же, но 3-е лицо неизменяемо."
+   },
+   "examples": [
+    {
+     "l1": "Il mio libro / La mia casa",
+     "l2": "Мой книга / Моя дом (sbagliato) -> Моя книга / Мой дом (corretto per genere)",
+     "hint": {
+      "it": "libro è maschile in russo",
+      "ru": "книга — женский род в русском"
+     }
+    },
+    {
+     "l1": "Il suo (di lui) fratello",
+     "l2": "Его брат."
+    },
+    {
+     "l1": "La sua (di lei) macchina",
+     "l2": "Её машина."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Её брат (per 'il suo di lui')",
+    "correct": "Его брат.",
+    "why": {
+     "it": "'Её' significa 'di lei'. Per 'di lui' si usa sempre 'его', indipendentemente dal genere dell'oggetto.",
+     "ru": "'Её' значит 'di lei'. Для 'di lui' всегда используется 'его'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'La nostra scuola.'",
+     "ru": "Переведи: 'La nostra scuola.'"
+    },
+    "solution": "Наша школа.",
+    "accepted": []
+   },
+   "tags": [
+    "possessives",
+    "ego",
+    "agreement"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_adj_001",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 10,
+   "title": {
+    "it": "Concordanza degli aggettivi: genere e numero",
+    "ru": "Согласование прилагательных: род и число"
+   },
+   "summary": {
+    "it": "Gli aggettivi russi hanno desinenze specifiche per ogni genere e numero.",
+    "ru": "Русские прилагательные имеют окончания для каждого рода и числа."
+   },
+   "explanation": {
+    "it": "In italiano, gli aggettivi cambiano in -o/-i (maschile) e -a/-e (femminile). In russo, le desinenze al Nominativo sono: -ый/-ий per il maschile (красивый), -ая/-яя per il femminile (красивая), -ое/-ее per il neutro (красивое) e -ые/-ие per il plurale (красивые). L'aggettivo precede quasi sempre il sostantivo.",
+    "ru": "В итальянском -o/-i и -a/-e. В русском окончания в Им. п.: -ый/-ий (м.р.), -ая/-яя (ж.р.), -ое/-ее (ср.р.) и -ые/-ие (мн.ч.). Прилагательное обычно стоит перед существительным."
+   },
+   "contrast": {
+    "it": "Italiano: 4 forme (-o, -a, -i, -e). Russo: 4 forme con desinenze specifiche (-ый, -ая, -ое, -ые).",
+    "ru": "Итальянский: 4 формы. Русский: 4 формы со специфическими окончаниями."
+   },
+   "examples": [
+    {
+     "l1": "un buon ragazzo / una buona ragazza",
+     "l2": "хороший мальчик / хорошая девочка"
+    },
+    {
+     "l1": "un libro interessante",
+     "l2": "интересная книга",
+     "hint": {
+      "it": "'libro' è femminile in russo",
+      "ru": "'книга' — женский род"
+     }
+    },
+    {
+     "l1": "case nuove",
+     "l2": "новые дома."
+    }
+   ],
+   "pitfall": {
+    "wrong": "красивый книга",
+    "correct": "красивая книга",
+    "why": {
+     "it": "'книга' è femminile, quindi l'aggettivo deve avere la desinenza femminile -ая.",
+     "ru": "'книга' — женский род, поэтому прилагательное должно иметь окончание -ая."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Concorda: '___ (nuovo) macchina.'",
+     "ru": "Согласуй: '___ (nuovo) машина.'"
+    },
+    "solution": "новая",
+    "accepted": []
+   },
+   "tags": [
+    "adjectives",
+    "gender",
+    "agreement"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_adj_002",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 20,
+   "title": {
+    "it": "Comparativi: più/meno contro -ее o более",
+    "ru": "Сравнительные степени: più/meno и -ее или более"
+   },
+   "summary": {
+    "it": "Il russo usa suffissi o la parola 'более' invece di 'più'.",
+    "ru": "Русский использует суффиксы или 'более' вместо 'più'."
+   },
+   "explanation": {
+    "it": "L'italiano usa 'più' o 'meno' + aggettivo (più grande di). Il russo ha due modi per il comparativo di maggioranza: aggiungere il suffisso -ее / -е all'aggettivo (быстрый -> быстрее) oppure usare la parola 'более' + aggettivo (более быстрый). La parola per 'di' nel confronto è 'чем' (A быстрее, чем B).",
+    "ru": "Итальянский использует 'più' или 'meno'. В русском два способа: суффикс -ее / -е (быстрее) или 'более' + прилагательное. Слово 'di' при сравнении — это 'чем'."
+   },
+   "contrast": {
+    "it": "Italiano: più + agg + di. Russo: agg + -ее + чем, oppure более + agg.",
+    "ru": "Итальянский: più + прил. + di. Русский: прил. + -ее + чем, или более + прил."
+   },
+   "examples": [
+    {
+     "l1": "Roma è più grande di Berna.",
+     "l2": "Рим больше, чем Берн."
+    },
+    {
+     "l1": "Questo libro è più interessante.",
+     "l2": "Эта книга интереснее.",
+     "hint": {
+      "it": "suffisso -ее",
+      "ru": "суффикс -ее"
+     }
+    },
+    {
+     "l1": "Lui è meno alto.",
+     "l2": "Он менее высокий."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Рим есть более большой Берн.",
+    "correct": "Рим больше, чем Берн.",
+    "why": {
+     "it": "Non tradurre letteralmente 'è più grande di'. Usa il comparativo sintetico o 'чем'.",
+     "ru": "Не переводите буквально. Используйте синтетический сравнитель или 'чем'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Lei è più giovane.'",
+     "ru": "Переведи: 'Lei è più giovane.'"
+    },
+    "solution": "Она моложе.",
+    "accepted": [
+     "Она более молодая."
+    ]
+   },
+   "tags": [
+    "comparatives",
+    "chem",
+    "suffixes"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_prp_001",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 10,
+   "title": {
+    "it": "Luogo: в e на con il caso Prepositivo",
+    "ru": "Место: в e на с Предложным падежом"
+   },
+   "summary": {
+    "it": "Il russo usa 'в' (dentro) e 'на' (superficie) con desinenze specifiche.",
+    "ru": "Русский использует 'в' и 'на' с особыми окончаниями."
+   },
+   "explanation": {
+    "it": "Per indicare lo stato in luogo (dove?), il russo usa le preposizioni 'в' (in, dentro spazi chiusi/città) e 'на' (su, superfici/eventi). Queste preposizioni richiedono il caso Prepositivo, che aggiunge -е (o -и) alla fine del sostantivo. 'In Italia' = 'в Италии', 'A scuola' = 'в школе', 'Sul tavolo' = 'на столе'.",
+    "ru": "Для места (где?) используются 'в' и 'на'. Они требуют Предложного падежа, который добавляет -е или -и. 'In Italia' = 'в Италии', 'Sul tavolo' = 'на столе'."
+   },
+   "contrast": {
+    "it": "Italiano: preposizioni articolate. Russo: в/на + desinenza Prepositivo (-е/-и).",
+    "ru": "Итальянский: артиклированные предлоги. Русский: в/на + окончание (-е/-и)."
+   },
+   "examples": [
+    {
+     "l1": "Sono in Italia.",
+     "l2": "Я в Италии."
+    },
+    {
+     "l1": "Il libro è sul tavolo.",
+     "l2": "Книга на столе.",
+     "hint": {
+      "it": "на + Prepositivo",
+      "ru": "на + Предложный"
+     }
+    },
+    {
+     "l1": "Lui lavora in ufficio.",
+     "l2": "Он работает в офисе."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Я в Италия.",
+    "correct": "Я в Италии.",
+    "why": {
+     "it": "Dopo 'в' per lo stato in luogo, il sostantivo deve avere la desinenza del Prepositivo (-и per l'Italia).",
+     "ru": "После 'в' для места существительное должно иметь окончание Предложного падежа."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Lui è al parco.'",
+     "ru": "Переведи: 'Lui è al parco.'"
+    },
+    "solution": "Он в парке.",
+    "accepted": []
+   },
+   "tags": [
+    "prepositions",
+    "prepositional_case",
+    "location"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_prp_002",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 20,
+   "title": {
+    "it": "Direzione: в e на con il caso Accusativo",
+    "ru": "Направление: в e на с Винительным падежом"
+   },
+   "summary": {
+    "it": "Per il moto a luogo, le preposizioni sono le stesse ma il caso cambia.",
+    "ru": "Для направления предлоги те же, но падеж меняется."
+   },
+   "explanation": {
+    "it": "Quando rispondi alla domanda 'dove vai?' (moto a luogo), il russo usa ancora 'в' e 'на', ma richiede il caso Accusativo invece del Prepositivo. Per i sostantivi inanimati maschili e neutri, l'Accusativo è uguale al Nominativo. Per i femminili in -а/-я, la desinenza cambia in -у/-ю. 'Vado a scuola' = 'Я иду в школу' (da школа).",
+    "ru": "Для вопроса 'куда?' (направление) русский использует 'в' и 'на', но требует Винительный падеж. Для ж.р. на -а/-я окончание меняется на -у/-ю. 'Vado a scuola' = 'Я иду в школу'."
+   },
+   "contrast": {
+    "it": "Italiano: 'a' o 'in'. Russo: в/на + Accusativo (cambio in -у/-ю per femminili).",
+    "ru": "Итальянский: 'a' o 'in'. Русский: в/на + Винительный (-у/-ю для ж.р.)."
+   },
+   "examples": [
+    {
+     "l1": "Vado in Italia.",
+     "l2": "Я еду в Италию."
+    },
+    {
+     "l1": "Vado a scuola.",
+     "l2": "Я иду в школу.",
+     "hint": {
+      "it": " Accusativo femminile: -у",
+      "ru": "Винительный ж.р.: -у"
+     }
+    },
+    {
+     "l1": "Metto il libro sul tavolo.",
+     "l2": "Я кладу книгу на стол."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Я иду в школе.",
+    "correct": "Я иду в школу.",
+    "why": {
+     "it": "Moto a luogo richiede l'Accusativo (-у), non il Prepositivo (-е) che si usa per lo stato in luogo.",
+     "ru": "Направление требует Винительного падежа (-у), а не Предложного (-е)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Vado in farmacia.'",
+     "ru": "Переведи: 'Vado in farmacia.' (аптека)"
+    },
+    "solution": "Я иду в аптеку.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_ru_prp_001"
+   ],
+   "tags": [
+    "direction",
+    "accusative",
+    "motion"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_cas_001",
+   "level": "A1",
+   "category": "cases",
+   "order": 10,
+   "title": {
+    "it": "Casi: Nominativo e Accusativo per l'oggetto",
+    "ru": "Падежи: Именительный и Винительный для объекта"
+   },
+   "summary": {
+    "it": "Il soggetto va al Nominativo, l'oggetto diretto all'Accusativo.",
+    "ru": "Подлежащее в Именительном, прямое дополнение в Винительном."
+   },
+   "explanation": {
+    "it": "L'italiano usa l'ordine delle parole per distinguere soggetto e oggetto. Il russo usa i casi. Il soggetto è sempre al Nominativo (la forma del dizionario). L'oggetto diretto (chi? cosa?) va all'Accusativo. Per i sostantivi femminili che finiscono in -а, l'Accusativo finisce in -у. Per i maschili inanimati, l'Accusativo è uguale al Nominativo.",
+    "ru": "Итальянский использует порядок слов. Русский использует падежи. Подлежащее в Именительном. Прямое дополнение (кого? что?) в Винительном. Для ж.р. на -а окончание -у. Для неодушевленных м.р. Винительный равен Именительному."
+   },
+   "contrast": {
+    "it": "Italiano: ordine delle parole. Russo: desinenze dei casi (Nominativo vs Accusativo).",
+    "ru": "Итальянский: порядок слов. Русский: падежные окончания."
+   },
+   "examples": [
+    {
+     "l1": "Io leggo il libro.",
+     "l2": "Я читаю книгу.",
+     "hint": {
+      "it": "oggetto femminile: -у",
+      "ru": "объект ж.р.: -у"
+     }
+    },
+    {
+     "l1": "Lui vede il tavolo.",
+     "l2": "Он видит стол.",
+     "hint": {
+      "it": "oggetto maschile inanimato: invariato",
+      "ru": "неодуш. м.р.: без изменений"
+     }
+    },
+    {
+     "l1": "Noi compriamo la macchina.",
+     "l2": "Мы покупаем машину."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Я читаю книга.",
+    "correct": "Я читаю книгу.",
+    "why": {
+     "it": "L'oggetto diretto 'книга' (femminile) deve andare all'Accusativo, cambiando la -а in -у.",
+     "ru": "Прямое дополнение 'книга' должно быть в Винительном падеже: -у."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Lui beve l'acqua.' (вода)",
+     "ru": "Переведи: 'Lui beve l'acqua.' (вода)"
+    },
+    "solution": "Он пьёт воду.",
+    "accepted": []
+   },
+   "tags": [
+    "cases",
+    "accusative",
+    "direct_object"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_cas_002",
+   "level": "A1",
+   "category": "cases",
+   "order": 20,
+   "title": {
+    "it": "Caso Prepositivo: il caso del 'dove'",
+    "ru": "Предложный падеж: падеж места"
+   },
+   "summary": {
+    "it": "Usato solo con preposizioni per indicare luogo o argomento.",
+    "ru": "Используется только с предлогами для места или темы."
+   },
+   "explanation": {
+    "it": "Il caso Prepositivo non si usa mai da solo, ma solo con preposizioni come 'в', 'на', 'о' (su/di). La desinenza standard è -е (o -и dopo certe consonanti). Serve per rispondere a 'dove?' (stato in luogo) o 'su cosa parli?' (argomento). 'Parlo di Roma' = 'Я говорю о Риме'.",
+    "ru": "Предложный падеж не используется сам по себе, только с предлогами 'в', 'на', 'о'. Окончание -е или -и. Отвечает на 'где?' или 'о чём?'. 'Parlo di Roma' = 'Я говорю о Риме'."
+   },
+   "contrast": {
+    "it": "Italiano: preposizioni articolate. Russo: preposizione + desinenza fissa (-е/-и).",
+    "ru": "Итальянский: артиклированные предлоги. Русский: предлог + окончание."
+   },
+   "examples": [
+    {
+     "l1": "Abito a Londra.",
+     "l2": "Я живу в Лондоне."
+    },
+    {
+     "l1": "Parliamo di sport.",
+     "l2": "Мы говорим о спорте.",
+     "hint": {
+      "it": "argomento: о + Prepositivo",
+      "ru": "тема: о + Предложный"
+     }
+    },
+    {
+     "l1": "Lui è in museo.",
+     "l2": "Он в музее."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Я живу в Лондон.",
+    "correct": "Я живу в Лондоне.",
+    "why": {
+     "it": "Lo stato in luogo richiede il caso Prepositivo (-е), non il Nominativo o Accusativo.",
+     "ru": "Место требует Предложного падежа (-е), а не Именительного."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Lui pensa al lavoro.' (работа)",
+     "ru": "Переведи: 'Lui pensa al lavoro.' (работа)"
+    },
+    "solution": "Он думает о работе.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_ru_prp_001"
+   ],
+   "tags": [
+    "cases",
+    "prepositional",
+    "location"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_cas_003",
+   "level": "A1",
+   "category": "cases",
+   "order": 30,
+   "title": {
+    "it": "Genitivo di assenza: 'non c'è' con нет",
+    "ru": "Родительный падеж отсутствия: 'нет' "
+   },
+   "summary": {
+    "it": "Quando qualcosa non c'è, il russo usa 'нет' + Genitivo.",
+    "ru": "Когда чего-то нет, русский использует 'нет' + Родительный."
+   },
+   "explanation": {
+    "it": "Per dire che qualcosa non esiste o non si possiede, l'italiano usa 'non c'è' o 'non ho'. Il russo usa la parola 'нет' seguita obbligatoriamente dal caso Genitivo. La desinenza del Genitivo singolare è spesso -а/-я (maschile/neutro) o -ы/-и (femminile). 'Non ho tempo' = 'У меня нет времени' (da время -> времени).",
+    "ru": "Для отрицания наличия итальянский использует 'non c'è'. Русский использует 'нет' + Родительный падеж. Окончания: -а/-я или -ы/-и. 'Non ho tempo' = 'У меня нет времени'."
+   },
+   "contrast": {
+    "it": "Italiano: non + verbo. Russo: нет + Genitivo del sostantivo.",
+    "ru": "Итальянский: non + глагол. Русский: нет + Родительный падеж."
+   },
+   "examples": [
+    {
+     "l1": "Non ho un fratello.",
+     "l2": "У меня нет брата."
+    },
+    {
+     "l1": "Non c'è latte.",
+     "l2": "Нет молока.",
+     "hint": {
+      "it": "Genitivo di молоко",
+      "ru": "Род. п. от молоко"
+     }
+    },
+    {
+     "l1": "Lui non ha una macchina.",
+     "l2": "У него нет машины."
+    }
+   ],
+   "pitfall": {
+    "wrong": "У меня нет время.",
+    "correct": "У меня нет времени.",
+    "why": {
+     "it": "Dopo 'нет', il sostantivo deve andare al Genitivo (время -> времени), non al Nominativo o Accusativo.",
+     "ru": "После 'нет' существительное должно быть в Родительном падеже."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Non ho un gatto.'",
+     "ru": "Переведи: 'Non ho un gatto.'"
+    },
+    "solution": "У меня нет кошки.",
+    "accepted": [
+     "У меня нет кота."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_ru_bhv_002"
+   ],
+   "tags": [
+    "genitive",
+    "absence",
+    "net"
+   ]
+  }
+ ]
+}

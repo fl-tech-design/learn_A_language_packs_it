@@ -1,0 +1,2070 @@
+{
+ "schema_version": "2.0.0",
+ "content_version": "0.1.0",
+ "generated": "2026-12-19",
+ "framework": "CEFR",
+ "direction": {
+  "l1": "it",
+  "l2": "en"
+ },
+ "ui_languages": [
+  "it"
+ ],
+ "l1_variant": "it-IT",
+ "l2_variant": "en-GB",
+ "content_status": "draft",
+ "review": {
+  "status": "draft",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "sources": [
+   "CEFR A1 descriptors",
+   "Cambridge Pre A1 Starters",
+   "LanguageCert A1",
+   "Trinity GESE Grade 1-2"
+  ]
+ },
+ "field_docs": {
+  "id": "stabil, eindeutig, nie wiederverwenden. Empfehlung: L2-Präfix, z. B. gr_a1_en_syn_001 (Fortschritts-Schlüssel)",
+  "level": "CEFR-Stufe, z. B. A1",
+  "category": "ID einer Kategorie aus categories",
+  "order": "Sortierung innerhalb der Kategorie, in 10er-Schritten",
+  "title": "UI-Titel, keyed by ui_languages",
+  "summary": "Ein Satz für die Listenansicht, keyed by ui_languages",
+  "explanation": "Ausführliche Erklärung, keyed by ui_languages",
+  "contrast": "Kernunterschied L1 - L2, keyed by ui_languages",
+  "examples": "Liste aus {l1, l2, hint?}; hint keyed by ui_languages",
+  "pitfall": "{wrong, correct, why}; wrong/correct in L2, why keyed by ui_languages",
+  "quick_check": "{task (ui_languages), solution (L2), accepted (L2, optional)}",
+  "prerequisites": "optional, IDs von Blöcken, die vorher gelesen sein sollten",
+  "exam_focus": "optional, Prüfungshinweis, keyed by ui_languages",
+  "tags": "freie Schlagworte für Filter/Suche"
+ },
+ "levels": [
+  "A1"
+ ],
+ "levels_info": [
+  {
+   "level": "A1",
+   "title": {
+    "it": "Primi passi",
+    "en": "Beginner"
+   },
+   "can_do": {
+    "it": "Capire e formare frasi semplici su di sé e sulla vita quotidiana.",
+    "en": "Understand and build simple sentences about yourself and everyday life."
+   },
+   "exams": [
+    "Cambridge Pre A1 Starters",
+    "LanguageCert A1",
+    "Trinity GESE Grade 1-2"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": "sentence_structure",
+   "order": 1,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Struttura della frase e ordine delle parole",
+    "en": "Sentence structure and word order"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "verbs_tenses",
+   "order": 2,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Verbi e tempi",
+    "en": "Verbs and tenses"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "be_and_have",
+   "order": 3,
+   "scope": "en",
+   "parent": "verbs_tenses",
+   "title": {
+    "it": "be e have",
+    "en": "be and have"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "modal_verbs",
+   "order": 4,
+   "scope": "en",
+   "parent": "verbs_tenses",
+   "title": {
+    "it": "Verbi modali",
+    "en": "Modal verbs"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "questions_negation",
+   "order": 5,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Domande e negazione",
+    "en": "Questions and negation"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "nouns_articles",
+   "order": 6,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Sostantivi e articoli",
+    "en": "Nouns and articles"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "determiners_quantifiers",
+   "order": 7,
+   "scope": "shared",
+   "parent": "nouns_articles",
+   "title": {
+    "it": "Determinativi e quantificatori",
+    "en": "Determiners and quantifiers"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "pronouns",
+   "order": 8,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Pronomi",
+    "en": "Pronouns"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "adjectives_adverbs",
+   "order": 9,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Aggettivi, avverbi, comparazione",
+    "en": "Adjectives, adverbs, comparison"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "prepositions",
+   "order": 10,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Preposizioni",
+    "en": "Prepositions"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "conjunctions",
+   "order": 11,
+   "scope": "shared",
+   "parent": "sentence_structure",
+   "title": {
+    "it": "Congiunzioni",
+    "en": "Conjunctions"
+   },
+   "levels": [
+    "A1"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "gr_a1_en_syn_001",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 10,
+   "title": {
+    "it": "Soggetto obbligatorio e ordine SVO",
+    "en": "Mandatory subject and SVO order"
+   },
+   "summary": {
+    "it": "L'inglese richiede sempre il soggetto, l'italiano spesso lo omette.",
+    "en": "English always needs a subject, Italian often drops it."
+   },
+   "explanation": {
+    "it": "In italiano puoi dire 'Mangio una mela' omettendo il pronome 'io'. L'inglese non lo permette: ogni frase di base deve avere un soggetto esplicito prima del verbo. L'ordine standard è Soggetto - Verbo - Oggetto (SVO). Se in italiano il soggetto è sottinteso, in inglese devi inserire 'I', 'you', 'he', 'she', 'it', 'we' o 'they'. Anche per il tempo atmosferico serve un soggetto fittizio: 'it'.",
+    "en": "In Italian you can say 'Mangio una mela' omitting the pronoun 'io'. English does not allow this: every basic sentence must have an explicit subject before the verb. The standard order is Subject - Verb - Object (SVO). If the subject is implied in Italian, you must insert 'I', 'you', 'he', 'she', 'it', 'we' or 'they' in English. Even for the weather, a dummy subject is required: 'it'."
+   },
+   "contrast": {
+    "it": "Italiano: soggetto spesso opzionale (Pro-Drop). Inglese: soggetto sempre obbligatorio, ordine SVO rigido.",
+    "en": "Italian: subject often optional (Pro-Drop). English: subject always mandatory, rigid SVO order."
+   },
+   "examples": [
+    {
+     "l1": "Mangio una mela ogni giorno.",
+     "l2": "I eat an apple every day.",
+     "hint": {
+      "it": "soggetto 'I' obbligatorio",
+      "en": "subject 'I' is mandatory"
+     }
+    },
+    {
+     "l1": "Piove.",
+     "l2": "It is raining.",
+     "hint": {
+      "it": "soggetto fittizio 'it'",
+      "en": "dummy subject 'it'"
+     }
+    },
+    {
+     "l1": "Siamo pronti.",
+     "l2": "We are ready.",
+     "hint": {
+      "it": "soggetto 'we' obbligatorio",
+      "en": "subject 'we' is mandatory"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Am Italian.",
+    "correct": "I am Italian.",
+    "why": {
+     "it": "Il verbo 'am' non può stare da solo; serve il soggetto 'I' prima del verbo.",
+     "en": "The verb 'am' cannot stand alone; the subject 'I' is needed before the verb."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Parlo inglese.'",
+     "en": "Translate: 'Parlo inglese.'"
+    },
+    "solution": "I speak English.",
+    "accepted": []
+   },
+   "tags": [
+    "word_order",
+    "svo",
+    "pro_drop"
+   ]
+  },
+  {
+   "id": "gr_a1_en_syn_002",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 20,
+   "title": {
+    "it": "there is / there are invece di 'c'è / ci sono'",
+    "en": "there is / there are instead of 'c'è / ci sono'"
+   },
+   "summary": {
+    "it": "Per dire che qualcosa esiste, l'inglese usa 'there is/are', mai 'it is'.",
+    "en": "To say something exists, English uses 'there is/are', never 'it is'."
+   },
+   "explanation": {
+    "it": "L'italiano usa 'c'è' per il singolare e 'ci sono' per il plurale. L'inglese usa 'there is' (singolare) e 'there are' (plurale). Il vero soggetto della frase si trova dopo il verbo. Non tradurre mai letteralmente con 'it is' o 'they are' quando vuoi indicare l'esistenza di qualcosa in un luogo.",
+    "en": "Italian uses 'c'è' for singular and 'ci sono' for plural. English uses 'there is' (singular) and 'there are' (plural). The real subject of the sentence comes after the verb. Never translate literally with 'it is' or 'they are' when you want to indicate the existence of something in a place."
+   },
+   "contrast": {
+    "it": "Italiano: c'è / ci sono. Inglese: there is / there are + sostantivo.",
+    "en": "Italian: c'è / ci sono. English: there is / there are + noun."
+   },
+   "examples": [
+    {
+     "l1": "C'è un parco qui vicino.",
+     "l2": "There is a park nearby.",
+     "hint": {
+      "it": "singolare: there is",
+      "en": "singular: there is"
+     }
+    },
+    {
+     "l1": "Ci sono due bagni in casa.",
+     "l2": "There are two bathrooms in the house.",
+     "hint": {
+      "it": "plurale: there are",
+      "en": "plural: there are"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "It is a supermarket nearby.",
+    "correct": "There is a supermarket nearby.",
+    "why": {
+     "it": "'It is' descrive una cosa specifica. Per l'esistenza di qualcosa si usa 'there is'.",
+     "en": "'It is' describes a specific thing. For the existence of something, use 'there is'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'C'è un caffè qui?'",
+     "en": "Translate: 'C'è un caffè qui?'"
+    },
+    "solution": "Is there a café here?",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_en_syn_001"
+   ],
+   "tags": [
+    "there_is",
+    "existential",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_en_syn_003",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 30,
+   "title": {
+    "it": "Imperativo: verbo all'inizio, nessun soggetto",
+    "en": "Imperative: verb first, no subject"
+   },
+   "summary": {
+    "it": "L'inglese usa la forma base del verbo senza soggetto, proprio come l'italiano.",
+    "en": "English uses the base form of the verb without a subject, just like Italian."
+   },
+   "explanation": {
+    "it": "L'imperativo inglese si forma con la forma base del verbo all'inizio della frase, senza 'you'. 'Mangia!' diventa 'Eat!'. Per essere gentili si aggiunge 'please'. La negazione si forma con 'don't' (o 'do not') davanti al verbo: 'Non mangiare!' diventa 'Don't eat!'.",
+    "en": "The English imperative is formed with the base form of the verb at the beginning of the sentence, without 'you'. 'Mangia!' becomes 'Eat!'. To be polite, add 'please'. The negative is formed with 'don't' (or 'do not') before the verb: 'Non mangiare!' becomes 'Don't eat!'."
+   },
+   "contrast": {
+    "it": "Italiano: Mangia! / Non mangiare! Inglese: Eat! / Don't eat! (Nessun 'you' nell'imperativo affermativo).",
+    "en": "Italian: Mangia! / Non mangiare! English: Eat! / Don't eat! (No 'you' in the affirmative imperative)."
+   },
+   "examples": [
+    {
+     "l1": "Apri la porta!",
+     "l2": "Open the door!",
+     "hint": {
+      "it": "forma base, nessun soggetto",
+      "en": "base form, no subject"
+     }
+    },
+    {
+     "l1": "Per favore, siediti.",
+     "l2": "Please sit down.",
+     "hint": {
+      "it": "'please' per la cortesia",
+      "en": "'please' for politeness"
+     }
+    },
+    {
+     "l1": "Non aprire la finestra!",
+     "l2": "Don't open the window!",
+     "hint": {
+      "it": "negazione con don't",
+      "en": "negative with don't"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "You open the door!",
+    "correct": "Open the door!",
+    "why": {
+     "it": "Nell'imperativo affermativo non si mette 'you'. Il soggetto viene omesso come in italiano.",
+     "en": "The affirmative imperative takes no 'you'. Both languages drop the subject."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Chiudi la porta, per favore.'",
+     "en": "Translate: 'Chiudi la porta, per favore.'"
+    },
+    "solution": "Close the door, please.",
+    "accepted": [
+     "Please close the door."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_en_syn_001"
+   ],
+   "tags": [
+    "imperative",
+    "word_order",
+    "politeness"
+   ]
+  },
+  {
+   "id": "gr_a1_en_con_001",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 10,
+   "title": {
+    "it": "and, but, or, because: collegare senza cambiare l'ordine",
+    "en": "and, but, or, because: linking without changing word order"
+   },
+   "summary": {
+    "it": "Le congiunzioni inglesi non cambiano l'ordine SVO, ma il soggetto va ripetuto.",
+    "en": "English conjunctions do not change SVO order, but the subject must be repeated."
+   },
+   "explanation": {
+    "it": "Le congiunzioni più comuni sono 'and' (e), 'but' (ma), 'or' (o) e 'because' (perché). In italiano, dopo 'perché' si può omettere il soggetto se è lo stesso della principale ('Non vengo perché sono stanco' -> '...perché stanco' no, ma il concetto è che il verbo regge il soggetto). In inglese, ogni verbo finito deve avere il suo soggetto esplicito. Non puoi dire 'because tired', devi dire 'because I am tired'. L'ordine delle parole dopo 'because' rimane Soggetto - Verbo - Oggetto.",
+    "en": "The most common linking words are 'and', 'but', 'or' and 'because'. In Italian, after 'perché' the subject is clear from the verb ending. In English, every finite verb must have its explicit subject. You cannot say 'because tired', you must say 'because I am tired'. The word order after 'because' remains Subject - Verb - Object."
+   },
+   "contrast": {
+    "it": "Italiano: 'perché' + verbo coniugato (soggetto implicito). Inglese: 'because' + soggetto + verbo.",
+    "en": "Italian: 'perché' + conjugated verb (implicit subject). English: 'because' + subject + verb."
+   },
+   "examples": [
+    {
+     "l1": "Mi piace il tè e il caffè.",
+     "l2": "I like tea and coffee."
+    },
+    {
+     "l1": "Sono stanco ma felice.",
+     "l2": "I am tired but happy."
+    },
+    {
+     "l1": "Non vengo perché sono malato.",
+     "l2": "I am not coming because I am ill.",
+     "hint": {
+      "it": "soggetto 'I' ripetuto",
+      "en": "subject 'I' repeated"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I stay at home because tired.",
+    "correct": "I stay at home because I am tired.",
+    "why": {
+     "it": "In inglese non si può omettere il soggetto e il verbo 'be' dopo 'because'.",
+     "en": "In English you cannot drop the subject and the verb 'be' after 'because'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Studio inglese perché mi piace.'",
+     "en": "Translate: 'Studio inglese perché mi piace.'"
+    },
+    "solution": "I study English because I like it.",
+    "accepted": [
+     "I am studying English because I like it."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_en_syn_001"
+   ],
+   "tags": [
+    "conjunctions",
+    "because",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_en_vrb_001",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 10,
+   "title": {
+    "it": "Present simple: abitudini e fatti",
+    "en": "Present simple: habits and facts"
+   },
+   "summary": {
+    "it": "Un presente italiano, due forme inglesi – più la -s per he/she/it.",
+    "en": "One Italian present tense, two English forms – plus the -s for he/she/it."
+   },
+   "explanation": {
+    "it": "L'italiano usa il presente sia per le abitudini ('Lavoro ogni giorno') sia per ciò che accade ora ('Lavoro adesso'). L'inglese divide questi compiti: per abitudini, fatti e orari usa il 'present simple' ('I work every day'). Attenzione alla terza persona singolare (he/she/it): il verbo prende una '-s' ('She works'). Se il verbo finisce in -s, -sh, -ch, -x, si aggiunge '-es' (go -> goes); se finisce in consonante + y, la y diventa '-ies' (study -> studies).",
+    "en": "Italian uses the present tense for both habits ('Lavoro ogni giorno') and actions happening now ('Lavoro adesso'). English splits these jobs: for habits, facts and timetables it uses the 'present simple' ('I work every day'). Remember the third-person singular (he/she/it): the verb takes an '-s' ('She works'). Verbs ending in -s, -sh, -ch, -x add '-es' (go -> goes); consonant + y becomes '-ies' (study -> studies)."
+   },
+   "contrast": {
+    "it": "Italiano: lavoro / lavora. Inglese: work / works (la -s è obbligatoria per la 3ª persona).",
+    "en": "Italian: lavoro / lavora. English: work / works (the -s is compulsory for the 3rd person)."
+   },
+   "examples": [
+    {
+     "l1": "Bevo il caffè ogni mattina.",
+     "l2": "I drink coffee every morning."
+    },
+    {
+     "l1": "Lei beve il tè ogni mattina.",
+     "l2": "She drinks tea every morning.",
+     "hint": {
+      "it": "-s con she",
+      "en": "-s with she"
+     }
+    },
+    {
+     "l1": "L'acqua bolle a 100 gradi.",
+     "l2": "Water boils at 100 degrees."
+    }
+   ],
+   "pitfall": {
+    "wrong": "She drink tea.",
+    "correct": "She drinks tea.",
+    "why": {
+     "it": "La -s mancante con he/she/it è l'errore più comune ed è penalizzato negli esami.",
+     "en": "The missing -s with he/she/it is the most common beginner error and is penalised in exams."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Inserisci la forma corretta: 'My brother ___ (play) football on Sundays.'",
+     "en": "Fill in the correct form: 'My brother ___ (play) football on Sundays.'"
+    },
+    "solution": "plays",
+    "accepted": []
+   },
+   "exam_focus": {
+    "it": "La -s della 3ª persona singolare è un punto chiave negli esami A1.",
+    "en": "The third-person -s is a core A1 exam item."
+   },
+   "tags": [
+    "present_simple",
+    "third_person_s",
+    "habits"
+   ]
+  },
+  {
+   "id": "gr_a1_en_vrb_002",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 20,
+   "title": {
+    "it": "Present progressive: ciò che sta accadendo ora",
+    "en": "Present progressive: what is happening right now"
+   },
+   "summary": {
+    "it": "Le frasi con 'adesso' richiedono be + -ing: 'sto mangiando' = 'I am eating'.",
+    "en": "Right-now sentences need be + -ing: 'sto mangiando' means 'I am eating'."
+   },
+   "explanation": {
+    "it": "Quando in italiano usi 'stare + gerundio' (sto leggendo, sta piovendo), in inglese devi usare il 'present progressive': be (am/is/are) + verbo in -ing. Non puoi usare il present simple da solo per azioni in corso: 'Leggo adesso' si traduce con 'I am reading now', non 'I read now'. Alcuni verbi di stato (like, want, know, need) raramente prendono la forma in -ing.",
+    "en": "When Italian uses 'stare + gerundio' (sto leggendo, sta piovendo), English requires the 'present progressive': be (am/is/are) + verb with -ing. You cannot use the simple present alone for ongoing actions: 'Leggo adesso' translates to 'I am reading now', not 'I read now'. Some state verbs (like, want, know, need) rarely take the -ing form."
+   },
+   "contrast": {
+    "it": "Italiano: stare + gerundio (sto leggendo). Inglese: be + -ing (I am reading).",
+    "en": "Italian: stare + gerund (sto leggendo). English: be + -ing (I am reading)."
+   },
+   "examples": [
+    {
+     "l1": "Sto lavorando adesso.",
+     "l2": "I am working now.",
+     "hint": {
+      "it": "am + -ing per 'adesso'",
+      "en": "am + -ing for 'now'"
+     }
+    },
+    {
+     "l1": "Cosa stai facendo?",
+     "l2": "What are you doing?",
+     "hint": {
+      "it": "domanda: are all'inizio",
+      "en": "question: are moves to the front"
+     }
+    },
+    {
+     "l1": "Mi piace il caffè.",
+     "l2": "I like coffee.",
+     "hint": {
+      "it": "like non vuole -ing",
+      "en": "like does not take -ing"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I read now.",
+    "correct": "I am reading now.",
+    "why": {
+     "it": "Dove si intende 'proprio adesso', l'inglese richiede la forma progressiva be + -ing.",
+     "en": "'Right now' requires the progressive be + -ing; the simple present is for habits."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Sta dormendo.'",
+     "en": "Translate: 'Sta dormendo.'"
+    },
+    "solution": "She is sleeping now.",
+    "accepted": [
+     "He is sleeping.",
+     "She is sleeping."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_en_vrb_001",
+    "gr_a1_en_bhv_001"
+   ],
+   "tags": [
+    "present_progressive",
+    "ing",
+    "now"
+   ]
+  },
+  {
+   "id": "gr_a1_en_vrb_003",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 30,
+   "title": {
+    "it": "Past simple: azioni concluse nel passato",
+    "en": "Past simple: finished actions in the past"
+   },
+   "summary": {
+    "it": "Il passato prossimo italiano diventa spesso il past simple inglese per azioni concluse.",
+    "en": "Italian passato prossimo often becomes the English past simple for finished actions."
+   },
+   "explanation": {
+    "it": "In italiano usi il passato prossimo ('Ho mangiato', 'Sono andato') per quasi tutto il passato. L'inglese usa il 'past simple' per azioni concluse in un tempo specifico ('ieri', 'l'anno scorso'). I verbi regolari prendono '-ed' (played, worked), ma molti verbi comuni sono irregolari (go -> went, see -> saw, eat -> ate). Se c'è un'indicazione di tempo passato definito, devi usare il past simple, non il present perfect.",
+    "en": "In Italian you use the passato prossimo ('Ho mangiato', 'Sono andato') for almost everything in the past. English uses the 'past simple' for actions finished at a specific time ('yesterday', 'last year'). Regular verbs take '-ed' (played, worked), but many common verbs are irregular (go -> went, see -> saw, eat -> ate). If there is a defined past time marker, you must use the past simple, not the present perfect."
+   },
+   "contrast": {
+    "it": "Italiano: passato prossimo (ho visto) per azioni recenti e lontane. Inglese: past simple (I saw) se il tempo è concluso e specifico.",
+    "en": "Italian: passato prossimo (ho visto) for recent and distant actions. English: past simple (I saw) if the time is finished and specific."
+   },
+   "examples": [
+    {
+     "l1": "Ieri ho visto Marco.",
+     "l2": "I saw Marco yesterday.",
+     "hint": {
+      "it": "verbo irregolare: see -> saw",
+      "en": "irregular verb: see -> saw"
+     }
+    },
+    {
+     "l1": "Abbiamo giocato a calcio sabato.",
+     "l2": "We played football on Saturday.",
+     "hint": {
+      "it": "verbo regolare: -ed",
+      "en": "regular verb: -ed"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I have seen him yesterday.",
+    "correct": "I saw him yesterday.",
+    "why": {
+     "it": "'Yesterday' è un tempo concluso. In inglese richiede il past simple, non il present perfect.",
+     "en": "'Yesterday' is a finished time. In English it requires the past simple, not the present perfect."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Sono andato a Roma l'anno scorso.'",
+     "en": "Translate: 'Sono andato a Roma l'anno scorso.'"
+    },
+    "solution": "I went to Rome last year.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_en_vrb_001"
+   ],
+   "tags": [
+    "past_simple",
+    "irregular_verbs",
+    "finished_time"
+   ]
+  },
+  {
+   "id": "gr_a1_en_vrb_004",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 40,
+   "title": {
+    "it": "would like: più cortese di want",
+    "en": "would like: politer than want"
+   },
+   "summary": {
+    "it": "'I'd like a coffee' corrisponde a 'Vorrei un caffè' – più morbido di 'I want'.",
+    "en": "'I'd like a coffee' matches 'Vorrei un caffè' – softer than 'I want'."
+   },
+   "explanation": {
+    "it": "Per desideri e richieste educate, l'inglese usa 'would like' – spesso contratto in 'I'd like'. Corrisponde al condizionale italiano 'vorrei' e suona molto più cortese di 'want' (voglio). Dopo 'would like' si mette un sostantivo ('I'd like a coffee.') oppure un verbo all'infinito con 'to' ('I'd like to go home.'). Nelle domande, 'would' precede il soggetto: 'Would you like some tea?'",
+    "en": "For wishes and polite requests, English uses 'would like' – often contracted to 'I'd like'. It matches the Italian conditional 'vorrei' and sounds noticeably politer than 'want'. 'would like' is followed either by a noun ('I'd like a coffee.') or by a to-infinitive ('I'd like to go home.'). In questions, 'would' comes before the subject: 'Would you like some tea?'"
+   },
+   "contrast": {
+    "it": "Italiano: 'vorrei' (condizionale). Inglese: 'would like' (o 'I'd like') invece di 'want'; sostantivo diretto, verbo con 'to'.",
+    "en": "Italian: 'vorrei' (conditional). English: 'would like' (or 'I'd like') instead of 'want'; noun directly, verb with 'to'."
+   },
+   "examples": [
+    {
+     "l1": "Vorrei un caffè.",
+     "l2": "I'd like a coffee.",
+     "hint": {
+      "it": "sostantivo diretto dopo would like",
+      "en": "noun straight after would like"
+     }
+    },
+    {
+     "l1": "Vorrei andare a casa.",
+     "l2": "I'd like to go home.",
+     "hint": {
+      "it": "infinito con to",
+      "en": "to-infinitive"
+     }
+    },
+    {
+     "l1": "Vorrebbe del tè?",
+     "l2": "Would you like some tea?",
+     "hint": {
+      "it": "would prima del soggetto",
+      "en": "would before the subject"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I would like a coffee to drink.",
+    "correct": "I'd like a coffee.",
+    "why": {
+     "it": "'would like' + sostantivo non ha bisogno di un infinito extra. L'italiano 'bere un caffè' non va tradotto letteralmente.",
+     "en": "'would like' + noun needs no extra infinitive. Italian 'bere un caffè' is not carried over."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci in modo cortese: 'Vorrei un'acqua.'",
+     "en": "Translate politely: 'Vorrei un'acqua.'"
+    },
+    "solution": "I'd like a water.",
+    "accepted": [
+     "I would like a water.",
+     "I'd like some water."
+    ]
+   },
+   "tags": [
+    "would_like",
+    "politeness",
+    "requests"
+   ]
+  },
+  {
+   "id": "gr_a1_en_bhv_001",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 10,
+   "title": {
+    "it": "am / is / are: 'essere' non si omette mai",
+    "en": "am / is / are: 'be' is never dropped"
+   },
+   "summary": {
+    "it": "L'inglese richiede sempre il verbo 'be' per gli stati, proprio come l'italiano standard.",
+    "en": "English always needs the verb 'be' for states, just like standard Italian."
+   },
+   "explanation": {
+    "it": "In italiano standard il verbo essere è obbligatorio ('Io sono stanco', 'Il soup è caldo'). L'inglese condivide questa regola in modo ancora più rigido: ogni frase descrittiva deve avere 'am', 'is' o 'are'. Non esiste una frase inglese senza verbo. La forma dipende dal soggetto: I am, you/we/they are, he/she/it is. Le forme contratte (I'm, you're, he's) sono normalissime nel parlato.",
+    "en": "In standard Italian the verb 'essere' is obligatory ('Io sono stanco', 'Il soup è caldo'). English shares this rule even more rigidly: every descriptive sentence needs 'am', 'is' or 'are'. No English sentence exists without a verb. The form follows the subject: I am, you/we/they are, he/she/it is. Contractions (I'm, you're, he's) are perfectly normal in speech."
+   },
+   "contrast": {
+    "it": "Italiano: sono / sei / è. Inglese: am / are / is. Entrambi obbligatori per descrivere stati.",
+    "en": "Italian: sono / sei / è. English: am / are / is. Both obligatory to describe states."
+   },
+   "examples": [
+    {
+     "l1": "Sono di Roma.",
+     "l2": "I am from Rome."
+    },
+    {
+     "l1": "Fa freddo oggi. / È freddo oggi.",
+     "l2": "It is cold today.",
+     "hint": {
+      "it": "il tempo atmosferico usa 'it' + is",
+      "en": "weather needs 'it' + is"
+     }
+    },
+    {
+     "l1": "Siamo pronti.",
+     "l2": "We are ready.",
+     "hint": {
+      "it": "we vuole are",
+      "en": "we takes are"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I tired today.",
+    "correct": "I am tired today.",
+    "why": {
+     "it": "Senza 'am/are/is' la frase è incompleta; in inglese il verbo non può mai mancare.",
+     "en": "Without 'am/are/is' the sentence is incomplete; in English the verb can never be missing."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Inserisci la forma corretta: 'She ___ my sister.'",
+     "en": "Fill in the correct form: 'She ___ my sister.'"
+    },
+    "solution": "is",
+    "accepted": []
+   },
+   "exam_focus": {
+    "it": "'be' è un mattone obbligatorio in ogni esame A1 – in affermazioni, domande e risposte brevi.",
+    "en": "'be' is a compulsory building block in every A1 exam – in statements, questions and short answers."
+   },
+   "tags": [
+    "be",
+    "am_is_are",
+    "states"
+   ]
+  },
+  {
+   "id": "gr_a1_en_bhv_002",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 20,
+   "title": {
+    "it": "avere vs. essere: 'Ho fame' vs 'I am hungry'",
+    "en": "avere vs. essere: Italian 'avere', English 'be'"
+   },
+   "summary": {
+    "it": "Stati come fame, freddo e paura: italiano con 'avere', inglese con 'essere'.",
+    "en": "States like hunger, cold and fear use 'avere' in Italian and 'be' in English."
+   },
+   "explanation": {
+    "it": "Molte frasi di stato italiane usano 'avere': 'Ho fame', 'Ho freddo', 'Ho sonno', 'Ho fretta'. L'inglese costruisce questi stati con 'be' + aggettivo: 'I am hungry', 'I am cold', 'I am sleepy', 'I am in a hurry'. Il verbo 'have' in inglese si usa solo per il possesso reale o le relazioni: 'I have a car', 'I have a brother'.",
+    "en": "Many Italian state sentences use 'avere': 'Ho fame', 'Ho freddo', 'Ho sonno', 'Ho fretta'. English builds these states with 'be' + adjective: 'I am hungry', 'I am cold', 'I am sleepy', 'I am in a hurry'. The verb 'have' in English is only used for real ownership or relationships: 'I have a car', 'I have a brother'."
+   },
+   "contrast": {
+    "it": "Italiano: ho fame / ho freddo / ho sonno. Inglese: am hungry / am cold / am sleepy – 'be' invece di 'avere'.",
+    "en": "Italian: ho fame / ho freddo / ho sonno. English: am hungry / am cold / am sleepy – 'be' instead of 'avere'."
+   },
+   "examples": [
+    {
+     "l1": "Ho fame.",
+     "l2": "I am hungry.",
+     "hint": {
+      "it": "be + aggettivo",
+      "en": "be + adjective"
+     }
+    },
+    {
+     "l1": "Ho un fratello e una sorella.",
+     "l2": "I have a brother and a sister.",
+     "hint": {
+      "it": "possesso/relation: have",
+      "en": "possession/relationship: have"
+     }
+    },
+    {
+     "l1": "Ha freddo?",
+     "l2": "Is she cold?",
+     "hint": {
+      "it": "domanda con be",
+      "en": "question with be"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I have hungry.",
+    "correct": "I am hungry.",
+    "why": {
+     "it": "'avere' + stato fisico si traduce in inglese con 'be' + aggettivo: am hungry, am cold.",
+     "en": "Italian 'avere' + physical state maps to 'be' + adjective in English: am hungry, am cold."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Hai sete?'",
+     "en": "Translate: 'Hai sete?'"
+    },
+    "solution": "Are you thirsty?",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_en_bhv_001"
+   ],
+   "tags": [
+    "have",
+    "states",
+    "be_vs_have"
+   ]
+  },
+  {
+   "id": "gr_a1_en_mdl_001",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 10,
+   "title": {
+    "it": "Verbi modali: niente 'to', niente desinenze",
+    "en": "Modal verbs: no 'to', no endings"
+   },
+   "summary": {
+    "it": "can + forma base senza 'to', uguale per tutte le persone.",
+    "en": "can + base form, no 'to' and no change of ending for he/she/it."
+   },
+   "explanation": {
+    "it": "I verbi modali inglesi più comuni a questo livello sono 'can' (potere/saper fare) e 'must' (dovere). Si comportano in modo speciale: sono seguiti direttamente dalla forma base del verbo principale senza 'to' ('I can swim', non 'I can to swim'). Non prendono mai la '-s' alla terza persona singolare ('She can drive', non 'She cans drive'). La forma è identica per tutte le persone.",
+    "en": "The most common English modal verbs at this level are 'can' (ability/permission) and 'must' (obligation). They behave specially: they are followed directly by the base form of the main verb without 'to' ('I can swim', not 'I can to swim'). They never take an '-s' in the third-person singular ('She can drive', not 'She cans drive'). The form is identical for every person."
+   },
+   "contrast": {
+    "it": "Italiano: posso nuotare / deve andare. Inglese: can swim / must go (niente 'to', niente desinenze).",
+    "en": "Italian: posso nuotare / deve andare. English: can swim / must go (no 'to', no personal endings)."
+   },
+   "examples": [
+    {
+     "l1": "So nuotare. / Posso nuotare.",
+     "l2": "I can swim."
+    },
+    {
+     "l1": "Lei sa cucinare molto bene.",
+     "l2": "She can cook very well.",
+     "hint": {
+      "it": "niente -s con can",
+      "en": "can takes no -s"
+     }
+    },
+    {
+     "l1": "Devi studiare.",
+     "l2": "You must study.",
+     "hint": {
+      "it": "must + forma base",
+      "en": "must + base form"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I can to swim.",
+    "correct": "I can swim.",
+    "why": {
+     "it": "Dopo can/must/should si usa la forma base senza 'to'.",
+     "en": "can/must/should are followed by the bare base form, without 'to'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Lui può correre molto veloce.'",
+     "en": "Translate: 'Lui può correre molto veloce.'"
+    },
+    "solution": "He can run very fast.",
+    "accepted": []
+   },
+   "tags": [
+    "modal_verbs",
+    "can",
+    "bare_infinitive"
+   ]
+  },
+  {
+   "id": "gr_a1_en_mdl_002",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 20,
+   "title": {
+    "it": "must not non è 'non devi' (per forza) – divieto vs. libertà",
+    "en": "must not is not 'non devi' (necessity) – prohibition vs. freedom"
+   },
+   "summary": {
+    "it": "must not = vietato, don't have to = non è necessario. Due significati diversi.",
+    "en": "must not forbids, don't have to frees – two very different meanings."
+   },
+   "explanation": {
+    "it": "In italiano, 'non devi' può significare sia un divieto sia che qualcosa non è necessario. L'inglese separa i due concetti: 'must not' (o 'mustn't') significa che è vietato, proibito ('You mustn't smoke here' = È vietato!). L'assenza di necessità si esprime con 'don't have to': 'You don't have to come' = Puoi venire, ma non sei obbligato.",
+    "en": "In Italian, 'non devi' can mean both a ban and a lack of necessity. English separates the two messages: 'must not' (or 'mustn't') means forbidden ('You mustn't smoke here'!). The absence of necessity is 'don't have to': 'You don't have to come' = you may, but you need not."
+   },
+   "contrast": {
+    "it": "Italiano: 'non devi' copre entrambi i casi. Inglese: mustn't = vietato, don't have to = non necessario.",
+    "en": "Italian: 'non devi' covers both. English: mustn't = forbidden, don't have to = not necessary."
+   },
+   "examples": [
+    {
+     "l1": "Non devi parcheggiare qui. (Divieto)",
+     "l2": "You mustn't park here.",
+     "hint": {
+      "it": "divieto: mustn't",
+      "en": "prohibition: mustn't"
+     }
+    },
+    {
+     "l1": "Non devi pagare, è gratis.",
+     "l2": "You don't have to pay, it's free.",
+     "hint": {
+      "it": "nessuna necessità: don't have to",
+      "en": "no necessity: don't have to"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "You mustn't come if you are busy.",
+    "correct": "You don't have to come if you are busy.",
+    "why": {
+     "it": "'mustn't' suona come un divieto severo. Per 'non è necessario' si usa 'don't have to'.",
+     "en": "'mustn't' sounds like a strict ban. For 'not necessary', use 'don't have to'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Qui non puoi fare foto.' (Divieto)",
+     "en": "Translate: 'Qui non puoi fare foto.' (Prohibition)"
+    },
+    "solution": "You mustn't take photos here.",
+    "accepted": [
+     "You can't take photos here."
+    ]
+   },
+   "tags": [
+    "must_not",
+    "have_to",
+    "modals"
+   ]
+  },
+  {
+   "id": "gr_a1_en_qst_001",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 10,
+   "title": {
+    "it": "Domande e negazione con do / does",
+    "en": "Questions and negatives with do / does"
+   },
+   "summary": {
+    "it": "L'inglese ha bisogno di un aiutante: do/does – tranne che con 'be' e i modali.",
+    "en": "English needs a helper: do/does – except with 'be' and modal verbs."
+   },
+   "explanation": {
+    "it": "In italiano fai una domanda invertendo soggetto e verbo ('Tu vieni' -> 'Vieni?') e neghi aggiungendo 'non'. L'inglese usa l'ausiliare 'do' (o 'does' per he/she/it) per la maggior parte dei verbi: 'Do you play?' e 'I don't play.' Il verbo principale torna alla forma base, e la '-s' della terza persona passa a 'does' ('Does she play?' – 'She doesn't play'). Eccezione: 'be' e i modali fanno da soli.",
+    "en": "In Italian you form a question by swapping subject and verb ('Tu vieni' -> 'Vieni?') and negate by adding 'non'. With most verbs, English uses the auxiliary 'do' (or 'does' for he/she/it): 'Do you play?' and 'I don't play.' The main verb stays in the base form and the '-s' moves to 'does' ('Does she play?' – 'She doesn't play'). Exception: 'be' and modals work without 'do'."
+   },
+   "contrast": {
+    "it": "Italiano: inversione o 'non'. Inglese: do/does per domande e negazioni, verbo principale alla forma base.",
+    "en": "Italian: inversion or 'non'. English: do/does carries the question or negation, main verb in the base form."
+   },
+   "examples": [
+    {
+     "l1": "Giochi a tennis?",
+     "l2": "Do you play tennis?"
+    },
+    {
+     "l1": "Lei non gioca a tennis.",
+     "l2": "She doesn't play tennis.",
+     "hint": {
+      "it": "does prende la -s",
+      "en": "does carries the -s"
+     }
+    },
+    {
+     "l1": "Sei stanco?",
+     "l2": "Are you tired?",
+     "hint": {
+      "it": "'be' non ha bisogno di do",
+      "en": "'be' needs no do"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Does she plays tennis?",
+    "correct": "Does she play tennis?",
+    "why": {
+     "it": "Solo una marcatura per frase: 'does' ha già la -s, il verbo principale resta alla forma base.",
+     "en": "Only one marker per clause: 'does' already carries the -s, so the main verb stays bare."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Rendi negativa: 'He likes coffee.'",
+     "en": "Make it negative: 'He likes coffee.'"
+    },
+    "solution": "He doesn't like coffee.",
+    "accepted": [
+     "He does not like coffee."
+    ]
+   },
+   "exam_focus": {
+    "it": "do/does è l'argomento centrale A1 per domande e negazioni.",
+    "en": "do/does is the central A1 topic for questions and negatives."
+   },
+   "tags": [
+    "do_support",
+    "questions",
+    "negation"
+   ]
+  },
+  {
+   "id": "gr_a1_en_qst_002",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 20,
+   "title": {
+    "it": "Wh-questions: parola interrogativa + do/does + soggetto",
+    "en": "Wh-questions: question word + do/does + subject"
+   },
+   "summary": {
+    "it": "Dopo la parola interrogativa segue la stessa struttura delle domande sì/no.",
+    "en": "After the question word, the same question structure applies as for yes/no questions."
+   },
+   "explanation": {
+    "it": "Le domande con parola interrogativa (Who, What, Where, When, Why, How) in inglese seguono uno schema fisso: Parola interrogativa + ausiliare (do/does) + soggetto + verbo base. 'Dove abiti?' diventa 'Where do you live?'. Con 'be' non serve 'do': 'Where are you?'. Attenzione a 'who' e 'what': se sono loro il soggetto della frase, l'ordine non cambia: 'Who lives here?' (Chi abita qui?).",
+    "en": "Questions with a question word (Who, What, Where, When, Why, How) in English follow a fixed pattern: Question word + auxiliary (do/does) + subject + base verb. 'Dove abiti?' becomes 'Where do you live?'. With 'be', no 'do' is needed: 'Where are you?'. Watch out for 'who' and 'what': when they are the subject of the sentence, the order does not change: 'Who lives here?'."
+   },
+   "contrast": {
+    "it": "Italiano: Dove abiti? Inglese: Where do you live? (parola + do/does + soggetto + verbo).",
+    "en": "Italian: Dove abiti? English: Where do you live? (word + do/does + subject + verb)."
+   },
+   "examples": [
+    {
+     "l1": "Dove abiti?",
+     "l2": "Where do you live?"
+    },
+    {
+     "l1": "Quando inizia il film?",
+     "l2": "When does the film start?",
+     "hint": {
+      "it": "does + forma base start",
+      "en": "does + base form start"
+     }
+    },
+    {
+     "l1": "Chi abita qui?",
+     "l2": "Who lives here?",
+     "hint": {
+      "it": "who è il soggetto: niente do",
+      "en": "who is the subject: no do swap"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Where you live?",
+    "correct": "Where do you live?",
+    "why": {
+     "it": "Senza ausiliare la frase è agrammaticale. 'do/does' va messo subito dopo la parola interrogativa.",
+     "en": "Without an auxiliary the sentence is ungrammatical. 'do/does' belongs right after the question word."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Quando giochi a tennis?'",
+     "en": "Translate: 'Quando giochi a tennis?'"
+    },
+    "solution": "When do you play tennis?",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_en_qst_001"
+   ],
+   "tags": [
+    "wh_questions",
+    "do_support",
+    "questions"
+   ]
+  },
+  {
+   "id": "gr_a1_en_qst_003",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 30,
+   "title": {
+    "it": "Risposte brevi: Yes, I do. / No, I don't.",
+    "en": "Short answers: Yes, I do. / No, I don't."
+   },
+   "summary": {
+    "it": "L'italiano dice solo 'Sì' o 'No'; l'inglese ripete l'ausiliare.",
+    "en": "Italian says just 'Sì' or 'No'; English echoes the auxiliary."
+   },
+   "explanation": {
+    "it": "A una domanda sì/no, l'italiano risponde spesso solo con 'Sì' o 'No'. L'inglese ripete l'ausiliare usato nella domanda: 'Do you like coffee?' – 'Yes, I do.' / 'No, I don't.' Con 'be' e i modali si ripete il verbo stesso: 'Are you tired?' – 'Yes, I am.' / 'No, I'm not.' La risposta breve è la norma nel parlato; un semplice 'Yes' suona spesso brusco o incompleto.",
+    "en": "To a yes/no question, Italian often replies with just 'Sì' or 'No'. English echoes the auxiliary from the question: 'Do you like coffee?' – 'Yes, I do.' / 'No, I don't.' With 'be' and modal verbs, the verb itself is repeated: 'Are you tired?' – 'Yes, I am.' / 'No, I'm not.' The short answer is the everyday norm; a bare 'Yes' often sounds abrupt or incomplete."
+   },
+   "contrast": {
+    "it": "Italiano: 'Sì' / 'No' basta. Inglese: si ripete l'ausiliare della domanda (do/does, be, can/must).",
+    "en": "Italian: 'Sì' / 'No' is enough. English: the auxiliary of the question is echoed (do/does, be, can/must)."
+   },
+   "examples": [
+    {
+     "l1": "Ti piace il caffè? – Sì.",
+     "l2": "Do you like coffee? – Yes, I do.",
+     "hint": {
+      "it": "do dalla domanda ripetuto",
+      "en": "do echoed from the question"
+     }
+    },
+    {
+     "l1": "Sei stanco? – No.",
+     "l2": "Are you tired? – No, I'm not.",
+     "hint": {
+      "it": "be con forma contratta",
+      "en": "be with contraction"
+     }
+    },
+    {
+     "l1": "Sai nuotare? – Sì.",
+     "l2": "Can you swim? – Yes, I can.",
+     "hint": {
+      "it": "modale ripetuto",
+      "en": "modal echoed"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Yes, I like.",
+    "correct": "Yes, I do.",
+    "why": {
+     "it": "Il verbo principale 'like' non va nella risposta breve. Si ripete l'ausiliare 'do'.",
+     "en": "The main verb 'like' does not appear in the short answer. The auxiliary 'do' is echoed."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Rispondi brevemente: 'Do you play tennis?' (affermativa)",
+     "en": "Give a short answer: 'Do you play tennis?' (affirmative)"
+    },
+    "solution": "Yes, I do.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_en_qst_001"
+   ],
+   "tags": [
+    "short_answers",
+    "auxiliaries",
+    "questions"
+   ]
+  },
+  {
+   "id": "gr_a1_en_nou_001",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 10,
+   "title": {
+    "it": "Niente genere, niente casi – ma gli articoli contano",
+    "en": "No gender, no cases – but articles still matter"
+   },
+   "summary": {
+    "it": "il/la/i/le spariscono; a/an/the decide il significato.",
+    "en": "il/la/i/le disappear; a/an/the carries the meaning."
+   },
+   "explanation": {
+    "it": "I sostantivi italiani hanno un genere grammaticale (maschile/femminile) e gli articoli cambiano (il, lo, la, i, gli, le). L'inglese non ha genere grammaticale per le cose e non ha desinenze di caso: 'the man' resta uguale in ogni funzione. L'articolo indeterminativo è 'a' (davanti a consonante) o 'an' (davanti a vocale). L'articolo determinativo è sempre 'the'. Per le professioni, l'inglese vuole sempre l'articolo: 'I am a teacher' (non 'I am teacher').",
+    "en": "Italian nouns carry grammatical gender (masculine/feminine) and articles change (il, lo, la, i, gli, le). English has no grammatical gender for things and no case endings: 'the man' stays the same in every role. The indefinite article is 'a' (before a consonant sound) or 'an' (before a vowel sound). The definite article is always 'the'. For jobs, English always requires the article: 'I am a teacher' (not 'I am teacher')."
+   },
+   "contrast": {
+    "it": "Italiano: un/uno/una, il/lo/la. Inglese: solo a/an/the, nessuna declinazione, nessun genere.",
+    "en": "Italian: un/uno/una, il/lo/la. English: only a/an/the, no declension, no gender."
+   },
+   "examples": [
+    {
+     "l1": "Vedo un uomo.",
+     "l2": "I see a man.",
+     "hint": {
+      "it": "nessun accordo di genere",
+      "en": "no gender agreement"
+     }
+    },
+    {
+     "l1": "L'uomo è simpatico.",
+     "l2": "The man is nice."
+    },
+    {
+     "l1": "Ho bisogno di un'ora.",
+     "l2": "I need an hour.",
+     "hint": {
+      "it": "an davanti a suono vocalico (h muta)",
+      "en": "an before a vowel sound (silent h)"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I am teacher.",
+    "correct": "I am a teacher.",
+    "why": {
+     "it": "Le professioni in inglese vogliono a/an – a differenza dell'italiano ('Sono insegnante' non si usa, ma 'Faccio l'insegnante' sì; l'inglese dice 'I am a teacher').",
+     "en": "Jobs take a/an in English, unlike the Italian structure where the article might be dropped or phrased differently."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Inserisci a/an: 'She is ___ engineer.'",
+     "en": "Fill in a/an: 'She is ___ engineer.'"
+    },
+    "solution": "an",
+    "accepted": []
+   },
+   "tags": [
+    "articles",
+    "gender",
+    "countability"
+   ]
+  },
+  {
+   "id": "gr_a1_en_nou_002",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 20,
+   "title": {
+    "it": "Plurale: quasi sempre solo -s, poche eccezioni",
+    "en": "Plurals: mostly just -s, a few exceptions"
+   },
+   "summary": {
+    "it": "Il cambio di vocale finale italiano (-o -> -i, -a -> -e) viene sostituito da una semplice -s.",
+    "en": "Italian's final vowel changes (-o -> -i, -a -> -e) are replaced by a simple -s."
+   },
+   "explanation": {
+    "it": "I plurali italiani cambiano la vocale finale (libro -> libri, casa -> case). L'inglese è molto più regolare: quasi tutto prende una '-s' (car -> cars, book -> books). Dopo -s, -sh, -ch, -x si aggiunge '-es' (bus -> buses). Dopo consonante + y, la y diventa '-ies' (city -> cities). Ci sono pochi irregolari comuni: man -> men, woman -> women, child -> children, person -> people.",
+    "en": "Italian plurals change the final vowel (libro -> libri, casa -> case). English is much more regular: almost everything takes an '-s' (car -> cars, book -> books). After -s, -sh, -ch, -x you add '-es' (bus -> buses). After consonant + y, it becomes '-ies' (city -> cities). There are a few common irregulars: man -> men, woman -> women, child -> children, person -> people."
+   },
+   "contrast": {
+    "it": "Italiano: cambio di vocale (-o/-a/-e -> -i/-e). Inglese: standard -s, poche modifiche ortografiche e una breve lista di irregolari.",
+    "en": "Italian: vowel change (-o/-a/-e -> -i/-e). English: a default -s, a few spelling tweaks and a short list of irregulars."
+   },
+   "examples": [
+    {
+     "l1": "un libro – due libri",
+     "l2": "a book – two books",
+     "hint": {
+      "it": "nessun cambio di vocale: solo -s",
+      "en": "no vowel change: just -s"
+     }
+    },
+    {
+     "l1": "una città – cinque città",
+     "l2": "a city – five cities",
+     "hint": {
+      "it": "y diventa -ies",
+      "en": "y becomes -ies"
+     }
+    },
+    {
+     "l1": "un bambino – tre bambini",
+     "l2": "a child – three children",
+     "hint": {
+      "it": "plurale irregolare",
+      "en": "irregular plural"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Two childrens.",
+    "correct": "Two children.",
+    "why": {
+     "it": "'children' è già plurale; non si aggiunge una seconda -s.",
+     "en": "'children' is already the plural; no second -s is added."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Forma il plurale: 'one person – three ___'",
+     "en": "Form the plural: 'one person – three ___'"
+    },
+    "solution": "people",
+    "accepted": []
+   },
+   "tags": [
+    "plurals",
+    "irregular_plurals",
+    "countability"
+   ]
+  },
+  {
+   "id": "gr_a1_en_det_001",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 10,
+   "title": {
+    "it": "some e any: 'del/della' a seconda del tipo di frase",
+    "en": "some and any: 'some' vs 'any' by sentence type"
+   },
+   "summary": {
+    "it": "some nelle frasi affermative, any nelle domande e negazioni.",
+    "en": "some in positive statements, any in questions and negatives."
+   },
+   "explanation": {
+    "it": "Per quantità indefinite ('del', 'della', 'un po' di'), l'inglese usa 'some' nelle frasi affermative e 'any' nelle domande e nelle negazioni. 'Ho del pane.' -> 'I have some bread.' 'Hai del pane?' -> 'Do you have any bread?' 'Non ho pane.' -> 'I don't have any bread.' In italiano l'articolo partitivo è spesso opzionale o omesso, in inglese some/any sono quasi obbligatori per indicare una quantità non specifica.",
+    "en": "For indefinite quantities ('del', 'della', 'un po' di'), English uses 'some' in positive statements and 'any' in questions and negatives. 'Ho del pane.' -> 'I have some bread.' 'Hai del pane?' -> 'Do you have any bread?' 'I don't have any bread.' In Italian the partitive article is often optional or dropped, in English some/any are almost obligatory to indicate an unspecified quantity."
+   },
+   "contrast": {
+    "it": "Italiano: spesso nessun articolo ('Ho pane') o partitivo (del pane). Inglese: some nell'affermativa, any in domanda e negazione.",
+    "en": "Italian: often no article ('Ho pane') or partitive (del pane). English: some in statements, any in questions and negatives."
+   },
+   "examples": [
+    {
+     "l1": "Ho del pane.",
+     "l2": "I have some bread.",
+     "hint": {
+      "it": "affermativa: some",
+      "en": "positive: some"
+     }
+    },
+    {
+     "l1": "Hai dei soldi?",
+     "l2": "Do you have any money?",
+     "hint": {
+      "it": "domanda: any",
+      "en": "question: any"
+     }
+    },
+    {
+     "l1": "Non ho tempo.",
+     "l2": "I don't have any time.",
+     "hint": {
+      "it": "negazione: any",
+      "en": "negative: any"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I have any bread.",
+    "correct": "I have some bread.",
+    "why": {
+     "it": "'any' va nelle domande e negazioni; nell'affermativa si usa 'some'.",
+     "en": "'any' belongs in questions and negatives; positive statements take 'some'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Inserisci some o any: 'Do you have ___ brothers?'",
+     "en": "Fill in some or any: 'Do you have ___ brothers?'"
+    },
+    "solution": "any",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_en_nou_001"
+   ],
+   "tags": [
+    "some_any",
+    "quantifiers",
+    "articles"
+   ]
+  },
+  {
+   "id": "gr_a1_en_det_002",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 20,
+   "title": {
+    "it": "much e many: numerabile o non numerabile",
+    "en": "much and many: countable or uncountable"
+   },
+   "summary": {
+    "it": "many + plurale (many books), much + sostanza (much water).",
+    "en": "many + plural (many books), much + substance (much water)."
+   },
+   "explanation": {
+    "it": "L'inglese separa i sostantivi numerabili plurali dalle sostanze non numerabili. Per i plurali numerabili si usa 'many': 'many books', 'many people'. Per le sostanze non numerabili si usa 'much': 'much water', 'much time'. In italiano si usa 'molto' per entrambi, declinato (molti libri, molta acqua). Nelle frasi affermative, 'much' e 'many' possono suonare rigidi; 'a lot of' è più naturale.",
+    "en": "English separates countable plurals from uncountable substances. Countable plurals take 'many': 'many books', 'many people'. Uncountable substances take 'much': 'much water', 'much time'. Italian uses 'molto' for both, declined (molti libri, molta acqua). In positive statements 'much' and 'many' can sound stiff, and 'a lot of' is more natural."
+   },
+   "contrast": {
+    "it": "Italiano: 'molto' per entrambi. Inglese: much solo per sostanze, many solo per plurali numerabili.",
+    "en": "Italian: 'molto' for both. English: much only for substances, many only for countable plurals."
+   },
+   "examples": [
+    {
+     "l1": "Ho molti libri.",
+     "l2": "I have many books.",
+     "hint": {
+      "it": "plurale numerabile: many",
+      "en": "countable plural: many"
+     }
+    },
+    {
+     "l1": "Non ho molto tempo.",
+     "l2": "I don't have much time.",
+     "hint": {
+      "it": "non numerabile: much",
+      "en": "uncountable: much"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I have much books.",
+    "correct": "I have many books.",
+    "why": {
+     "it": "'much' si usa solo con sostantivi non numerabili. Per i plurali numerabili c'è 'many'.",
+     "en": "'much' goes only with uncountable substances. Countable plurals take 'many'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Inserisci much o many: 'How ___ people live here?'",
+     "en": "Fill in much or many: 'How ___ people live here?'"
+    },
+    "solution": "many",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_en_det_001"
+   ],
+   "tags": [
+    "much_many",
+    "quantifiers",
+    "countability"
+   ]
+  },
+  {
+   "id": "gr_a1_en_pro_001",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 10,
+   "title": {
+    "it": "Pronomi: 'you' per tutti, e il soggetto è sempre espresso",
+    "en": "Pronouns: one 'you' for everyone, and subject is always expressed"
+   },
+   "summary": {
+    "it": "Nessuna distinzione tu/Lei, ma il soggetto non si può omettere.",
+    "en": "No tu/Lei distinction, but the subject can never be dropped."
+   },
+   "explanation": {
+    "it": "L'italiano distingue 'tu', 'voi' e la forma di cortesia 'Lei'. L'inglese usa 'you' per tutti: una persona, più persone, formale e informale. Inoltre, mentre l'italiano omette il pronome soggetto ('Parlo'), l'inglese lo esprime sempre ('I speak'). Le forme oggetto (dopo preposizioni o verbi) sono: me, him, her, us, them. 'Mi' e 'a me' diventano entrambi 'me'.",
+    "en": "Italian distinguishes 'tu', 'voi' and the polite form 'Lei'. English uses 'you' for everyone: one person, several people, formally and informally. Furthermore, while Italian drops the subject pronoun ('Parlo'), English always expresses it ('I speak'). The object forms (after prepositions or verbs) are: me, him, her, us, them. Italian 'mi' and 'a me' both become 'me'."
+   },
+   "contrast": {
+    "it": "Italiano: tu/Lei, soggetto opzionale. Inglese: you per tutti, soggetto obbligatorio.",
+    "en": "Italian: tu/Lei, optional subject. English: you for all, mandatory subject."
+   },
+   "examples": [
+    {
+     "l1": "Lui mi vede. / Lui mi dà il libro.",
+     "l2": "He sees me. / He gives me the book.",
+     "hint": {
+      "it": "mi e a me = me",
+      "en": "mi and a me = me"
+     }
+    },
+    {
+     "l1": "Vieni con noi?",
+     "l2": "Are you coming with us?",
+     "hint": {
+      "it": "forma oggetto dopo with",
+      "en": "object form after with"
+     }
+    },
+    {
+     "l1": "Come sta? (Formale)",
+     "l2": "How are you?",
+     "hint": {
+      "it": "nessun 'Lei' separato",
+      "en": "no separate polite form"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Is raining.",
+    "correct": "It is raining.",
+    "why": {
+     "it": "Il soggetto 'it' è obbligatorio anche per i verbi impersonali come piovere.",
+     "en": "The subject 'it' is mandatory even for impersonal verbs like raining."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Lei (la donna) ci aiuta.'",
+     "en": "Translate: 'Lei (la donna) ci aiuta.'"
+    },
+    "solution": "She helps us.",
+    "accepted": [
+     "She is helping us."
+    ]
+   },
+   "tags": [
+    "personal_pronouns",
+    "object_forms",
+    "politeness"
+   ]
+  },
+  {
+   "id": "gr_a1_en_pro_002",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 20,
+   "title": {
+    "it": "Possessivi: my/mine, nessun accordo con l'oggetto",
+    "en": "Possessives: my/mine, no agreement with the thing"
+   },
+   "summary": {
+    "it": "mio/mia/miei/mie dipendono dal proprietario, mai dal genere dell'oggetto.",
+    "en": "my/mine depend on the owner, never on the object's gender."
+   },
+   "explanation": {
+    "it": "In italiano l'aggettivo possessivo si accorda con l'oggetto posseduto: 'mio padre', 'mia madre', 'i miei libri'. In inglese la forma dipende solo dal possessore: 'my father', 'my mother', 'my books' (tutto 'my'). Davanti al sostantivo si usa la forma breve (my, your, his, her, its, our, their). Senza sostantivo si usa la forma lunga (mine, yours, his, hers, ours, theirs). Attenzione: 'it's' (it is) e 'its' (possessivo per cose/animali) sono diversi.",
+    "en": "In Italian the possessive adjective agrees with the possessed object: 'mio padre', 'mia madre', 'i miei libri'. In English the form depends only on the owner: 'my father', 'my mother', 'my books' (all 'my'). Before a noun use the short form (my, your, his, her, its, our, their). Without a noun use the long form (mine, yours, his, hers, ours, theirs). Careful: 'it's' (it is) and 'its' (possessive for things/animals) are different words."
+   },
+   "contrast": {
+    "it": "Italiano: mio/mia/miei/mie (accordo con l'oggetto). Inglese: una forma per persona (my, your, his, her).",
+    "en": "Italian: mio/mia/miei/mie (agrees with object). English: one form per person (my, your, his, her)."
+   },
+   "examples": [
+    {
+     "l1": "Questa è la mia macchina.",
+     "l2": "This is my car.",
+     "hint": {
+      "it": "my davanti al nome, indipendentemente dal genere",
+      "en": "my before the noun, regardless of gender"
+     }
+    },
+    {
+     "l1": "Di chi è questo libro? – È suo (di Marco).",
+     "l2": "Whose book is this? – It's his.",
+     "hint": {
+      "it": "his per il possessore maschile",
+      "en": "his for the male owner"
+     }
+    },
+    {
+     "l1": "Il cane mangia il suo cibo.",
+     "l2": "The dog eats its food.",
+     "hint": {
+      "it": "its per animali/cose",
+      "en": "its for animals/things"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Its mine.",
+    "correct": "It's mine.",
+    "why": {
+     "it": "'its' è possessivo; 'it's' è la contrazione di 'it is'. L'apostrofo manca spesso.",
+     "en": "'its' is the possessive; 'it's' is short for 'it is'. The missing apostrophe is a very common error."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Questa è sua moglie (la moglie di Max).'",
+     "en": "Translate: 'Questa è sua moglie (la moglie di Max).'"
+    },
+    "solution": "This is his wife.",
+    "accepted": [
+     "That is his wife."
+    ]
+   },
+   "tags": [
+    "possessives",
+    "my_mine",
+    "its_vs_its"
+   ]
+  },
+  {
+   "id": "gr_a1_en_pro_003",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 30,
+   "title": {
+    "it": "this/that, these/those: vicinanza e distanza senza genere",
+    "en": "this/that, these/those: near and far without gender"
+   },
+   "summary": {
+    "it": "L'italiano 'questo/questa' si accorda col nome; l'inglese guarda solo vicinanza e numero.",
+    "en": "Italian 'questo/questa' agrees with the noun; English only marks near/far and number."
+   },
+   "explanation": {
+    "it": "Con 'this' (vicino) e 'that' (lontano) si indicano cose singole: 'this book', 'that car'. Per il plurale ci sono 'these' (vicino) e 'those' (lontano): 'these books', 'those cars'. A differenza dell'italiano 'questo/questa/questi/queste', non ci forme di genere. 'This' resta uguale davanti a qualsiasi sostantivo.",
+    "en": "'This' (near) and 'that' (far) point at single things: 'this book', 'that car'. For plurals, 'these' (near) and 'those' (far) are used: 'these books', 'those cars'. Unlike Italian 'questo/questa/questi/queste', there are no gender forms. 'This' stays the same in front of any noun."
+   },
+   "contrast": {
+    "it": "Italiano: questo/questa/questi/queste. Inglese: this/that per il singolare, these/those per il plurale.",
+    "en": "Italian: questo/questa/questi/queste. English: this/that for singular, these/those for plural."
+   },
+   "examples": [
+    {
+     "l1": "Questo libro è buono.",
+     "l2": "This book is good.",
+     "hint": {
+      "it": "niente genere: this per tutti",
+      "en": "no gender: this for all"
+     }
+    },
+    {
+     "l1": "Questi libri sono buoni.",
+     "l2": "These books are good.",
+     "hint": {
+      "it": "plurale vicino: these",
+      "en": "near plural: these"
+     }
+    },
+    {
+     "l1": "Quella macchina è costosa.",
+     "l2": "That car is expensive.",
+     "hint": {
+      "it": "lontano: that",
+      "en": "far: that"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "These book is good.",
+    "correct": "This book is good.",
+    "why": {
+     "it": "'these' è plurale; per un singolo sostantivo si usa 'this'.",
+     "en": "'these' is plural; a single noun takes 'this'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Queste sedie sono nuove.'",
+     "en": "Translate: 'Queste sedie sono nuove.'"
+    },
+    "solution": "These chairs are new.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_en_nou_001"
+   ],
+   "tags": [
+    "demonstratives",
+    "this_that",
+    "pronouns"
+   ]
+  },
+  {
+   "id": "gr_a1_en_adj_001",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 10,
+   "title": {
+    "it": "Aggettivi senza desinenze – e posizione prima del nome",
+    "en": "Adjectives without endings – and position before the noun"
+   },
+   "summary": {
+    "it": "Niente desinenze per genere o plurale, e l'aggettivo va quasi sempre prima del sostantivo.",
+    "en": "No endings for gender or plural, and the adjective almost always goes before the noun."
+   },
+   "explanation": {
+    "it": "In italiano l'aggettivo cambia e di solito segue il nome: 'una macchina rossa', 'dei libri interessanti'. In inglese l'aggettivo è invariabile: 'a red car', 'interesting books'. Non prende mai la -s del plurale. Inoltre, l'aggettivo inglese si posiziona quasi sempre prima del sostantivo che modifica. Per descrivere come avviene un'azione, l'inglese aggiunge spesso '-ly' per formare l'avverbio ('quick' -> 'quickly').",
+    "en": "In Italian the adjective changes and usually follows the noun: 'una macchina rossa', 'dei libri interessanti'. In English the adjective is invariable: 'a red car', 'interesting books'. It never takes a plural -s. Furthermore, the English adjective almost always sits before the noun it modifies. To describe how an action is done, English often adds '-ly' to form the adverb ('quick' -> 'quickly')."
+   },
+   "contrast": {
+    "it": "Italiano: accordo di genere/numero, spesso dopo il nome. Inglese: invariabile, prima del nome; avverbio con -ly.",
+    "en": "Italian: gender/number agreement, often after the noun. English: invariable, before the noun; adverb with -ly."
+   },
+   "examples": [
+    {
+     "l1": "una macchina veloce",
+     "l2": "a fast car",
+     "hint": {
+      "it": "aggettivo prima del nome",
+      "en": "adjective before the noun"
+     }
+    },
+    {
+     "l1": "due macchine veloci",
+     "l2": "two fast cars",
+     "hint": {
+      "it": "nessuna -s sull'aggettivo",
+      "en": "no -s on the adjective"
+     }
+    },
+    {
+     "l1": "Lei canta bene / in modo bello.",
+     "l2": "She sings beautifully.",
+     "hint": {
+      "it": "-ly per il modo (avverbio)",
+      "en": "-ly for manner (adverb)"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "A reds car.",
+    "correct": "A red car.",
+    "why": {
+     "it": "Gli aggettivi in inglese non prendono mai la -s del plurale, anche se il nome è plurale.",
+     "en": "English adjectives never take the plural -s, even if the noun is plural."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Ho due gatti neri.'",
+     "en": "Translate: 'Ho due gatti neri.'"
+    },
+    "solution": "I have two black cats.",
+    "accepted": []
+   },
+   "tags": [
+    "adjective_endings",
+    "adverbs",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_en_adj_002",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 20,
+   "title": {
+    "it": "Comparazione: -er/more e 'the' per il superlativo",
+    "en": "Comparison: -er/more and 'the' for the superlative"
+   },
+   "summary": {
+    "it": "più grande di = taller than; il più grande = the tallest – con 'the'.",
+    "en": "Italian 'il più grande' becomes the tallest – the article the is compulsory."
+   },
+   "explanation": {
+    "it": "Per il comparativo: gli aggettivi corti aggiungono '-er' ('taller than me'), quelli lunghi usano 'more' ('more expensive than'). Il superlativo relativo si forma con 'the': 'the tallest', 'the most expensive' – a differenza dell'italiano che usa 'il più alto'. In italiano si usa 'di' o 'che' per il confronto; in inglese si usa sempre 'than' ('She is taller than her brother'). Non raddoppiare mai: 'more taller' non esiste.",
+    "en": "For comparison: short adjectives add '-er' ('taller than me'); longer ones take 'more' ('more expensive than'). The superlative comes with 'the': 'the tallest', 'the most expensive' – unlike Italian 'il più alto', which uses a different article structure. Comparisons use 'than': 'She is taller than her brother.' Never double up: 'more taller' does not exist."
+   },
+   "contrast": {
+    "it": "Italiano: più grande - il più grande, 'di' nel confronto. Inglese: taller - the tallest, con 'the' al superlativo, 'than' nel confronto.",
+    "en": "Italian: più grande - il più grande, 'di' for comparison. English: taller - the tallest, 'the' in the superlative, 'than' for comparison."
+   },
+   "examples": [
+    {
+     "l1": "Roma è più grande di Firenze.",
+     "l2": "Rome is bigger than Florence.",
+     "hint": {
+      "it": "-er + than",
+      "en": "-er + than"
+     }
+    },
+    {
+     "l1": "Questo hotel è più costoso.",
+     "l2": "This hotel is more expensive.",
+     "hint": {
+      "it": "aggettivo lungo: more",
+      "en": "longer adjective: more"
+     }
+    },
+    {
+     "l1": "È la montagna più alta.",
+     "l2": "It is the highest mountain.",
+     "hint": {
+      "it": "the col superlativo",
+      "en": "the with the superlative"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "She is more taller than me.",
+    "correct": "She is taller than me.",
+    "why": {
+     "it": "Solo un marcatore di confronto: o -er o more, mai entrambi.",
+     "en": "Only one comparison marker: either -er or more, never both."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Lui è il più giovane della classe.'",
+     "en": "Translate: 'Lui è il più giovane della classe.'"
+    },
+    "solution": "He is the youngest in the class.",
+    "accepted": []
+   },
+   "tags": [
+    "comparatives",
+    "superlatives",
+    "than"
+   ]
+  },
+  {
+   "id": "gr_a1_en_adj_003",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 30,
+   "title": {
+    "it": "Avverbi di frequenza: always prima del verbo principale",
+    "en": "Adverbs of frequency: always before the main verb"
+   },
+   "summary": {
+    "it": "always, usually, often, sometimes, never stanno prima del verbo principale, ma dopo 'be'.",
+    "en": "always, usually, often, sometimes, never go before the main verb but after 'be'."
+   },
+   "explanation": {
+    "it": "Gli avverbi di frequenza dicono quanto spesso accade qualcosa. La loro posizione in inglese è fissa: tra il soggetto e il verbo principale ('I always drink coffee'). Se il verbo è 'be', l'avverbio va dopo ('I am always tired'). In italiano 'sempre' o 'spesso' possono stare alla fine della frase o tra ausiliare e participio; in inglese no. 'Never' è già negativo, non aggiungere 'not'.",
+    "en": "Adverbs of frequency say how often something happens. Their position in English is fixed: between the subject and the main verb ('I always drink coffee'). If the verb is 'be', the adverb goes after ('I am always tired'). In Italian 'sempre' or 'spesso' can sit at the end or between auxiliary and participle; in English they cannot. 'Never' is already negative – adding 'not' is wrong."
+   },
+   "contrast": {
+    "it": "Italiano: 'sempre' spesso alla fine. Inglese: always/usually/often/sometimes/never fissi tra soggetto e verbo principale.",
+    "en": "Italian: 'sempre' often at the end. English: always/usually/often/sometimes/never sit between subject and main verb."
+   },
+   "examples": [
+    {
+     "l1": "Bevo sempre il caffè.",
+     "l2": "I always drink coffee.",
+     "hint": {
+      "it": "prima del verbo principale",
+      "en": "before the main verb"
+     }
+    },
+    {
+     "l1": "Sono sempre stanco.",
+     "l2": "I am always tired.",
+     "hint": {
+      "it": "dopo 'be'",
+      "en": "after 'be'"
+     }
+    },
+    {
+     "l1": "Lei non è mai in ritardo.",
+     "l2": "She is never late.",
+     "hint": {
+      "it": "'never' è già negativo",
+      "en": "'never' is already negative"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I drink always coffee.",
+    "correct": "I always drink coffee.",
+    "why": {
+     "it": "L'avverbio di frequenza sta tra soggetto e verbo, non dopo il verbo.",
+     "en": "The adverb of frequency sits between subject and main verb, not after it."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Inserisci 'often': 'She ___ reads books.'",
+     "en": "Insert 'often': 'She ___ reads books.'"
+    },
+    "solution": "often",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_en_syn_001"
+   ],
+   "tags": [
+    "adverbs_frequency",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_en_prp_001",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 10,
+   "title": {
+    "it": "in / on / at: luogo e tempo sono sistemi separati",
+    "en": "in / on / at: place and time are separate systems"
+   },
+   "summary": {
+    "it": "L'italiano usa 'a', 'in', 'su' in modo vario; l'inglese divide contenitore, superficie e punto.",
+    "en": "Italian uses 'a', 'in', 'su' in various ways; English splits container, surface and point."
+   },
+   "explanation": {
+    "it": "Per il luogo: 'in' per spazi chiusi e aree ('in the kitchen', 'in Italy'), 'on' per superfici ('on the table', 'on the wall'), 'at' per punti e luoghi specifici ('at school', 'at the bus stop'). Per il tempo: 'at' per le ore ('at 8 o'clock'), 'on' per i giorni ('on Monday'), 'in' per mesi, stagioni e anni ('in May', 'in winter', 'in 2026'). Le corrispondenze italiane non sono regolari: 'a scuola' è 'at school', 'di lunedì' è 'on Monday'.",
+    "en": "Place: 'in' for enclosed spaces and areas ('in the kitchen', 'in Italy'), 'on' for surfaces ('on the table', 'on the wall'), 'at' for points and meeting points ('at school', 'at the bus stop'). Time: 'at' with clock times ('at 8 o'clock'), 'on' with days ('on Monday'), 'in' with months, seasons and years ('in May', 'in winter', 'in 2026'). Italian does not map neatly: 'a scuola' is 'at school', 'di lunedì' is 'on Monday'."
+   },
+   "contrast": {
+    "it": "Italiano: a/in/su/di. Inglese: in = dentro, on = sopra, at = al punto; tre immagini diverse.",
+    "en": "Italian: a/in/su/di. English: in = inside, on = on top, at = at the point; three different pictures."
+   },
+   "examples": [
+    {
+     "l1": "Sono in cucina.",
+     "l2": "I am in the kitchen."
+    },
+    {
+     "l1": "Il libro è sul tavolo.",
+     "l2": "The book is on the table.",
+     "hint": {
+      "it": "superficie: on",
+      "en": "surface: on"
+     }
+    },
+    {
+     "l1": "Ci vediamo alle sette e mezza.",
+     "l2": "We meet at half past seven.",
+     "hint": {
+      "it": "ora: at",
+      "en": "clock time: at"
+     }
+    },
+    {
+     "l1": "Il mio compleanno è a marzo.",
+     "l2": "My birthday is in March.",
+     "hint": {
+      "it": "mese: in",
+      "en": "month: in"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I get up on 7 o'clock.",
+    "correct": "I get up at 7 o'clock.",
+    "why": {
+     "it": "Le ore vogliono sempre 'at', anche se l'italiano usa 'alle' (a + le).",
+     "en": "Clock times always take 'at', even though Italian uses 'alle'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Inserisci: 'My birthday is ___ March.'",
+     "en": "Fill in: 'My birthday is ___ March.'"
+    },
+    "solution": "in",
+    "accepted": []
+   },
+   "tags": [
+    "prepositions",
+    "place",
+    "time"
+   ]
+  },
+  {
+   "id": "gr_a1_en_prp_002",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 20,
+   "title": {
+    "it": "Direzione: 'a casa' senza preposizione, 'a Roma' = to Rome",
+    "en": "Direction: Italian 'a casa' needs no preposition in English"
+   },
+   "summary": {
+    "it": "L'italiano usa 'a' o 'da'; l'inglese usa quasi sempre 'to', tranne per 'home'.",
+    "en": "Italian uses 'a' or 'da'; English mostly uses 'to', but 'home' needs nothing."
+   },
+   "explanation": {
+    "it": "L'italiano usa 'a' per città e case ('vado a Roma', 'vado a casa') e 'da' per le persone ('vado da Marco'). L'inglese usa quasi sempre 'to': 'to Rome', 'to Marco's house', 'to school'. L'unica grande eccezione è 'home': la preposizione sparisce. 'Vado a casa' si traduce con 'I go home', mai 'I go to home'. 'Home' in inglese funziona come un avverbio di direzione.",
+    "en": "Italian uses 'a' for cities and home ('vado a Roma', 'vado a casa') and 'da' for people ('vado da Marco'). English almost always uses 'to': 'to Rome', 'to Marco's house', 'to school'. The one big exception is 'home': the preposition disappears. 'Vado a casa' translates to 'I go home', never 'I go to home'. 'Home' works as a direction adverb in English."
+   },
+   "contrast": {
+    "it": "Italiano: a/da a seconda della meta. Inglese: quasi sempre 'to'; solo 'home' contiene la direzione nella parola stessa.",
+    "en": "Italian: a/da vary by target. English: mostly 'to'; only 'home' contains the direction in the word itself."
+   },
+   "examples": [
+    {
+     "l1": "Vado a Milano.",
+     "l2": "I drive to Milan."
+    },
+    {
+     "l1": "Andiamo dal medico?",
+     "l2": "Shall we go to the doctor?"
+    },
+    {
+     "l1": "Adesso vado a casa.",
+     "l2": "I am going home now.",
+     "hint": {
+      "it": "niente 'to' prima di home",
+      "en": "no 'to' before home"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I go to home.",
+    "correct": "I go home.",
+    "why": {
+     "it": "'home' in inglese è un avverbio di direzione e non vuole 'to'.",
+     "en": "'home' is a direction adverb in English and does not take 'to'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Lei torna a casa alle cinque.'",
+     "en": "Translate: 'Lei torna a casa alle cinque.'"
+    },
+    "solution": "She comes home at five.",
+    "accepted": [
+     "She goes home at five."
+    ]
+   },
+   "tags": [
+    "prepositions",
+    "direction",
+    "home"
+   ]
+  }
+ ]
+}

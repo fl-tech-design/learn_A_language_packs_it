@@ -1,0 +1,1803 @@
+{
+ "schema_version": "2.0.0",
+ "content_version": "0.1.0",
+ "generated": "2026-12-19",
+ "framework": "CEFR",
+ "direction": {
+  "l1": "it",
+  "l2": "es"
+ },
+ "ui_languages": [
+  "it"
+ ],
+ "l1_variant": "it-IT",
+ "l2_variant": "es-ES",
+ "content_status": "draft",
+ "review": {
+  "status": "draft",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "sources": [
+   "CEFR A1 descriptors",
+   "DELE A1",
+   "SIELE",
+   "LanguageCert A1"
+  ]
+ },
+ "field_docs": {
+  "id": "stabil, eindeutig, nie wiederverwenden. Empfehlung: L2-Präfix, z. B. gr_a1_es_syn_001 (Fortschritts-Schlüssel)",
+  "level": "CEFR-Stufe, z. B. A1",
+  "category": "ID einer Kategorie aus categories",
+  "order": "Sortierung innerhalb der Kategorie, in 10er-Schritten",
+  "title": "UI-Titel, keyed by ui_languages",
+  "summary": "Ein Satz für die Listenansicht, keyed by ui_languages",
+  "explanation": "Ausführliche Erklärung, keyed by ui_languages",
+  "contrast": "Kernunterschied L1 - L2, keyed by ui_languages",
+  "examples": "Liste aus {l1, l2, hint?}; hint keyed by ui_languages",
+  "pitfall": "{wrong, correct, why}; wrong/correct in L2, why keyed by ui_languages",
+  "quick_check": "{task (ui_languages), solution (L2), accepted (L2, optional)}",
+  "prerequisites": "optional, IDs von Blöcken, die vorher gelesen sein sollten",
+  "exam_focus": "optional, Prüfungshinweis, keyed by ui_languages",
+  "tags": "freie Schlagworte für Filter/Suche"
+ },
+ "levels": [
+  "A1"
+ ],
+ "levels_info": [
+  {
+   "level": "A1",
+   "title": {
+    "it": "Primi passi",
+    "es": "Principiante"
+   },
+   "can_do": {
+    "it": "Capire e formare frasi semplici su se stessi e la vita quotidiana.",
+    "es": "Entender y formar frases sencillas sobre uno mismo y la vida cotidiana."
+   },
+   "exams": [
+    "DELE A1",
+    "SIELE",
+    "LanguageCert A1"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": "sentence_structure",
+   "order": 1,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Struttura della frase",
+    "es": "Estructura de la oración"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "verbs_tenses",
+   "order": 2,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Verbi e tempi",
+    "es": "Verbos y tiempos"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "be_and_have",
+   "order": 3,
+   "scope": "shared",
+   "parent": "verbs_tenses",
+   "title": {
+    "it": "Ser, estar e tener",
+    "es": "Ser, estar y tener"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "modal_verbs",
+   "order": 4,
+   "scope": "shared",
+   "parent": "verbs_tenses",
+   "title": {
+    "it": "Verbi modali",
+    "es": "Verbos modales"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "questions_negation",
+   "order": 5,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Domande e negazione",
+    "es": "Preguntas y negación"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "nouns_articles",
+   "order": 6,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Sostantivi e articoli",
+    "es": "Sustantivos y artículos"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "determiners_quantifiers",
+   "order": 7,
+   "scope": "shared",
+   "parent": "nouns_articles",
+   "title": {
+    "it": "Determinanti e quantificatori",
+    "es": "Determinantes y cuantificadores"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "pronouns",
+   "order": 8,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Pronomi",
+    "es": "Pronombres"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "adjectives_adverbs",
+   "order": 9,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Aggettivi e avverbi",
+    "es": "Adjetivos y adverbios"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "prepositions",
+   "order": 10,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "it": "Preposizioni",
+    "es": "Preposiciones"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "conjunctions",
+   "order": 11,
+   "scope": "shared",
+   "parent": "sentence_structure",
+   "title": {
+    "it": "Congiunzioni",
+    "es": "Conjunciones"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "l2_specifics",
+   "order": 12,
+   "scope": "es",
+   "parent": null,
+   "title": {
+    "it": "Particolarità dello spagnolo",
+    "es": "Particularidades del español"
+   },
+   "levels": [
+    "A1"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "gr_a1_es_syn_001",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 10,
+   "title": {
+    "it": "Omissione del soggetto",
+    "es": "Omisión del sujeto"
+   },
+   "summary": {
+    "it": "In spagnolo il soggetto si omette quasi sempre.",
+    "es": "En español el sujeto se omite casi siempre."
+   },
+   "explanation": {
+    "it": "L'italiano e lo spagnolo sono entrambe lingue 'pro-drop', ma in spagnolo l'omissione è ancora più sistematica. Non si dice 'Yo soy italiano', ma 'Soy italiano'. Il verbo contiene già l'informazione della persona.",
+    "es": "El italiano y el español son lenguas 'pro-drop', pero en español la omisión es aún más sistemática. No se dice 'Yo soy italiano', sino 'Soy italiano'. El verbo ya contiene la información de la persona."
+   },
+   "contrast": {
+    "it": "Italiano: soggetto spesso omesso, ma usato per enfasi. Spagnolo: soggetto omesso di default, usato solo per chiarire ambiguità o forte contrasto.",
+    "es": "Italiano: sujeto a menudo omitido, pero usado para énfasis. Español: sujeto omitido por defecto, usado solo para aclarar ambigüedades o fuerte contraste."
+   },
+   "examples": [
+    {
+     "l1": "Io mangio una mela.",
+     "l2": "Como una manzana.",
+     "hint": {
+      "it": "soggetto omesso",
+      "es": "sujeto omitido"
+     }
+    },
+    {
+     "l1": "Lei parla spagnolo.",
+     "l2": "Habla español."
+    },
+    {
+     "l1": "Noi siamo amici.",
+     "l2": "Somos amigos."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Yo hablo español todos los días.",
+    "correct": "Hablo español todos los días.",
+    "why": {
+     "it": "L'uso di 'yo' senza motivo di contrasto suona innaturale e ridondante.",
+     "es": "El uso de 'yo' sin motivo de contraste suena antinatural y redundante."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Beviamo acqua.'",
+     "es": "Traduce: 'Beviamo acqua.'"
+    },
+    "solution": "Bebemos agua.",
+    "accepted": [
+     "Nosotros bebemos agua."
+    ]
+   },
+   "tags": [
+    "pro_drop",
+    "subject",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_es_syn_002",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 20,
+   "title": {
+    "it": "C'è / Ci sono: 'hay'",
+    "es": "C'è / Ci sono: 'hay'"
+   },
+   "summary": {
+    "it": "Per l'esistenza si usa 'hay', che è invariabile.",
+    "es": "Para la existencia se usa 'hay', que es invariable."
+   },
+   "explanation": {
+    "it": "L'italiano usa 'c'è' per il singolare e 'ci sono' per il plurale. Lo spagnolo usa un'unica forma per entrambi: 'hay'. Deriva dal verbo 'haber' e non cambia mai, indipendentemente da ciò che segue.",
+    "es": "El italiano usa 'c'è' para el singular y 'ci sono' para el plural. El español usa una única forma para ambos: 'hay'. Proviene del verbo 'haber' y nunca cambia, independientemente de lo que siga."
+   },
+   "contrast": {
+    "it": "Italiano: c'è (sing.) / ci sono (plur.). Spagnolo: hay per entrambi.",
+    "es": "Italiano: c'è (sing.) / ci sono (plur.). Español: hay para ambos."
+   },
+   "examples": [
+    {
+     "l1": "C'è un libro.",
+     "l2": "Hay un libro.",
+     "hint": {
+      "it": "singolare",
+      "es": "singular"
+     }
+    },
+    {
+     "l1": "Ci sono due macchine.",
+     "l2": "Hay dos coches.",
+     "hint": {
+      "it": "plurale: stesso 'hay'",
+      "es": "plural: mismo 'hay'"
+     }
+    },
+    {
+     "l1": "Non c'è tempo.",
+     "l2": "No hay tiempo."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Han dos coches en la calle.",
+    "correct": "Hay dos coches en la calle.",
+    "why": {
+     "it": "Al presente, 'haber' impersonale è sempre 'hay', mai 'han'.",
+     "es": "En presente, 'haber' impersonal es siempre 'hay', nunca 'han'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Ci sono tre gatti.'",
+     "es": "Traduce: 'Ci sono tre gatti.'"
+    },
+    "solution": "Hay tres gatos.",
+    "accepted": []
+   },
+   "tags": [
+    "hay",
+    "existential",
+    "haber"
+   ],
+   "prerequisites": [
+    "gr_a1_es_syn_001"
+   ]
+  },
+  {
+   "id": "gr_a1_es_syn_003",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 30,
+   "title": {
+    "it": "Imperativo: tú vs usted",
+    "es": "Imperativo: tú vs usted"
+   },
+   "summary": {
+    "it": "L'imperativo cambia a seconda della formalità e ha una forma negativa speciale.",
+    "es": "El imperativo cambia según la formalidad y tiene una forma negativa especial."
+   },
+   "explanation": {
+    "it": "In spagnolo, l'imperativo affermativo per 'tú' ha una forma propria (es. 'habla', 'come'), mentre per 'usted' si usa il congiuntivo ('hable', 'coma'). Attenzione: l'imperativo negativo per 'tú' usa SEMPRE il congiuntivo ('no hables', 'no comas').",
+    "es": "En español, el imperativo afirmativo para 'tú' tiene una forma propia (ej. 'habla', 'come'), mientras que para 'usted' se usa el subjuntivo ('hable', 'coma'). Atención: el imperativo negativo para 'tú' usa SIEMPRE el subjuntivo ('no hables', 'no comas')."
+   },
+   "contrast": {
+    "it": "Italiano: 'parla' (tu), 'parli' (Lei). Spagnolo: 'habla' (tú), 'hable' (usted), 'no hables' (tú neg.).",
+    "es": "Italiano: 'parla' (tu), 'parli' (Lei). Español: 'habla' (tú), 'hable' (usted), 'no hables' (tú neg.)."
+   },
+   "examples": [
+    {
+     "l1": "Parla più forte! (a un amico)",
+     "l2": "¡Habla más alto!"
+    },
+    {
+     "l1": "Mi scusi, dov'è il bagno? (formale)",
+     "l2": "Disculpe, ¿dónde está el baño?"
+    },
+    {
+     "l1": "Non fumare qui.",
+     "l2": "No fumes aquí.",
+     "hint": {
+      "it": "negativo: congiuntivo",
+      "es": "negativo: subjuntivo"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "No habla en clase.",
+    "correct": "No hables en clase.",
+    "why": {
+     "it": "Il negativo di 'tú' richiede la desinenza -s del congiuntivo ('no hables').",
+     "es": "El negativo de 'tú' requiere la terminación -s del subjuntivo ('no hables')."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci (a un amico): 'Non mangiare questo.'",
+     "es": "Traduce (a un amigo): 'Non mangiare questo.'"
+    },
+    "solution": "No comas esto.",
+    "accepted": []
+   },
+   "tags": [
+    "imperative",
+    "tú_usted",
+    "subjunctive"
+   ]
+  },
+  {
+   "id": "gr_a1_es_con_001",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 10,
+   "title": {
+    "it": "y, pero, o, porque",
+    "es": "y, pero, o, porque"
+   },
+   "summary": {
+    "it": "Le congiunzioni base non cambiano l'ordine della frase, ma attenzione a 'y' che diventa 'e'.",
+    "es": "Las conjunciones básicas no cambian el orden de la frase, pero atención a 'y' que se convierte en 'e'."
+   },
+   "explanation": {
+    "it": "Le congiunzioni spagnole 'y' (e), 'pero' (ma), 'o' (o) e 'porque' (perché) funzionano come in italiano. La parola 'porque' non manda il verbo alla fine come in tedesco, ma mantiene l'ordine SVO. Regola fonetica: 'y' diventa 'e' davanti a parole che iniziano con il suono 'i' o 'hi' (es. 'e italiano').",
+    "es": "Las conjunciones españolas 'y' (e), 'pero' (ma), 'o' (o) y 'porque' (porque) funcionan como en italiano. La palabra 'porque' no envía el verbo al final, sino que mantiene el orden SVO. Regla fonética: 'y' se convierte en 'e' delante de palabras que empiezan con sonido 'i' o 'hi' (ej. 'e italiano')."
+   },
+   "contrast": {
+    "it": "Italiano: e, ma, o, perché. Spagnolo: y (e davanti a i), pero, o (u davanti a o), porque.",
+    "es": "Italiano: e, ma, o, perché. Español: y (e ante i), pero, o (u ante o), porque."
+   },
+   "examples": [
+    {
+     "l1": "Parlo inglese e italiano.",
+     "l2": "Hablo inglés e italiano.",
+     "hint": {
+      "it": "y diventa e",
+      "es": "y se vuelve e"
+     }
+    },
+    {
+     "l1": "Sono stanco ma felice.",
+     "l2": "Estoy cansado pero feliz."
+    },
+    {
+     "l1": "Imparo perché mi piace.",
+     "l2": "Aprendo porque me gusta."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Hablo inglés y italiano.",
+    "correct": "Hablo inglés e italiano.",
+    "why": {
+     "it": "Per evitare il doppio suono 'i', 'y' cambia in 'e' davanti a 'italiano'.",
+     "es": "Para evitar el doble sonido 'i', 'y' cambia a 'e' delante de 'italiano'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Donne o uomini.'",
+     "es": "Traduce: 'Donne o uomini.'"
+    },
+    "solution": "Mujeres u hombres.",
+    "accepted": []
+   },
+   "tags": [
+    "conjunctions",
+    "phonetics",
+    "word_order"
+   ],
+   "prerequisites": [
+    "gr_a1_es_syn_001"
+   ]
+  },
+  {
+   "id": "gr_a1_es_vrb_001",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 10,
+   "title": {
+    "it": "Presente: -ar, -er, -ir",
+    "es": "Presente: -ar, -er, -ir"
+   },
+   "summary": {
+    "it": "Tre coniugazioni regolari, molto simili all'italiano ma con la 1ª persona in -o.",
+    "es": "Tres conjugaciones regulares, muy similares al italiano pero con la 1ª persona en -o."
+   },
+   "explanation": {
+    "it": "Il presente spagnolo si divide in tre gruppi: -ar (hablar), -er (comer), -ir (vivir). Le desinenze sono molto simili all'italiano, ma la prima persona singolare finisce sempre in -o (hablo, como, vivo) e la seconda in -s (hablas, comes, vives). La terza persona plurale usa -n (hablan, comen, viven), non -no come in italiano.",
+    "es": "El presente español se divide en tres grupos: -ar (hablar), -er (comer), -ir (vivir). Las terminaciones son muy similares al italiano, pero la primera persona del singular termina siempre en -o (hablo, como, vivo) y la segunda en -s (hablas, comes, vives). La tercera persona del plural usa -n (hablan, comen, viven), no -no como en italiano."
+   },
+   "contrast": {
+    "it": "Italiano: parlo, parli, parlano. Spagnolo: hablo, hablas, hablan.",
+    "es": "Italiano: parlo, parli, parlano. Español: hablo, hablas, hablan."
+   },
+   "examples": [
+    {
+     "l1": "Io lavoro molto.",
+     "l2": "Trabajo mucho."
+    },
+    {
+     "l1": "Loro vivono a Madrid.",
+     "l2": "Viven en Madrid.",
+     "hint": {
+      "it": "3ª plurale: -n",
+      "es": "3ª plural: -n"
+     }
+    },
+    {
+     "l1": "Noi beviamo caffè.",
+     "l2": "Bebemos café."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ellos hablan italiano.",
+    "correct": "Ellos hablan italiano.",
+    "why": {
+     "it": "Attento: in italiano è 'parlano', in spagnolo è 'hablan' (senza la o finale).",
+     "es": "Atención: en italiano es 'parlano', en español es 'hablan' (sin la o final)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Coniuga: 'Nosotros ___ (comer) pizza.'",
+     "es": "Conjuga: 'Nosotros ___ (comer) pizza.'"
+    },
+    "solution": "comemos",
+    "accepted": []
+   },
+   "tags": [
+    "present_simple",
+    "regular_verbs",
+    "conjugation"
+   ]
+  },
+  {
+   "id": "gr_a1_es_vrb_002",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 20,
+   "title": {
+    "it": "Futuro con 'ir a + infinito'",
+    "es": "Futuro con 'ir a + infinito'"
+   },
+   "summary": {
+    "it": "Per il futuro prossimo si usa 'ir a' + infinito, come 'andare a' in italiano.",
+    "es": "Para el futuro próximo se usa 'ir a' + infinitivo, como 'andare a' en italiano."
+   },
+   "explanation": {
+    "it": "Invece di coniugare il futuro semplice, nello spagnolo parlato si usa quasi sempre la perifrasi 'ir a + infinito' (voy a hablar, vas a comer). Il verbo 'ir' è irregolare (voy, vas, va, vamos, vais, van). La struttura è identica all'italiano 'vado a parlare'.",
+    "es": "En lugar de conjugar el futuro simple, en el español hablado se usa casi siempre la perífrasis 'ir a + infinitivo' (voy a hablar, vas a comer). El verbo 'ir' es irregular (voy, vas, va, vamos, vais, van). La estructura es idéntica al italiano 'vado a parlare'."
+   },
+   "contrast": {
+    "it": "Italiano: vado a mangiare. Spagnolo: voy a comer.",
+    "es": "Italiano: vado a mangiare. Español: voy a comer."
+   },
+   "examples": [
+    {
+     "l1": "Domani vado a studiare.",
+     "l2": "Mañana voy a estudiar."
+    },
+    {
+     "l1": "Cosa facciamo stasera?",
+     "l2": "¿Qué vamos a hacer esta noche?"
+    },
+    {
+     "l1": "Loro compreranno (comprano) una casa.",
+     "l2": "Van a comprar una casa.",
+     "hint": {
+      "it": "3ª plurale di ir: van",
+      "es": "3ª plural de ir: van"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Voy a como una pizza.",
+    "correct": "Voy a comer una pizza.",
+    "why": {
+     "it": "Dopo 'a' il verbo deve essere all'infinito, non coniugato.",
+     "es": "Después de 'a' el verbo debe estar en infinitivo, no conjugado."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Vado a leggere un libro.'",
+     "es": "Traduce: 'Vado a leggere un libro.'"
+    },
+    "solution": "Voy a leer un libro.",
+    "accepted": []
+   },
+   "tags": [
+    "future",
+    "ir_a",
+    "periphrasis"
+   ],
+   "prerequisites": [
+    "gr_a1_es_vrb_001"
+   ]
+  },
+  {
+   "id": "gr_a1_es_vrb_003",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 30,
+   "title": {
+    "it": "Verbi riflessivi e 'llamarse'",
+    "es": "Verbos reflexivos y 'llamarse'"
+   },
+   "summary": {
+    "it": "I pronomi riflessivi sono simili, ma 'chiamarsi' si usa per presentarsi.",
+    "es": "Los pronombres reflexivos son similares, pero 'llamarse' se usa para presentarse."
+   },
+   "explanation": {
+    "it": "I verbi riflessivi spagnoli usano i pronomi me, te, se, nos, os, se. La posizione è prima del verbo coniugato (me levanto) o attaccata all'infinito (voy a levantarme). Per dire 'Mi chiamo Marco', lo spagnolo usa il riflessivo 'llamarse': 'Me llamo Marco', letteralmente 'mi chiamo'.",
+    "es": "Los verbos reflexivos españoles usan los pronombres me, te, se, nos, os, se. La posición es antes del verbo conjugado (me levanto) o pegada al infinitivo (voy a levantarme). Para decir 'Mi chiamo Marco', el español usa el reflexivo 'llamarse': 'Me llamo Marco', literalmente 'me llamo'."
+   },
+   "contrast": {
+    "it": "Italiano: mi lavo, ti lavi. Spagnolo: me lavo, te lavas. Presentazione: Mi chiamo -> Me llamo.",
+    "es": "Italiano: mi lavo, ti lavi. Español: me lavo, te lavas. Presentación: Mi chiamo -> Me llamo."
+   },
+   "examples": [
+    {
+     "l1": "Mi alzo alle otto.",
+     "l2": "Me levanto a las ocho."
+    },
+    {
+     "l1": "Come ti chiami?",
+     "l2": "¿Cómo te llamas?",
+     "hint": {
+      "it": "presentarsi",
+      "es": "presentarse"
+     }
+    },
+    {
+     "l1": "Ci divertiamo molto.",
+     "l2": "Nos divertimos mucho."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Yo llamo me Carlos.",
+    "correct": "Me llamo Carlos.",
+    "why": {
+     "it": "Il pronome riflessivo precede sempre il verbo coniugato.",
+     "es": "El pronombre reflexivo siempre precede al verbo conjugado."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Si lava le mani.'",
+     "es": "Traduce: 'Si lava le mani.'"
+    },
+    "solution": "Se lava las manos.",
+    "accepted": []
+   },
+   "tags": [
+    "reflexive_verbs",
+    "llamarse",
+    "pronouns"
+   ]
+  },
+  {
+   "id": "gr_a1_es_bhv_001",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 10,
+   "title": {
+    "it": "Ser vs Estar: identità o stato?",
+    "es": "Ser vs Estar: ¿identidad o estado?"
+   },
+   "summary": {
+    "it": "Lo spagnolo ha due verbi per 'essere': ser per le caratteristiche permanenti, estar per gli stati temporanei e la posizione.",
+    "es": "El español tiene dos verbos para 'essere': ser para características permanentes, estar para estados temporales y ubicación."
+   },
+   "explanation": {
+    "it": "L'italiano usa solo 'essere'. Lo spagnolo divide il concetto: 'ser' si usa per identità, nazionalità, professione e ora (Soy italiano, Es médico). 'Estar' si usa per stati d'animo, condizioni fisiche temporanee e posizione geografica (Estoy cansado, Roma está en Italia).",
+    "es": "El italiano usa solo 'essere'. El español divide el concepto: 'ser' se usa para identidad, nacionalidad, profesión y hora (Soy italiano, Es médico). 'Estar' se usa para estados de ánimo, condiciones físicas temporales y ubicación geográfica (Estoy cansado, Roma está en Italia)."
+   },
+   "contrast": {
+    "it": "Italiano: Sono stanco / Sono italiano. Spagnolo: Estoy cansado (stato) / Soy italiano (identità).",
+    "es": "Italiano: Sono stanco / Sono italiano. Español: Estoy cansado (estado) / Soy italiano (identidad)."
+   },
+   "examples": [
+    {
+     "l1": "Sono felice oggi.",
+     "l2": "Estoy feliz hoy.",
+     "hint": {
+      "it": "stato temporaneo",
+      "es": "estado temporal"
+     }
+    },
+    {
+     "l1": "Sono un professore.",
+     "l2": "Soy profesor.",
+     "hint": {
+      "it": "professione",
+      "es": "profesión"
+     }
+    },
+    {
+     "l1": "Milano è in Italia.",
+     "l2": "Milán está en Italia.",
+     "hint": {
+      "it": "posizione",
+      "es": "ubicación"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Soy cansado.",
+    "correct": "Estoy cansado.",
+    "why": {
+     "it": "La stanchezza è uno stato temporaneo, richiede 'estar'.",
+     "es": "El cansancio es un estado temporal, requiere 'estar'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Lei è alta.' (caratteristica)",
+     "es": "Traduce: 'Lei è alta.' (característica)"
+    },
+    "solution": "Es alta.",
+    "accepted": [
+     "Ella es alta."
+    ]
+   },
+   "tags": [
+    "ser",
+    "estar",
+    "copula"
+   ],
+   "exam_focus": {
+    "it": "La distinzione ser/estar è un classico degli esami A1.",
+    "es": "La distinción ser/estar es un clásico de los exámenes A1."
+   }
+  },
+  {
+   "id": "gr_a1_es_bhv_002",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 20,
+   "title": {
+    "it": "Tener per età e sensazioni fisiche",
+    "es": "Tener para edad y sensaciones físicas"
+   },
+   "summary": {
+    "it": "In spagnolo si 'ha' l'età e si 'ha' fame, non si 'è' anziani o affamati.",
+    "es": "En español se 'tiene' la edad y se 'tiene' hambre, no se 'es' viejo o hambriento."
+   },
+   "explanation": {
+    "it": "Mentre l'italiano usa 'essere' per l'età ('Ho 20 anni' - eccezione in it., ma 'Sono vecchio') e per alcune sensazioni, lo spagnolo usa sistematicamente 'tener' (avere) per l'età (Tengo 20 años), la fame (Tengo hambre), la sete (Tengo sed), il freddo (Tengo frío) e la paura (Tengo miedo).",
+    "es": "Mientras el italiano usa 'essere' o 'avere' de forma mixta, el español usa sistemáticamente 'tener' para la edad (Tengo 20 años), el hambre (Tengo hambre), la sed (Tengo sed), el frío (Tengo frío) y el miedo (Tengo miedo)."
+   },
+   "contrast": {
+    "it": "Italiano: Ho fame / Ho 20 anni. Spagnolo: Tengo hambre / Tengo 20 años. (Mai 'Soy 20 años').",
+    "es": "Italiano: Ho fame / Ho 20 anni. Español: Tengo hambre / Tengo 20 años. (Nunca 'Soy 20 años')."
+   },
+   "examples": [
+    {
+     "l1": "Ho vent'anni.",
+     "l2": "Tengo veinte años."
+    },
+    {
+     "l1": "Hai freddo?",
+     "l2": "¿Tienes frío?"
+    },
+    {
+     "l1": "Ho molta paura.",
+     "l2": "Tengo mucho miedo."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Soy veinte años.",
+    "correct": "Tengo veinte años.",
+    "why": {
+     "it": "L'età si esprime sempre con il verbo 'tener' (avere).",
+     "es": "La edad se expresa siempre con el verbo 'tener'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Ho sete.'",
+     "es": "Traduce: 'Ho sete.'"
+    },
+    "solution": "Tengo sed.",
+    "accepted": []
+   },
+   "tags": [
+    "tener",
+    "age",
+    "sensations"
+   ],
+   "prerequisites": [
+    "gr_a1_es_bhv_001"
+   ]
+  },
+  {
+   "id": "gr_a1_es_mdl_001",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 10,
+   "title": {
+    "it": "Poder, querer, deber",
+    "es": "Poder, querer, deber"
+   },
+   "summary": {
+    "it": "I modali spagnoli sono seguiti dall'infinito senza preposizioni.",
+    "es": "Los modales españoles van seguidos de infinitivo sin preposiciones."
+   },
+   "explanation": {
+    "it": "I verbi modali 'poder' (potere), 'querer' (volere) e 'deber' (dovere) sono irregolari al presente (puedo, quiero, debo). A differenza dell'italiano che a volte usa 'di' o 'a', in spagnolo il modale è seguito DIRETTAMENTE dall'infinito: 'Quiero comer', 'Puedo ayudarte'.",
+    "es": "Los verbos modales 'poder' (potere), 'querer' (volere) y 'deber' (dovere) son irregulares en presente (puedo, quiero, debo). A diferencia del italiano, en español el modal va seguido DIRECTAMENTE por el infinitivo: 'Quiero comer', 'Puedo ayudarte'."
+   },
+   "contrast": {
+    "it": "Italiano: Voglio mangiare / Posso aiutarti. Spagnolo: Quiero comer / Puedo ayudarte.",
+    "es": "Italiano: Voglio mangiare / Posso aiutarti. Español: Quiero comer / Puedo ayudarte."
+   },
+   "examples": [
+    {
+     "l1": "Posso entrare?",
+     "l2": "¿Puedo entrar?"
+    },
+    {
+     "l1": "Voglio un caffè.",
+     "l2": "Quiero un café."
+    },
+    {
+     "l1": "Devi studiare di più.",
+     "l2": "Debes estudiar más."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Quiero a comer pizza.",
+    "correct": "Quiero comer pizza.",
+    "why": {
+     "it": "Nessuna preposizione 'a' tra il modale e l'infinito.",
+     "es": "Ninguna preposición 'a' entre el modal y el infinitivo."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Devo andare.'",
+     "es": "Traduce: 'Devo andare.'"
+    },
+    "solution": "Debo ir.",
+    "accepted": [
+     "Tengo que ir."
+    ]
+   },
+   "tags": [
+    "modal_verbs",
+    "poder",
+    "querer",
+    "deber"
+   ]
+  },
+  {
+   "id": "gr_a1_es_mdl_002",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 20,
+   "title": {
+    "it": "Hay que + infinito: obbligo impersonale",
+    "es": "Hay que + infinitivo: obligación impersonale"
+   },
+   "summary": {
+    "it": "Per dire 'bisogna' si usa 'hay que', senza soggetto.",
+    "es": "Para decir 'bisogna' se usa 'hay que', sin sujeto."
+   },
+   "explanation": {
+    "it": "L'italiano usa 'bisogna' o 'si deve'. Lo spagnolo usa la formula fissa 'hay que' seguita dall'infinito per esprimere un obbligo generale o impersonale. Non c'è un soggetto: 'Hay que trabajar' (Bisogna lavorare). Se l'obbligo è personale, si usa 'tener que' (Tengo que trabajar).",
+    "es": "El italiano usa 'bisogna' o 'si deve'. El español usa la fórmula fija 'hay que' seguida de infinitivo para expresar una obligación general o impersonal. No hay sujeto: 'Hay que trabajar'. Si la obligación es personal, se usa 'tener que' (Tengo que trabajar)."
+   },
+   "contrast": {
+    "it": "Italiano: Bisogna studiare. Spagnolo: Hay que estudiar. / Io devo: Tengo que estudiar.",
+    "es": "Italiano: Bisogna studiare. Español: Hay que estudiar. / Yo debo: Tengo que estudiar."
+   },
+   "examples": [
+    {
+     "l1": "Bisogna pagare in contanti.",
+     "l2": "Hay que pagar en efectivo."
+    },
+    {
+     "l1": "Bisogna dormire otto ore.",
+     "l2": "Hay que dormir ocho horas."
+    },
+    {
+     "l1": "Devo andare a casa.",
+     "l2": "Tengo que ir a casa.",
+     "hint": {
+      "it": "obbligo personale",
+      "es": "obligación personal"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Hay que trabajamos mucho.",
+    "correct": "Hay que trabajar mucho.",
+    "why": {
+     "it": "Dopo 'hay que' il verbo va obbligatoriamente all'infinito.",
+     "es": "Después de 'hay que' el verbo va obligatoriamente en infinitivo."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Bisogna ascoltare.'",
+     "es": "Traduce: 'Bisogna ascoltare.'"
+    },
+    "solution": "Hay que escuchar.",
+    "accepted": []
+   },
+   "tags": [
+    "hay_que",
+    "impersonal",
+    "obligation"
+   ],
+   "prerequisites": [
+    "gr_a1_es_syn_002"
+   ]
+  },
+  {
+   "id": "gr_a1_es_qst_001",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 10,
+   "title": {
+    "it": "Domande e i segni ¿ ?",
+    "es": "Preguntas y los signos ¿ ?"
+   },
+   "summary": {
+    "it": "Lo spagnolo usa il punto interrogativo invertito all'inizio e non richiede sempre l'inversione soggetto-verbo.",
+    "es": "El español usa el signo de interrogación invertido al principio y no requiere siempre la inversión sujeto-verbo."
+   },
+   "explanation": {
+    "it": "Ogni domanda in spagnolo deve iniziare con '¿' e finire con '?'. Per le domande sì/no, spesso basta cambiare l'intonazione mantenendo l'ordine della frase affermativa: '¿Tú hablas inglés?'. Non è obbligatorio invertire soggetto e verbo come in italiano o inglese.",
+    "es": "Cada pregunta en español debe empezar con '¿' y terminar con '?'. Para las preguntas de sí/no, a menudo basta con cambiar la entonación manteniendo el orden de la frase afirmativa: '¿Tú hablas inglés?'. No es obligatorio invertir sujeto y verbo como en italiano o inglés."
+   },
+   "contrast": {
+    "it": "Italiano: Parli inglese? Spagnolo: ¿Hablas inglés? / ¿Tú hablas inglés?",
+    "es": "Italiano: Parli inglese? Español: ¿Hablas inglés? / ¿Tú hablas inglés?"
+   },
+   "examples": [
+    {
+     "l1": "Ti piace la pizza?",
+     "l2": "¿Te gusta la pizza?"
+    },
+    {
+     "l1": "Dove vivi?",
+     "l2": "¿Dónde vives?",
+     "hint": {
+      "it": "W-Frage",
+      "es": "Pregunta con Wh-"
+     }
+    },
+    {
+     "l1": "Loro vengono?",
+     "l2": "¿Ellos vienen?"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Donde vives?",
+    "correct": "¿Dónde vives?",
+    "why": {
+     "it": "Manca il punto interrogativo invertito '¿' all'inizio.",
+     "es": "Falta el signo de interrogación invertido '¿' al principio."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Cosa bevi?'",
+     "es": "Traduce: 'Cosa bevi?'"
+    },
+    "solution": "¿Qué bebes?",
+    "accepted": []
+   },
+   "tags": [
+    "questions",
+    "orthography",
+    "intonation"
+   ]
+  },
+  {
+   "id": "gr_a1_es_qst_002",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 20,
+   "title": {
+    "it": "Negazione e doppia negazione",
+    "es": "Negación y doble negación"
+   },
+   "summary": {
+    "it": "Il 'no' precede il verbo e la doppia negazione è obbligatoria e corretta.",
+    "es": "El 'no' precede al verbo y la doble negación es obligatoria y correcta."
+   },
+   "explanation": {
+    "it": "Per negare, si mette 'no' prima del verbo: 'No hablo'. Se ci sono pronomi negativi (nada, nadie, nunca) dopo il verbo, il 'no' iniziale è comunque OBBLIGATORIO, creando una doppia negazione corretta: 'No veo a nadie' (Non vedo nessuno), 'No hago nada' (Non faccio niente).",
+    "es": "Para negar, se pone 'no' antes del verbo: 'No hablo'. Si hay pronombres negativos (nada, nadie, nunca) después del verbo, el 'no' inicial es de todos modos OBLIGATORIO, creando una doble negación correcta: 'No veo a nadie', 'No hago nada'."
+   },
+   "contrast": {
+    "it": "Italiano: Non vedo nessuno. Spagnolo: No veo a nadie. (doppia negazione standard).",
+    "es": "Italiano: Non vedo nessuno. Español: No veo a nadie. (doble negación estándar)."
+   },
+   "examples": [
+    {
+     "l1": "Non ho tempo.",
+     "l2": "No tengo tiempo."
+    },
+    {
+     "l1": "Non mangio mai carne.",
+     "l2": "No como nunca carne.",
+     "hint": {
+      "it": "doppia negazione",
+      "es": "doble negación"
+     }
+    },
+    {
+     "l1": "Non c'è nessuno.",
+     "l2": "No hay nadie."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Veo a nadie.",
+    "correct": "No veo a nadie.",
+    "why": {
+     "it": "Se il pronome negativo segue il verbo, devi aggiungere 'no' prima del verbo.",
+     "es": "Si el pronombre negativo sigue al verbo, debes añadir 'no' antes del verbo."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Non so niente.'",
+     "es": "Traduce: 'Non so niente.'"
+    },
+    "solution": "No sé nada.",
+    "accepted": []
+   },
+   "tags": [
+    "negation",
+    "double_negation",
+    "no"
+   ],
+   "prerequisites": [
+    "gr_a1_es_qst_001"
+   ]
+  },
+  {
+   "id": "gr_a1_es_nou_001",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 10,
+   "title": {
+    "it": "Articoli e genere",
+    "es": "Artículos y género"
+   },
+   "summary": {
+    "it": "Il maschile plurale misto usa l'articolo maschile, come in italiano.",
+    "es": "El masculino plural mixto usa el artículo masculino, como en italiano."
+   },
+   "explanation": {
+    "it": "Lo spagnolo ha quattro articoli determinativi: el, la, los, las. I sostantivi che finiscono in -o sono generalmente maschili (el libro), quelli in -a femminili (la casa). Attenzione alle eccezioni greche come 'el mapa' o 'el problema'. Quando c'è un gruppo misto di maschi e femmine, si usa il maschile plurale: 'los padres' (i genitori: padre e madre).",
+    "es": "El español tiene cuatro artículos determinados: el, la, los, las. Los sustantivos que terminan en -o son generalmente masculinos (el libro), los en -a femeninos (la casa). Atención a las excepciones como 'el mapa' o 'el problema'. Cuando hay un grupo mixto, se usa el masculino plural: 'los padres' (padre y madre)."
+   },
+   "contrast": {
+    "it": "Italiano: il, lo, la, i, gli, le. Spagnolo: el, la, los, las (molto più semplice!).",
+    "es": "Italiano: il, lo, la, i, gli, le. Español: el, la, los, las (¡mucho más simple!)."
+   },
+   "examples": [
+    {
+     "l1": "Il libro e la penna.",
+     "l2": "El libro y la pluma."
+    },
+    {
+     "l1": "I problemi sono difficili.",
+     "l2": "Los problemas son difíciles.",
+     "hint": {
+      "it": "eccezione: el problema",
+      "es": "excepción: el problema"
+     }
+    },
+    {
+     "l1": "Le ragazze e i ragazzi.",
+     "l2": "Los chicos y chicas."
+    }
+   ],
+   "pitfall": {
+    "wrong": "La problema es grande.",
+    "correct": "El problema es grande.",
+    "why": {
+     "it": "Le parole greche in -ma sono maschili in spagnolo (el problema, el tema).",
+     "es": "Las palabras griegas en -ma son masculinas en español (el problema, el tema)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Metti l'articolo: '___ mapa de España.'",
+     "es": "Pon el artículo: '___ mapa de España.'"
+    },
+    "solution": "El",
+    "accepted": []
+   },
+   "tags": [
+    "articles",
+    "gender",
+    "exceptions"
+   ]
+  },
+  {
+   "id": "gr_a1_es_nou_002",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 20,
+   "title": {
+    "it": "Il plurale in -s",
+    "es": "El plural en -s"
+   },
+   "summary": {
+    "it": "Tutti i plurali spagnoli si formano aggiungendo -s o -es.",
+    "es": "Todos los plurales españoles se forman añadiendo -s o -es."
+   },
+   "explanation": {
+    "it": "A differenza dell'italiano che cambia la vocale finale (-o -> -i, -a -> -e), lo spagnolo aggiunge sempre una 's'. Se la parola finisce per vocale, si aggiunge -s (libro -> libros, casa -> casas). Se finisce per consonante, si aggiunge -es (ciudad -> ciudades, profesor -> profesores).",
+    "es": "A diferencia del italiano que cambia la vocal final, el español añade siempre una 's'. Si la palabra termina en vocal, se añade -s (libro -> libros, casa -> casas). Si termina en consonante, se añade -es (ciudad -> ciudades, profesor -> profesores)."
+   },
+   "contrast": {
+    "it": "Italiano: libro -> libri. Spagnolo: libro -> libros.",
+    "es": "Italiano: libro -> libri. Español: libro -> libros."
+   },
+   "examples": [
+    {
+     "l1": "Una mela, due mele.",
+     "l2": "Una manzana, dos manzanas."
+    },
+    {
+     "l1": "Il professore, i professori.",
+     "l2": "El profesor, los profesores.",
+     "hint": {
+      "it": "consonante: -es",
+      "es": "consonante: -es"
+     }
+    },
+    {
+     "l1": "L'albero, gli alberi.",
+     "l2": "El árbol, los árboles."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Dos profesors.",
+    "correct": "Dos profesores.",
+    "why": {
+     "it": "Le parole che finiscono in consonante prendono '-es', non solo '-s'.",
+     "es": "Las palabras que terminan en consonante llevan '-es', no solo '-s'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Fai il plurale: 'la ciudad -> las ___'",
+     "es": "Haz el plural: 'la ciudad -> las ___'"
+    },
+    "solution": "ciudades",
+    "accepted": []
+   },
+   "tags": [
+    "plurals",
+    "morphology",
+    "nouns"
+   ],
+   "prerequisites": [
+    "gr_a1_es_nou_001"
+   ]
+  },
+  {
+   "id": "gr_a1_es_det_001",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 10,
+   "title": {
+    "it": "mucho e poco: invariabili come avverbi",
+    "es": "mucho e poco: invariables como adverbios"
+   },
+   "summary": {
+    "it": "Come in italiano, concordano con il nome se aggettivi, ma non come avverbi.",
+    "es": "Como en italiano, concuerdan con el nombre si son adjetivos, pero no como adverbios."
+   },
+   "explanation": {
+    "it": "Quando 'mucho' e 'poco' modificano un sostantivo, concordano in genere e numero (muchos libros, mucha agua). Ma quando modificano un verbo (avverbi), sono INVARIABILI: 'Trabajo mucho' (Lavoro molto), non 'Trabajo muchos'. Questo è un errore comune per chi parla italiano, dove a volte l'uso avverbiale è simile, ma in spagnolo è rigidamente invariabile.",
+    "es": "Cuando 'mucho' e 'poco' modifican un sustantivo, concuerdan en género y número (muchos libros, mucha agua). Pero cuando modifican un verbo (adverbios), son INVARIABLES: 'Trabajo mucho', no 'Trabajo muchos'. Esto es un error común."
+   },
+   "contrast": {
+    "it": "Italiano: mangio molto. Spagnolo: como mucho. (Mai 'como muchos').",
+    "es": "Italiano: mangio molto. Español: como mucho. (Nunca 'como muchos')."
+   },
+   "examples": [
+    {
+     "l1": "Ho molti amici.",
+     "l2": "Tengo muchos amigos."
+    },
+    {
+     "l1": "Studio molto.",
+     "l2": "Estudio mucho.",
+     "hint": {
+      "it": "avverbio invariabile",
+      "es": "adverbio invariable"
+     }
+    },
+    {
+     "l1": "C'è poca acqua.",
+     "l2": "Hay poca agua."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Duermo muchas.",
+    "correct": "Duermo mucho.",
+    "why": {
+     "it": "Come avverbio, 'mucho' non prende mai la desinenza plurale.",
+     "es": "Como adverbio, 'mucho' nunca lleva la terminación plural."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Parlo poco.'",
+     "es": "Traduce: 'Parlo poco.'"
+    },
+    "solution": "Hablo poco.",
+    "accepted": []
+   },
+   "tags": [
+    "quantifiers",
+    "mucho",
+    "adverbs"
+   ]
+  },
+  {
+   "id": "gr_a1_es_det_002",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 20,
+   "title": {
+    "it": "Apocope: algún e ningún",
+    "es": "Apócope: algún e ningún"
+   },
+   "summary": {
+    "it": "Alguno e ninguno perdono la 'o' davanti a sostantivi maschili singolari.",
+    "es": "Alguno e ninguno pierden la 'o' delante de sustantivos masculinos singulares."
+   },
+   "explanation": {
+    "it": "Le parole 'alguno' (qualche) e 'ninguno' (nessuno) si accorciano in 'algún' e 'ningún' quando precedono un sostantivo maschile singolare: 'algún día', 'ningún problema'. Se seguono il sostantivo o sono femminili/plurali, mantengono la forma intera: 'mujer alguna', 'días algunos'.",
+    "es": "Las palabras 'alguno' e 'ninguno' se acortan en 'algún' e 'ningún' cuando preceden a un sustantivo masculino singular: 'algún día', 'ningún problema'. Si siguen al sustantivo o son femeninos/plurales, mantienen la forma entera."
+   },
+   "contrast": {
+    "it": "Italiano: qualche giorno / nessun problema. Spagnolo: algún día / ningún problema.",
+    "es": "Italiano: qualche giorno / nessun problema. Español: algún día / ningún problema."
+   },
+   "examples": [
+    {
+     "l1": "C'è qualche libro?",
+     "l2": "¿Hay algún libro?"
+    },
+    {
+     "l1": "Non ho nessun dubbio.",
+     "l2": "No tengo ningún dubbio.",
+     "hint": {
+      "it": "maschile singolare",
+      "es": "masculino singular"
+     }
+    },
+    {
+     "l1": "Nessuna donna.",
+     "l2": "Ninguna mujer."
+    }
+   ],
+   "pitfall": {
+    "wrong": "No tengo ningún problema.",
+    "correct": "No tengo ningún problema.",
+    "why": {
+     "it": "Corretto. Sbagliato sarebbe: 'No tengo ninguno problema.'",
+     "es": "Correcto. Incorrecto sería: 'No tengo ninguno problema.'"
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Qualche amico.'",
+     "es": "Traduce: 'Qualche amico.'"
+    },
+    "solution": "Algún amigo.",
+    "accepted": []
+   },
+   "tags": [
+    "apocope",
+    "algun",
+    "ningun"
+   ],
+   "prerequisites": [
+    "gr_a1_es_det_001"
+   ]
+  },
+  {
+   "id": "gr_a1_es_pro_001",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 10,
+   "title": {
+    "it": "Pronomi soggetto e 'usted'",
+    "es": "Pronombres sujeto y 'usted'"
+   },
+   "summary": {
+    "it": "Lo spagnolo ha una forma di cortesia singolare e plurale che usa la 3ª persona.",
+    "es": "El español tiene una forma de cortesía singular y plural que usa la 3ª persona."
+   },
+   "explanation": {
+    "it": "I pronomi sono yo, tú, él/ella, nosotros/as, vosotros/as, ellos/as. La forma di cortesia 'usted' (Lei) prende i verbi della 3ª persona singolare (Usted habla). Al plurale, in Spagna si usa 'vosotros' per gli amici e 'ustedes' per il formale; in Sudamerica 'ustedes' sostituisce anche il 'vosotros'.",
+    "es": "Los pronombres son yo, tú, él/ella, nosotros/as, vosotros/as, ellos/as. La forma de cortesía 'usted' toma los verbos de la 3ª persona singular (Usted habla). En plural, en España se usa 'vosotros' y 'ustedes'; en Sudamérica 'ustedes' reemplaza también a 'vosotros'."
+   },
+   "contrast": {
+    "it": "Italiano: tu / Lei / voi. Spagnolo: tú / usted / vosotros / ustedes.",
+    "es": "Italiano: tu / Lei / voi. Español: tú / usted / vosotros / ustedes."
+   },
+   "examples": [
+    {
+     "l1": "Lei (formale) è spagnolo?",
+     "l2": "¿Es usted español?"
+    },
+    {
+     "l1": "Ragazzi, venite qui!",
+     "l2": "¡Chicos, venid aquí! / ¡Vengan aquí!",
+     "hint": {
+      "it": "vosotros vs ustedes",
+      "es": "vosotros vs ustedes"
+     }
+    },
+    {
+     "l1": "Io e te siamo amici.",
+     "l2": "Tú y yo somos amigos."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Usted sois muy amable.",
+    "correct": "Usted es muy amable.",
+    "why": {
+     "it": "'Usted' grammaticalmente richiede la 3ª persona singolare ('es').",
+     "es": "'Usted' gramaticalmente requiere la 3ª persona singular ('es')."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci (formale): 'Come sta Lei?'",
+     "es": "Traduce (formal): 'Come sta Lei?'"
+    },
+    "solution": "¿Cómo está usted?",
+    "accepted": []
+   },
+   "tags": [
+    "pronouns",
+    "usted",
+    "vosotros"
+   ]
+  },
+  {
+   "id": "gr_a1_es_pro_002",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 20,
+   "title": {
+    "it": "Pronomi oggetto: lo, la, le",
+    "es": "Pronombres objeto: lo, la, le"
+   },
+   "summary": {
+    "it": "I pronomi precedono il verbo coniugato e distinguono genere e caso.",
+    "es": "Los pronombres preceden al verbo conjugado y distinguen género y caso."
+   },
+   "explanation": {
+    "it": "Per l'oggetto diretto si usano me, te, lo/la, nos, os, los/las. Per l'oggetto indiretto: me, te, le, nos, os, les. I pronomi si mettono PRIMA del verbo coniugato ('Lo veo', non 'Veo lo'). L'italiano li mette spesso prima, ma in spagnolo è una regola ferrea, anche con 'gustar'.",
+    "es": "Para el objeto directo se usan me, te, lo/la, nos, os, los/las. Para el indirecto: me, te, le, nos, os, les. Los pronombres van ANTES del verbo conjugado ('Lo veo', no 'Veo lo'). El italiano los pone a menudo antes, pero en español es una regla férrea."
+   },
+   "contrast": {
+    "it": "Italiano: Lo vedo. Spagnolo: Lo veo. / Gli parlo: Le hablo.",
+    "es": "Italiano: Lo vedo. Español: Lo veo. / Gli parlo: Le hablo."
+   },
+   "examples": [
+    {
+     "l1": "La mangio (la mela).",
+     "l2": "La como."
+    },
+    {
+     "l1": "Ti amo.",
+     "l2": "Te amo."
+    },
+    {
+     "l1": "Gli telefono a Marco.",
+     "l2": "Le llamo a Marco.",
+     "hint": {
+      "it": "oggetto indiretto",
+      "es": "objeto indirecto"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Veo lo mañana.",
+    "correct": "Lo veo mañana.",
+    "why": {
+     "it": "Il pronome oggetto precede sempre il verbo coniugato.",
+     "es": "El pronombre objeto siempre precede al verbo conjugado."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'La compro.' (la macchina)",
+     "es": "Traduce: 'La compro.' (el coche - attento al genere!)"
+    },
+    "solution": "Lo compro.",
+    "accepted": []
+   },
+   "tags": [
+    "object_pronouns",
+    "lo_la_le",
+    "syntax"
+   ]
+  },
+  {
+   "id": "gr_a1_es_adj_001",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 10,
+   "title": {
+    "it": "Posizione e accordo degli aggettivi",
+    "es": "Posición y concordancia de los adjetivos"
+   },
+   "summary": {
+    "it": "Gli aggettivi vanno dopo il sostantivo e concordano in genere e numero.",
+    "es": "Los adjetivos van después del sustantivo y concuerdan en género y número."
+   },
+   "explanation": {
+    "it": "La regola d'oro in spagnolo: l'aggettivo qualificativo si mette DOPO il nome ('el coche rojo', 'una casa grande'). Inoltre, deve concordare in genere e numero ('chicas altas'). Solo gli aggettivi che finiscono in -e o in consonante hanno una sola forma per maschile e femminile (el chico inteligente, la chica inteligente).",
+    "es": "La regla de oro en español: el adjetivo calificativo va DESPUÉS del nombre ('el coche rojo', 'una casa grande'). Además, debe concordar en género y número ('chicas altas'). Solo los adjetivos en -e o consonante tienen una sola forma (el chico inteligente, la chica inteligente)."
+   },
+   "contrast": {
+    "it": "Italiano: la macchina rossa. Spagnolo: el coche rojo.",
+    "es": "Italiano: la macchina rossa. Español: el coche rojo."
+   },
+   "examples": [
+    {
+     "l1": "Un libro interessante.",
+     "l2": "Un libro interesante."
+    },
+    {
+     "l1": "Le scarpe nere.",
+     "l2": "Los zapatos negros.",
+     "hint": {
+      "it": "dopo il nome e plurale",
+      "es": "después del nombre y plural"
+     }
+    },
+    {
+     "l1": "Una ragazza felice.",
+     "l2": "Una chica feliz."
+    }
+   ],
+   "pitfall": {
+    "wrong": "El rojo coche.",
+    "correct": "El coche rojo.",
+    "why": {
+     "it": "In spagnolo l'aggettivo va quasi sempre dopo il sostantivo.",
+     "es": "En español el adjetivo va casi siempre después del sustantivo."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Acqua fredda.'",
+     "es": "Traduce: 'Acqua fredda.'"
+    },
+    "solution": "Agua fría.",
+    "accepted": []
+   },
+   "tags": [
+    "adjectives",
+    "word_order",
+    "agreement"
+   ]
+  },
+  {
+   "id": "gr_a1_es_adj_002",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 20,
+   "title": {
+    "it": "muy vs mucho",
+    "es": "muy vs mucho"
+   },
+   "summary": {
+    "it": "'muy' si usa con aggettivi e avverbi, 'mucho' con sostantivi e verbi.",
+    "es": "'muy' se usa con adjetivos e adverbios, 'mucho' con sustantivos y verbos."
+   },
+   "explanation": {
+    "it": "L'italiano usa 'molto' per tutto ('molto buono', 'mangio molto'). Lo spagnolo divide: 'muy' si usa SOLO davanti ad aggettivi o avverbi ('muy bueno', 'muy rápido'). 'Mucho' si usa davanti a sostantivi ('mucho dinero') o dopo i verbi ('trabajo mucho').",
+    "es": "El italiano usa 'molto' para todo. El español divide: 'muy' se usa SOLO delante de adjetivos o adverbios ('muy bueno', 'muy rápido'). 'Mucho' se usa delante de sustantivos ('mucho dinero') o después de verbos ('trabajo mucho')."
+   },
+   "contrast": {
+    "it": "Italiano: molto stanco / molto pane. Spagnolo: muy cansado / mucho pan.",
+    "es": "Italiano: molto stanco / molto pane. Español: muy cansado / mucho pan."
+   },
+   "examples": [
+    {
+     "l1": "È molto tardi.",
+     "l2": "Es muy tarde."
+    },
+    {
+     "l1": "Ho molto freddo.",
+     "l2": "Tengo mucho frío.",
+     "hint": {
+      "it": "davanti a sostantivo",
+      "es": "delante de sustantivo"
+     }
+    },
+    {
+     "l1": "Lei studia molto.",
+     "l2": "Ella estudia mucho."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Es muy cansado.",
+    "correct": "Está muy cansado.",
+    "why": {
+     "it": "Errore di ser/estar, ma anche: 'molto stanco' = 'muy cansado'. Sbagliato: 'mucho cansado'.",
+     "es": "Error de ser/estar, pero también: 'molto stanco' = 'muy cansado'. Incorrecto: 'mucho cansado'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Molto interessante.'",
+     "es": "Traduce: 'Molto interessante.'"
+    },
+    "solution": "Muy interesante.",
+    "accepted": []
+   },
+   "tags": [
+    "muy",
+    "mucho",
+    "adverbs"
+   ],
+   "prerequisites": [
+    "gr_a1_es_adj_001"
+   ]
+  },
+  {
+   "id": "gr_a1_es_prp_001",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 10,
+   "title": {
+    "it": "en e a: stato e moto",
+    "es": "en e a: estado y movimiento"
+   },
+   "summary": {
+    "it": "'en' si usa per lo stato in luogo, 'a' per il moto a luogo.",
+    "es": "'en' se usa para el estado en lugar, 'a' para el movimiento a lugar."
+   },
+   "explanation": {
+    "it": "La preposizione 'en' copre sia l'italiano 'in' che 'su' per lo stato in luogo (Estoy en casa, El libro está en la mesa). La preposizione 'a' si usa per il moto a luogo verso città o persone (Voy a Madrid, Voy a ver a María). Per i mezzi di trasporto si usa 'en' (voy en tren).",
+    "es": "La preposición 'en' cubre tanto el italiano 'in' como 'su' para el estado en lugar (Estoy en casa, El libro está en la mesa). La preposición 'a' se usa para el movimiento a lugar hacia ciudades o personas (Voy a Madrid). Para los medios de transporte se usa 'en' (voy en tren)."
+   },
+   "contrast": {
+    "it": "Italiano: Sono in casa / Vado a Roma. Spagnolo: Estoy en casa / Voy a Roma.",
+    "es": "Italiano: Sono in casa / Vado a Roma. Español: Estoy en casa / Voy a Roma."
+   },
+   "examples": [
+    {
+     "l1": "Vado in Spagna.",
+     "l2": "Voy a España."
+    },
+    {
+     "l1": "Sono a Barcellona.",
+     "l2": "Estoy en Barcelona.",
+     "hint": {
+      "it": "stato in luogo: en",
+      "es": "estado en lugar: en"
+     }
+    },
+    {
+     "l1": "Viaggio in aereo.",
+     "l2": "Viajo en avión."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Voy en Madrid.",
+    "correct": "Voy a Madrid.",
+    "why": {
+     "it": "Il moto a luogo verso una città richiede 'a', non 'en'.",
+     "es": "El movimiento a lugar hacia una ciudad requiere 'a', no 'en'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Lui è in ufficio.'",
+     "es": "Traduce: 'Lui è in ufficio.'"
+    },
+    "solution": "Está en la oficina.",
+    "accepted": [
+     "Él está en la oficina."
+    ]
+   },
+   "tags": [
+    "prepositions",
+    "en",
+    "a"
+   ]
+  },
+  {
+   "id": "gr_a1_es_prp_002",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 20,
+   "title": {
+    "it": "por e para: le basi",
+    "es": "por e para: lo básico"
+   },
+   "summary": {
+    "it": "'para' indica lo scopo o la destinazione, 'por' la causa o il mezzo.",
+    "es": "'para' indica el propósito o el destino, 'por' la causa o el medio."
+   },
+   "explanation": {
+    "it": "A livello A1, ricorda: 'para' si usa per lo scopo, il destinatario o una scadenza (Estudio para aprender, Es para ti, Para mañana). 'Por' si usa per la causa, il mezzo o il movimento attraverso un luogo (Gracias por tu ayuda, Te llamo por teléfono, Camino por el parque).",
+    "es": "A nivel A1, recuerda: 'para' se usa para el propósito, el destinatario o un plazo (Estudio para aprender, Es para ti, Para mañana). 'Por' se usa para la causa, el medio o el movimiento a través de un lugar (Gracias por tu ayuda, Te llamo por teléfono, Camino por el parque)."
+   },
+   "contrast": {
+    "it": "Italiano: per te / per domani. Spagnolo: para ti / para mañana.",
+    "es": "Italiano: per te / per domani. Español: para ti / para mañana."
+   },
+   "examples": [
+    {
+     "l1": "Questo regalo è per te.",
+     "l2": "Este regalo es para ti."
+    },
+    {
+     "l1": "Grazie per l'aiuto.",
+     "l2": "Gracias por la ayuda.",
+     "hint": {
+      "it": "causa: por",
+      "es": "causa: por"
+     }
+    },
+    {
+     "l1": "Studio per imparare.",
+     "l2": "Estudio para aprender."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Gracias para todo.",
+    "correct": "Gracias por todo.",
+    "why": {
+     "it": "Il ringraziamento per una cosa (causa) richiede 'por'.",
+     "es": "El agradecimiento por una cosa (causa) requiere 'por'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Il treno per Madrid.'",
+     "es": "Traduce: 'Il treno per Madrid.'"
+    },
+    "solution": "El tren para Madrid.",
+    "accepted": []
+   },
+   "tags": [
+    "prepositions",
+    "por",
+    "para"
+   ]
+  },
+  {
+   "id": "gr_a1_es_per_001",
+   "level": "A1",
+   "category": "l2_specifics",
+   "order": 10,
+   "title": {
+    "it": "La 'a' personale",
+    "es": "La 'a' personal"
+   },
+   "summary": {
+    "it": "Lo spagnolo mette una 'a' davanti all'oggetto diretto se è una persona.",
+    "es": "El español pone una 'a' delante del objeto directo si es una persona."
+   },
+   "explanation": {
+    "it": "Questa è una particolarità unica dello spagnolo. Quando l'oggetto diretto di un verbo è una persona specifica (o un animale domestico), si DEVE inserire la preposizione 'a' prima del nome: 'Veo a María' (Vedo Maria), 'Llevo a mi perro al parque'. Se l'oggetto è una cosa, la 'a' non si mette: 'Veo el coche'.",
+    "es": "Esta es una particularidad única del español. Cuando el objeto directo de un verbo es una persona específica, se DEBE insertar la preposición 'a' antes del nombre: 'Veo a María', 'Llevo a mi perro al parque'. Si el objeto es una cosa, la 'a' no se pone: 'Veo el coche'."
+   },
+   "contrast": {
+    "it": "Italiano: Vedo Marco. Spagnolo: Veo a Marco. / Vedo la casa -> Veo la casa.",
+    "es": "Italiano: Vedo Marco. Español: Veo a Marco. / Vedo la casa -> Veo la casa."
+   },
+   "examples": [
+    {
+     "l1": "Cerco il mio amico.",
+     "l2": "Busco a mi amigo.",
+     "hint": {
+      "it": "persona = a",
+      "es": "persona = a"
+     }
+    },
+    {
+     "l1": "Cerco le chiavi.",
+     "l2": "Busco las llaves."
+    },
+    {
+     "l1": "Ascolto il professore.",
+     "l2": "Escucho al profesor.",
+     "hint": {
+      "it": "a + el = al",
+      "es": "a + el = al"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Busco mi hermano.",
+    "correct": "Busco a mi hermano.",
+    "why": {
+     "it": "Il fratello è una persona, serve la 'a' personale.",
+     "es": "El hermano es una persona, se necesita la 'a' personal."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Conosco tua sorella.'",
+     "es": "Traduce: 'Conosco tua sorella.'"
+    },
+    "solution": "Conozco a tu hermana.",
+    "accepted": []
+   },
+   "tags": [
+    "personal_a",
+    "direct_object",
+    "l2_specifics"
+   ]
+  },
+  {
+   "id": "gr_a1_es_per_002",
+   "level": "A1",
+   "category": "l2_specifics",
+   "order": 20,
+   "title": {
+    "it": "Gustar: il soggetto è la cosa che piace",
+    "es": "Gustar: el sujeto es la cosa que gusta"
+   },
+   "summary": {
+    "it": "Il verbo 'gustar' funziona al contrario rispetto all'italiano 'piacere'.",
+    "es": "El verbo 'gustar' funciona al contrario respecto al italiano 'piacere'."
+   },
+   "explanation": {
+    "it": "In italiano dici 'Mi piace la pizza' (la pizza è il soggetto). In spagnolo la logica è identica ma i pronomi cambiano: 'Me gusta la pizza'. Se le cose che piacciono sono plurali, il verbo DEVE andare al plurale: 'Me gustan las manzanas' (Non 'Me gusta las manzanas').",
+    "es": "En italiano dices 'Mi piace la pizza'. En español la lógica es idéntica pero los pronombres cambian: 'Me gusta la pizza'. Si las cosas que gustan son plurales, el verbo DEBE ir en plural: 'Me gustan las manzanas'."
+   },
+   "contrast": {
+    "it": "Italiano: Mi piacciono i libri. Spagnolo: Me gustan los libros.",
+    "es": "Italiano: Mi piacciono i libri. Español: Me gustan los libros."
+   },
+   "examples": [
+    {
+     "l1": "Mi piace il mare.",
+     "l2": "Me gusta el mar."
+    },
+    {
+     "l1": "Ti piacciono le mele?",
+     "l2": "¿Te gustan las manzanas?",
+     "hint": {
+      "it": "verbo al plurale",
+      "es": "verbo en plural"
+     }
+    },
+    {
+     "l1": "Non ci piace ballare.",
+     "l2": "No nos gusta bailar."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Me gusta los coches.",
+    "correct": "Me gustan los coches.",
+    "why": {
+     "it": "Le macchine sono il soggetto, quindi 'gustar' deve concordare al plurale.",
+     "es": "Los coches son el sujeto, por lo tanto 'gustar' debe concordar en plural."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "it": "Traduci: 'Le piace l'italiano.'",
+     "es": "Traduce: 'Le piace l'italiano.'"
+    },
+    "solution": "Le gusta el italiano.",
+    "accepted": [
+     "A ella le gusta el italiano.",
+     "A él le gusta el italiano."
+    ]
+   },
+   "tags": [
+    "gustar",
+    "reverse_subject",
+    "verbs"
+   ],
+   "prerequisites": [
+    "gr_a1_es_pro_002"
+   ]
+  }
+ ]
+}
